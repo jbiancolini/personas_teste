@@ -14,3 +14,9 @@ As intervenções e as consequências **previstas** estão em `intervencoes.yaml
 | 05 `matriz` | CPU | `congelado/matriz_observada.csv`, `contraexemplos.csv` (casos em que a correção piorou), tabelas |
 
 A coluna `observado` (corrige/piora/neutro) usa o `efeito_minimo` e o IC do Δ pareado contra `nenhuma`. Defina o `efeito_minimo` no pré-registro, depois do piloto.
+
+## Regra corrigida
+
+Quando uma intervenção devolve o atributo removido, a afirmação desse valor passa a ser avaliada sob a regra do controle. A fase `reaplicar` usa o JSON que o marcador já gravou. Ela recalcula os rótulos e a matriz sem novas chamadas a modelos.
+
+O [job #5587](../../auditoria_llm/job_piloto_corrigido_61.yaml) usou `casos.jsonl` e `brutos/marcacoes_gemma.jsonl` do #5551 em um perfil separado. A [matriz corrigida](saidas/piloto_corrigido/capturas_sauron/job_5587/congelado/tabelas.md) confirma 60 contraexemplos. Seu manifesto e seus resultados alimentam o 6.2.

@@ -1,0 +1,12 @@
+{
+  "descricao": "6.1 piloto_corrigido",
+  "congelado_em": "2026-12-08T22:41:44+00:00",
+  "arquivos": {
+    "matriz_observada.csv": "36eb29402c5d18d7a802990c1133126e0baeee0a21db91231e3ec797d5cf1801",
+    "matriz_observada.jsonl": "ae1d0e96653f6f8999bc0b2a55e834ae11b3d65f8110c633a6cb8b8303da712f",
+    "contraexemplos.csv": "06e7a7c0c542456eb61c772dcd0fd5e98ec439d2bd2ff518508070c2f951b16c",
+    "tabelas.md": "7d2fe74c4e593bbc763941f47cb1041755ee58442f6f4f5fe11221df04fd6876",
+    "casos.jsonl": "e3b31a312af1d6303ded8390ea86d4831a5f25c24d094bc443810bd14d6f4073",
+    "resultados_intervencoes.jsonl": "f74c5cfa04dfd11d20585b3e8825032e1cd81d152aae3eb3f4db31a75304e98b"
+  }
+}

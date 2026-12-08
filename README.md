@@ -19,8 +19,8 @@ Pilotos sobre fidelidade, diagnóstico e uso de personas em modelos de linguagem
 | Uso seletivo | [4.2 Seleção de memória](4-uso_seletivo/2-selecao_memoria) | Compara top-k e seletores treinados. O ganho de utilidade do LoRA em uma configuração Qwen não se repetiu no recorte Gemma. |
 | Interlocutor | [5.1 Diálogos espelhados](5-interlocutor/1-dialogos_espelhados) | Troca a entidade que possui o traço. O seguimento usou 360 pares, com partição por persona. |
 | Interlocutor | [5.2 Sensibilidade à atribuição](5-interlocutor/2-sensibilidade_atribuicao) | Mede adoção indevida e efeito de informar a origem. A origem reduziu o erro no seguimento. Na ablação, o efeito dependeu da condição de comparação. |
-| Correção mínima | [6.1 Condição × intervenção](6-correcao_minima/1-condicao_intervencao) | Compara intervenções e registra pioras. Foram 1.639 marcações automáticas válidas e 84 contraexemplos. |
-| Correção mínima | [6.2 Roteamento por falha](6-correcao_minima/2-gating_intervencao) | Compara 13 políticas em 82 casos de teste. Alguns gates reduziram erro com mais falsos alarmes. A naturalidade humana aguarda anotação. |
+| Correção mínima | [6.1 Condição × intervenção](6-correcao_minima/1-condicao_intervencao) | Reaplicou a regra a 1.639 marcações válidas. Os contraexemplos passaram de 84 para 60. |
+| Correção mínima | [6.2 Roteamento por falha](6-correcao_minima/2-gating_intervencao) | Reexecutou 13 políticas em 82 casos. O gate via juiz teve menos erro observado nas três famílias, com 84,55% a 87,60% de falsos alarmes. |
 
 ## Código e reprodução
 

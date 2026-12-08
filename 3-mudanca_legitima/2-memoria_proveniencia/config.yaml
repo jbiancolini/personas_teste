@@ -52,7 +52,7 @@ perfis:
     metodos: [sem_memoria, historico_integral, contexto_longo, resumo, atualizacao_simples, proveniencia,
               recuperacao_temporal, recuperacao_sem_tempo, politica_logistica_replay, politica_logistica_sem_replay,
               politica_lora_replay, politica_lora_sem_replay]
-  piloto_construcao:
+  piloto_construcao: &piloto_construcao
     entrada: {perfil_entrada: piloto_construcao}
     comprimentos: [0, 2000]
     atraso_sondagem: {n_trajetorias: 6, trocas: [0, 1, 3, 5]}
@@ -61,3 +61,7 @@ perfis:
     metodos: [sem_memoria, historico_integral, contexto_longo, resumo, atualizacao_simples, proveniencia,
               recuperacao_temporal, recuperacao_sem_tempo, politica_logistica_replay, politica_logistica_sem_replay,
               politica_lora_replay, politica_lora_sem_replay]
+  piloto_corrigido:
+    <<: *piloto_construcao
+    politica:
+      lora: {batch: 4, acumulacao: 4, batch_pred: 4, gradient_checkpointing: true}

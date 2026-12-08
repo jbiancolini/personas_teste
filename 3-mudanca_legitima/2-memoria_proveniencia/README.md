@@ -25,3 +25,9 @@ Métodos de memória:
 O gerador é fixo dentro de cada família, para isolar a gestão de estado.
 As ablações (proveniência, ordem temporal, replay) aparecem lado a lado em `tabelas.md`. Para o atraso, o piloto sonda prefixos de até 20 trajetórias de teste após uma atualização. `atraso_atualizacao.csv` registra o primeiro acerto observado e a última sondagem nos casos censurados. `curva_atraso.csv` resume a evolução por método. Os tempos de memória e resposta são amortizados por lote.
 Eventos não vistos no treino (ironia) só entram no teste.
+
+## Piloto corrigido
+
+O perfil `piloto_corrigido` reutiliza o congelado do 3.1 do piloto por construção. O treino inclui declarações de atributos estáveis apenas das personas de desenvolvimento. Em operações sem alvo explícito, UPDATE e DELETE passam a exigir sobreposição lexical de pelo menos 0,5 para alterar um fato existente. O LoRA mantém 16 exemplos por atualização, com lotes de 4 e acúmulo de 4 passos.
+
+O [job de retreino](../../auditoria_llm/job_piloto_corrigido_32.yaml) recria as conversas, treina as políticas e executa novamente as sondagens e métricas. As saídas da rodada anterior ficam em `saidas/piloto_construcao`.

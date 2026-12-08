@@ -1,0 +1,11 @@
+name: personas-piloto-corrigido-61
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 8g
+max_time: 10m
+workspace: personas_b200
+script: script_piloto_corrigido_61.sh
+env:
+  PERFIL: piloto_corrigido
+  FASE: reaplicar

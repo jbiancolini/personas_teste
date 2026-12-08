@@ -1,0 +1,12 @@
+name: personas-piloto-corrigido-32
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 80
+memory: 32g
+max_time: 3h
+workspace: personas_b200
+script: script_piloto_construcao.sh
+env:
+  PERFIL: piloto_corrigido
+  FASE: geracao
+  ETAPA_PILOTO: "3.2"

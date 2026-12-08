@@ -24,3 +24,9 @@ Políticas comparadas:
 - `externo_<nome>` para TaDI/SCONPOS: coloque as decisões em `externos/<nome>.jsonl` e liste o nome em `externos`.
 
 Depois que a planilha humana voltar, rode `FASE: metricas`. A naturalidade entra por execução na fronteira das políticas anotadas. O custo temporal usa a duração do lote amortizada por item mais o custo auxiliar medido.
+
+## Rodada com a regra corrigida
+
+O [job #5589](../../auditoria_llm/job_piloto_corrigido_62.yaml) usa o perfil `piloto_corrigido` da intervenção 6.1 com as mesmas fontes congeladas de 2.1 e 4.1. Ele mantém os mesmos casos do #5552 e reexecuta treino, roteamento, respostas e marcações. As marcações agora também guardam o JSON do avaliador para permitir recálculos.
+
+Consulte a [tabela corrigida](saidas/piloto_corrigido/capturas_sauron/job_5589/tabelas.md) e o [relatório dos pilotos](../../docs/RESULTADOS_PILOTOS.md#frente-6--correção-mínima-por-tipo-de-falha). As métricas de naturalidade aguardam a revisão cega.

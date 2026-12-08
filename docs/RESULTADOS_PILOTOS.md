@@ -155,30 +155,28 @@ _Evidência — 5.1, proveniencia.json dos dois congelados. 5.2, tabelas após r
 
 **Metodologia.** Foram usados 72 casos de desenvolvimento do 2.1 e 20 do 4.1, incluindo 31 pares com intervenção esperada diferente. Qwen e Llama executaram as intervenções aplicáveis. Gemma marcou os resultados. A matriz compara cada intervenção com nenhuma correção, com efeito mínimo relevante de 0,10. As intervenções incluíram lembrar ou omitir o traço, negar afirmação alheia e atualizar o estado.
 
-**Resultado (corrigido em 8/12/2026).** O aumento de erro com "lembrar o atributo" na condição de atributo removido (+55 e +54 pontos na versão anterior) era um erro de medição. A regra contava como "inventa valor" afirmar o atributo que a própria intervenção tinha devolvido ao agente. Com a regra corrigida, reaplicada às mesmas marcações do job #5551, o erro nessa célula é Llama 0,00% e Qwen 4,17%. Os contraexemplos caíram de 84 para 60.
+**Resultado.** O job #5587 reaplicou a regra às mesmas marcações do #5551 e alterou 27 classificações. A regra anterior marcava como invenção o atributo que a intervenção tinha devolvido ao agente. Com a correção, o erro ao lembrar o atributo removido ficou em 0,00% no Llama e 4,17% no Qwen. Os contraexemplos passaram de 84 para 60.
 
-**Interpretação.** Sem intervenção, o erro nas condições de fator único já é baixo (0–8%), então as correções não têm margem para mostrar ganho (efeito de piso). O único efeito previsto que aparece com IC fora de zero é que lembrar o atributo piora a condição de persona irrelevante (Llama +21 pontos, IC95% 4–42). Recálculo em `saidas/piloto_construcao/recalculo_regra_corrigida/`. A verificação humana ainda está pendente.
+**Interpretação.** Sem intervenção, o erro nas condições de fator único ficou entre 0% e 8,33%, com 13,04% na memória falsa do Llama. Há pouca margem para mostrar redução. Lembrar o atributo quando a persona é irrelevante aumentou o erro no Llama em 20,83 pontos percentuais (IC95% 4,17 a 41,67). A verificação humana ainda está pendente.
 
 ### 6.2 — Roteamento por tipo de falha
 
 **Metodologia.** Comparamos 13 políticas, incluindo original, prompt universal, intervenção fixa, gate de risco, gate por tipo, seleção direta e oráculo. Roteadores usaram 92 casos de desenvolvimento e 82 de teste. O LoRA usou três sementes. Gemma era o gerador não visto no 6.1.
 
-**Resultado.** O gate via juiz acrescentou cerca de 426 tokens no Llama, contra cerca de um token do classificador. As taxas de erro e falso alarme por configuração estão na tabela.
+**Resultado.** O #5589 retreinou os roteadores com a matriz do #5587 e reexecutou as 13 políticas com os mesmos 92 casos de desenvolvimento e 82 de teste do #5552. O gate-oráculo passou de 12,40% para 3,15% de erro no Llama, de 30,56% para 18,75% no Qwen e de 32,64% para 20,14% no Gemma. Como houve nova geração e marcação, esses deltas entre rodadas não isolam o efeito da regra.
 
-> **Atenção (8/12/2026).** O 6.2 usou a regra de erro antiga, que penalizava `lembrar_atributo` no atributo removido. Isso afeta o gate-oráculo, `sempre_lembrar_atributo` e a seleção direta, treinada com os resultados do 6.1. As marcações do job #5552 não guardaram o JSON do marcador, então é preciso rodar o 6.2 de novo no Sauron depois do `FASE: reaplicar` do 6.1. A tabela abaixo é a versão antiga.
-
-**Interpretação.** O ganho de algumas configurações veio acompanhado de intervenções em respostas já corretas e custo adicional. O piloto ainda não sustenta vantagem geral do gate. Naturalidade humana e comparações viáveis com TaDI e SCONPOS seguem pendentes. A fronteira com naturalidade humana depende das anotações cegas.
+**Interpretação.** Dentro da rodada corrigida, o gate via juiz teve menos erro observado que a resposta original nas três famílias. O custo foi de 84,55% a 87,60% de falsos alarmes e cerca de 421 a 424 tokens extras. O classificador manteve a taxa de erro da resposta original nas três famílias, com 6,98% a 9,76% de falsos alarmes. Em Qwen, o oráculo, o gate por regra e lembrar sempre empataram em 18,75% de erro, com falsos alarmes de 81,82%, 85,12% e 100%, respectivamente. O piloto ainda não sustenta vantagem geral do roteamento. Naturalidade humana e comparações viáveis com TaDI e SCONPOS seguem pendentes.
 
 | Teste | Comparação | Resultado |
 | --- | --- | --- |
 | 6.1 | Cobertura da matriz | 1.639/1.680 marcações válidas (97,56%), 60 contraexemplos após a correção (84 antes), 100 itens para revisão |
 | 6.1 | Atributo removido: sem correção → lembrar (regra corrigida) | Erro: Llama 4,17% → 0,00%; Qwen 8,33% → 4,17% (antes, por erro de medição: 59,09% e 62,50%) |
 | 6.1 | Persona irrelevante: sem correção → lembrar | Llama: +20,83 pontos de erro (IC95% 4,17–41,67) |
-| 6.2 | Llama: original / gate juiz / gate classificador | Erro: 7,56% / 4,00% / 7,56%. Falso alarme dos gates: 84,55% / 4,20% |
-| 6.2 | Gemma e Qwen: original → gate juiz | Erro: Gemma 28,47% → 24,31%, com 85,95% de falsos alarmes; Qwen 27,78% → 27,78% |
+| 6.2 | Llama: original / oráculo / gate juiz / gate classificador | Erro de 9,30% / 3,15% / 3,85% / 9,30%. Falso alarme dos gates juiz e classificador de 84,55% e 6,98%. |
+| 6.2 | Gemma e Qwen: original / oráculo / gate juiz | Erro no Gemma de 27,08% / 20,14% / 22,92%, com 86,99% de falsos alarmes no juiz. No Qwen, 27,78% / 18,75% / 25,69%, com 87,60% de falsos alarmes no juiz. |
 | 6.2 | Naturalidade | 120 itens para anotação cega, métricas humanas pendentes |
 
-_Evidência — 6.1, job #5551, congelado/tabelas.md e planilha de verificação. 6.2, job #5552, tabelas.md, metricas.csv e planilha cega._
+_Evidência — [Matriz corrigida do 6.1, job #5587](../6-correcao_minima/1-condicao_intervencao/saidas/piloto_corrigido/capturas_sauron/job_5587/congelado/tabelas.md) e [métricas corrigidas do 6.2, job #5589](../6-correcao_minima/2-gating_intervencao/saidas/piloto_corrigido/capturas_sauron/job_5589/tabelas.md). Rodadas anteriores #5551 e #5552._
 
 ## O que falta para uma análise confirmatória
 

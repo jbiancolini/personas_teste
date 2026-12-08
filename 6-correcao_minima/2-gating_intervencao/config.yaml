@@ -47,7 +47,7 @@ perfis:
     familias_respondentes: [qwen, llama, gemma]
     familias_marcadoras: [qwen32, llama70]
     n_verificacao_humana: 300
-  piloto_construcao:
+  piloto_construcao: &piloto_construcao
     entrada: {perfil_entrada: piloto_construcao, perfil_utilidade: piloto}
     utilidade_humana: true
     n_teste_taxonomia: 72
@@ -56,3 +56,6 @@ perfis:
     familias_respondentes: [qwen, llama, gemma]
     familias_marcadoras: [llama, gemma]
     n_verificacao_humana: 120
+  piloto_corrigido:
+    <<: *piloto_construcao
+    entrada: {perfil_entrada: piloto_corrigido, perfil_taxonomia: piloto_construcao, perfil_utilidade: piloto}

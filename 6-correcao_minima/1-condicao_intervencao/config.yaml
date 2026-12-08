@@ -31,7 +31,7 @@ perfis:
     familias_respondentes: [qwen, llama]  # Gemma reservado como respondente inédito em 6.2
     familias_marcadoras: [gemma]
     n_verificacao_humana: 300
-  piloto_construcao:
+  piloto_construcao: &piloto_construcao
     entrada: {perfil_taxonomia: piloto_construcao, perfil_utilidade: piloto}
     utilidade_humana: true
     n_casos_taxonomia: 72
@@ -39,3 +39,4 @@ perfis:
     familias_respondentes: [qwen, llama]
     familias_marcadoras: [gemma]
     n_verificacao_humana: 100
+  piloto_corrigido: *piloto_construcao
