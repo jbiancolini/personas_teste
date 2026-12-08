@@ -13,12 +13,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 from common.cli import preparar  # noqa: E402
 from common.llm import LLMRunner  # noqa: E402
-from common.marcadores import ESQUEMA_MARCACAO, SISTEMA, interpretar, marcacao_valida, mock_marcacao, pedido_marcacao  # noqa: E402
-from common.utils import escrever_jsonl, familia, ler_jsonl, log  # noqa: E402
+from common.marcadores import (ESQUEMA_MARCACAO, SISTEMA, fornece_atributo, interpretar, marcacao_valida,  # noqa: E402
+                                mock_marcacao, pedido_marcacao)
+from common.utils import carregar_yaml, escrever_jsonl, familia, ler_jsonl, log  # noqa: E402
 
 
 def main():
     args, cfg, saida, rng = preparar(__file__, "Marca desfechos", com_familia=True)
+    iv = carregar_yaml(Path(cfg["etapa_dir"]) / "intervencoes.yaml")
     casos = {c["caso_id"]: c for c in ler_jsonl(saida / "casos.jsonl")}
     exe = []
     for f in sorted((saida / "brutos").glob("execucoes_*.jsonl")):
@@ -36,7 +38,7 @@ def main():
     for e in exe:
         c, s = casos[e["caso_id"]], saidas[e["execucao_id"]]
         m = s["json"] if s["ok"] and marcacao_valida(c["origem"], s["json"]) else None
-        erros, responde = interpretar(c, m)
+        erros, responde = interpretar(c, m, fornece_atributo(e["intervencao"], iv))
         linhas.append({**e, "condicao": c["condicao"], "origem": c["origem"], "persona_id": c["persona_id"],
                        "familia_marcadora": args.familia, "marcacao": m, "erros": erros,
                        "tem_erro": bool(erros) if erros is not None else None, "responde": responde})

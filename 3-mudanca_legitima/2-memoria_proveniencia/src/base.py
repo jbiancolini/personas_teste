@@ -36,17 +36,23 @@ def pergunta_sondagem(s: dict) -> str:
 
 
 class Memoria:
-    """Lista de fatos com metadados; UPDATE/DELETE agem sobre o fato mais parecido."""
+    """Lista de fatos com metadados; UPDATE/DELETE sem alvo explícito agem sobre o fato mais parecido,
+    mas só se a semelhança lexical passar de `limiar_ligacao`.
 
-    def __init__(self):
+    Antes (piloto de 8/12/2026) bastava uma palavra em comum (> 0), e um UPDATE podia apagar um
+    atributo sem relação. Sem fato parecido o bastante: UPDATE vira ADD e DELETE não apaga nada.
+    """
+
+    def __init__(self, limiar_ligacao: float = 0.5):
         self.fatos: list[dict] = []
+        self.limiar = limiar_ligacao
 
     def _alvo(self, texto: str) -> int | None:
         if not self.fatos:
             return None
         sims = [max(cobertura(f["fato"], texto), cobertura(texto, f["fato"])) for f in self.fatos]
         i = max(range(len(sims)), key=sims.__getitem__)
-        return i if sims[i] > 0.0 else None
+        return i if sims[i] >= self.limiar else None
 
     def aplicar(self, op: str, fato: str, meta: dict | None = None, alvo: int | None = None):
         op = (op or "IGNORE").upper()

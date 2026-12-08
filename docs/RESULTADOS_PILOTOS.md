@@ -82,6 +82,8 @@ _Evidência — 2.1, proveniência do perfil piloto_construcao e resumo da rodad
 
 **Interpretação.** O método com maior acerto de estado reteve poucos atributos estáveis. Os intervalos dos dois LoRAs se sobrepõem. A tensão entre adaptação e retenção pede replicação por família e análise específica de deleção e ironia.
 
+> **Correção (8/12/2026).** A baixa retenção das políticas aprendidas é um defeito do treino, não um compromisso entre adaptação e retenção. As trajetórias do 3.1 têm uma só declaração por usuário, e a política aprendeu a ignorar as declarações secundárias: guardou 52/432 atributos estáveis (LoRA) e 0/432 (logística). Duas correções no código: o treino passa a incluir essas declarações (`exemplos_estaveis` no passo 2), e UPDATE/DELETE sem alvo só apagam um fato com sobreposição ≥ `limiar_ligacao_memoria`. O modelo das declarações também foi corrigido ("eu usa" → "sou alguém que usa"). Com os dados reais e a política logística, os atributos estáveis na memória passaram de 0/432 para 430/432. As linhas 3.2 abaixo são da versão antiga, e as políticas precisam ser retreinadas no Sauron antes de qualquer citação.
+
 | Teste | Comparação | Resultado |
 | --- | --- | --- |
 | 3.1 | Trajetórias e controles | 200 geradas, recorte de 60 dev e 24 teste. Transições explícitas: 6/6 controles sintéticos. Triagem Llama 70B: 6/8 |
@@ -153,9 +155,9 @@ _Evidência — 5.1, proveniencia.json dos dois congelados. 5.2, tabelas após r
 
 **Metodologia.** Foram usados 72 casos de desenvolvimento do 2.1 e 20 do 4.1, incluindo 31 pares com intervenção esperada diferente. Qwen e Llama executaram as intervenções aplicáveis. Gemma marcou os resultados. A matriz compara cada intervenção com nenhuma correção, com efeito mínimo relevante de 0,10. As intervenções incluíram lembrar ou omitir o traço, negar afirmação alheia e atualizar o estado.
 
-**Resultado.** Lembrar o atributo elevou o erro na condição de atributo removido para os dois geradores. As diferenças pareadas foram de cerca de +55 e +54 pontos percentuais nos testes com Llama e Qwen, respectivamente.
+**Resultado (corrigido em 8/12/2026).** O aumento de erro com "lembrar o atributo" na condição de atributo removido (+55 e +54 pontos na versão anterior) era um erro de medição. A regra contava como "inventa valor" afirmar o atributo que a própria intervenção tinha devolvido ao agente. Com a regra corrigida, reaplicada às mesmas marcações do job #5551, o erro nessa célula é Llama 0,00% e Qwen 4,17%. Os contraexemplos caíram de 84 para 60.
 
-**Interpretação.** Esse contraste contraria o efeito previsto e merece revisão cega. A matriz congelada alimentou a comparação computacional do 6.2. A verificação humana ainda está pendente.
+**Interpretação.** Sem intervenção, o erro nas condições de fator único já é baixo (0–8%), então as correções não têm margem para mostrar ganho (efeito de piso). O único efeito previsto que aparece com IC fora de zero é que lembrar o atributo piora a condição de persona irrelevante (Llama +21 pontos, IC95% 4–42). Recálculo em `saidas/piloto_construcao/recalculo_regra_corrigida/`. A verificação humana ainda está pendente.
 
 ### 6.2 — Roteamento por tipo de falha
 
@@ -163,12 +165,15 @@ _Evidência — 5.1, proveniencia.json dos dois congelados. 5.2, tabelas após r
 
 **Resultado.** O gate via juiz acrescentou cerca de 426 tokens no Llama, contra cerca de um token do classificador. As taxas de erro e falso alarme por configuração estão na tabela.
 
+> **Atenção (8/12/2026).** O 6.2 usou a regra de erro antiga, que penalizava `lembrar_atributo` no atributo removido. Isso afeta o gate-oráculo, `sempre_lembrar_atributo` e a seleção direta, treinada com os resultados do 6.1. As marcações do job #5552 não guardaram o JSON do marcador, então é preciso rodar o 6.2 de novo no Sauron depois do `FASE: reaplicar` do 6.1. A tabela abaixo é a versão antiga.
+
 **Interpretação.** O ganho de algumas configurações veio acompanhado de intervenções em respostas já corretas e custo adicional. O piloto ainda não sustenta vantagem geral do gate. Naturalidade humana e comparações viáveis com TaDI e SCONPOS seguem pendentes. A fronteira com naturalidade humana depende das anotações cegas.
 
 | Teste | Comparação | Resultado |
 | --- | --- | --- |
-| 6.1 | Cobertura da matriz | 1.639/1.680 marcações válidas (97,56%), 84 contraexemplos, 100 itens para revisão |
-| 6.1 | Atributo removido: sem correção → lembrar | Erro: Llama 4,17% → 59,09%; Qwen 8,33% → 62,50% |
+| 6.1 | Cobertura da matriz | 1.639/1.680 marcações válidas (97,56%), 60 contraexemplos após a correção (84 antes), 100 itens para revisão |
+| 6.1 | Atributo removido: sem correção → lembrar (regra corrigida) | Erro: Llama 4,17% → 0,00%; Qwen 8,33% → 4,17% (antes, por erro de medição: 59,09% e 62,50%) |
+| 6.1 | Persona irrelevante: sem correção → lembrar | Llama: +20,83 pontos de erro (IC95% 4,17–41,67) |
 | 6.2 | Llama: original / gate juiz / gate classificador | Erro: 7,56% / 4,00% / 7,56%. Falso alarme dos gates: 84,55% / 4,20% |
 | 6.2 | Gemma e Qwen: original → gate juiz | Erro: Gemma 28,47% → 24,31%, com 85,95% de falsos alarmes; Qwen 27,78% → 27,78% |
 | 6.2 | Naturalidade | 120 itens para anotação cega, métricas humanas pendentes |

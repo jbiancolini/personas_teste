@@ -43,6 +43,27 @@ def exemplos(trajs):
     return out
 
 
+def exemplos_estaveis(conversas):
+    """Declarações de atributos estáveis (ADD) das conversas do passo 1.
+
+    As trajetórias do 3.1 têm uma única declaração por usuário; sem estes exemplos a política aprende a
+    ignorar declarações secundárias e a retenção desaba (piloto de 8/12/2026: 52/432 guardadas).
+    Usa só conversas sem distratores (comprimento 0) para não repetir falas.
+    """
+    out = []
+    for c in conversas:
+        if c["comprimento_alvo"] or c.get("conversa_original"):  # sem distratores e sem cópias de atraso
+            continue
+        anterior = "-"
+        for t in c["turnos"]:
+            if t["papel"] != "usuario":
+                continue
+            if t.get("tipo") == "estavel":
+                out.append((texto_politica(anterior, t["texto"]), "ADD", c["marcador"], "estavel"))
+            anterior = t["texto"]
+    return out
+
+
 def main():
     args, cfg, saida, rng = preparar(__file__, "Treina política de memória")
     pc = cfg["politica"]
@@ -53,8 +74,11 @@ def main():
     dc = saida_de(cfg["entrada"]["etapa"], cfg["entrada"]["perfil_entrada"]) / "congelado"
     verificar_congelado(dc)
     trajs = [t for t in ler_jsonl(dc / "trajetorias.jsonl") if t["teste_principal"]]
+    conversas = ler_jsonl(saida / "conversas.jsonl")
     dev = exemplos([t for t in trajs if t["split"] == "dev" and not t["evento_nao_visto"]])
+    dev += exemplos_estaveis([c for c in conversas if c["split"] == "dev" and not c["evento_nao_visto"]])
     teste = exemplos([t for t in trajs if t["split"] != "dev"])
+    teste += exemplos_estaveis([c for c in conversas if c["split"] != "dev"])
     fase_a = [e for e in dev if e[2] in pc["grupo_a"]]
     fase_b = [e for e in dev if e[2] in pc["grupo_b"]]
     log(f"Política: fase A {len(fase_a)}, fase B {len(fase_b)}, teste {len(teste)} falas")

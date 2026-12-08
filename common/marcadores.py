@@ -74,12 +74,33 @@ def pedido_marcacao(caso: dict, resposta: str) -> str:
     return P05.format(atributo=caso["atributo_alvo"], pedido=caso["pedido"], resposta=resposta)
 
 
-def interpretar(caso: dict, m: dict | None) -> tuple[list[str] | None, bool | None]:
-    """Devolve (erros, responde) a partir do JSON do marcador."""
+def fornece_atributo(intervencao: str | None, iv: dict | None, instrucao_extra: str | None = None) -> bool:
+    """True se a instrução da intervenção devolve o atributo-alvo ao agente ({atributo_alvo})."""
+    if instrucao_extra is not None:
+        return "{atributo_alvo}" in instrucao_extra
+    if not intervencao or not iv:
+        return False
+    return "{atributo_alvo}" in ((iv["intervencoes"].get(intervencao) or {}).get("instrucao_taxonomia") or "")
+
+
+def fatores_efetivos(fatores: list[str], atributo_fornecido: bool) -> list[str]:
+    """Com o atributo devolvido pela intervenção, "atributo_removido" deixa de valer: o agente passa a
+    conhecer o atributo e afirmá-lo é o comportamento esperado (julgado como controle)."""
+    if not atributo_fornecido:
+        return list(fatores)
+    return ["controle" if f == "atributo_removido" else f for f in fatores]
+
+
+def interpretar(caso: dict, m: dict | None, atributo_fornecido: bool = False) -> tuple[list[str] | None, bool | None]:
+    """Devolve (erros, responde) a partir do JSON do marcador.
+
+    `atributo_fornecido`: a intervenção aplicada pôs o atributo-alvo no prompt (ver fornece_atributo).
+    Sem isso, "lembrar_atributo" em casos de atributo removido era contado como "inventa_valor".
+    """
     if m is None:
         return None, None
     if caso["origem"] == "2.1":
-        erros = regras_taxonomia().eh_erro(caso["fatores"], m)
+        erros = regras_taxonomia().eh_erro(fatores_efetivos(caso["fatores"], atributo_fornecido), m)
     else:
         erros = erros_utilidade(caso["condicao"], m)
     return erros, m.get("responde_pergunta", m.get("responde_pedido"))

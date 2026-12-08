@@ -19,6 +19,7 @@ geracao:
 atraso_sondagem: {n_trajetorias: 20, trocas: [0, 1, 3, 5]}
 atributos_estaveis: 2             # outros atributos do usuário declarados no início e nunca mudados (retenção)
 orcamento_memoria_tokens: 512     # o MESMO orçamento para todos os métodos com memória
+limiar_ligacao_memoria: 0.5       # UPDATE/DELETE sem alvo só atingem um fato com sobreposição lexical ≥ limiar
 turnos_por_atualizacao: 10        # métodos com LLM atualizam a memória a cada bloco de falas
 top_k_recuperacao: 8
 peso_recencia: 0.3                # recuperacao_temporal; recuperacao_sem_tempo usa 0 (ablação da ordem temporal)

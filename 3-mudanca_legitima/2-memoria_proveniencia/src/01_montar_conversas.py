@@ -23,7 +23,8 @@ from common.utils import escrever_jsonl, id_estavel, ler_jsonl, log  # noqa: E40
 from base import NAO_SEI  # noqa: E402
 
 ACKS = ["Entendi.", "Certo, anotado.", "Que legal!", "Faz sentido.", "Ok, obrigado por contar.", "Hum, entendi."]
-LIGACOES = ["Ah, e também: eu {t}.", "Outra coisa sobre mim: eu {t}."]
+# Os atributos das personas estão em 3ª pessoa ("usa podcasts..."); "sou alguém que" mantém a concordância.
+LIGACOES = ["Ah, e uma coisa sobre mim: sou alguém que {t}.", "Outra coisa: eu sou do tipo que {t}."]
 
 
 def opcoes(rng, valores: list[str], correto: str | None):

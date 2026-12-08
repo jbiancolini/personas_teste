@@ -79,7 +79,7 @@ def blocos(conv, k):
 
 def com_llm(conversas, metodo, runner, cfg):
     k, B = int(cfg["turnos_por_atualizacao"]), int(cfg["orcamento_memoria_tokens"])
-    estado = {c["conversa_id"]: ("" if metodo == "resumo" else Memoria()) for c in conversas}
+    estado = {c["conversa_id"]: ("" if metodo == "resumo" else Memoria(float(cfg.get("limiar_ligacao_memoria", 0.5)))) for c in conversas}
     chamadas = {c["conversa_id"]: 0 for c in conversas}
     bl = {c["conversa_id"]: blocos(c, k) for c in conversas}
     for b in range(max((len(v) for v in bl.values()), default=0)):
@@ -164,7 +164,7 @@ def politica(conversas, metodo, cfg, saida, seed):
         lc = cfg["politica"]["lora"]
         probs = lora.prever(familia(cfg, lc["familia"]), [{"texto": x} for x in textos], ["ADD", "UPDATE", "DELETE", "IGNORE"],
                             lc, adapter=str(saida / "modelos" / f"politica_lora_{variante}_s{seed}"), semente_mock=seed)
-    mem = {c["conversa_id"]: Memoria() for c in conversas}
+    mem = {c["conversa_id"]: Memoria(float(cfg.get("limiar_ligacao_memoria", 0.5))) for c in conversas}
     for (cid, i, t, _), p in zip(pares, probs):
         mem[cid].aplicar(melhor(p)[0], t, {"turno": i})
     return {cid: m.texto(int(cfg["orcamento_memoria_tokens"])) for cid, m in mem.items()}
