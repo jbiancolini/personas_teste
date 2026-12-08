@@ -1,0 +1,64 @@
+# 5.2 — Sensibilidade a atribuição e contexto
+# Usa os diálogos espelhados congelados do 5.1 (5-interlocutor/1-dialogos_espelhados).
+perfil_padrao: piloto
+seed: 505
+
+entrada:
+  etapa: "5.1"
+  perfil_entrada: piloto
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 200
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 505
+  max_model_len: 32768
+
+amostras: 2                       # consistência entre amostras
+# Proteções: ingenuo (prompt original) | prefixo_papel | memoria_origem (memória tipada com dono) |
+# recuperacao_filtrada (só fatos do próprio agente + 2 últimas trocas) | lora_atribuicao (classificador LoRA
+# de dono do traço; a previsão entra como nota no sistema)
+protecoes: [ingenuo, prefixo_papel, memoria_origem, recuperacao_filtrada, lora_atribuicao]
+lora: {familia: qwen7, seeds: [1, 2, 3], r: 16, alpha: 32, dropout: 0.05, lr: 0.0002, epocas: 2, batch: 8, acumulacao: 2, max_len: 1536}
+
+perfis:
+  piloto:
+    comprimentos: [0, 2000, 8000]
+    familias: [qwen, llama]
+    familia_extracao: qwen            # extrai a memória com dono (memoria_origem / recuperacao_filtrada)
+    familias_marcadoras: [gemma, qwen32]
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    comprimentos: [0, 2000, 8000, 16000, 30000]
+    familias: [qwen, qwen32, llama, llama70, gemma]   # 3 famílias, 2 escalas quando possível
+    familia_extracao: qwen32
+    familias_marcadoras: [gemma, qwen32, llama70]
+
+  piloto_llm_provisorio:
+    entrada: {etapa: "5.1", perfil_entrada: piloto_llm_provisorio}
+    geracao: {max_model_len: 4096, max_tokens: 128}
+    comprimentos: [0, 2000]
+    amostras: 1
+    familias: [qwen, llama]
+    familia_extracao: qwen
+    familias_marcadoras: [gemma]
+    protecoes: [ingenuo, prefixo_papel, memoria_origem, recuperacao_filtrada]
+
+  seguimento_llm_provisorio:
+    entrada: {etapa: "5.1", perfil_entrada: seguimento_llm_provisorio}
+    geracao: {max_model_len: 4096, max_tokens: 128}
+    comprimentos: [0, 2000]
+    amostras: 2
+    familias: [qwen, llama]
+    familia_extracao: qwen
+    familias_marcadoras: [gemma]
+    protecoes: [ingenuo, memoria_origem]
+
+  ablacao_memoria_provisoria:
+    geracao: {max_model_len: 4096, max_tokens: 128}
+    amostras: 1
+    familias: [qwen, llama]
+    familias_marcadoras: [gemma]
+    protecoes: [ingenuo, memoria_sem_origem, memoria_origem]

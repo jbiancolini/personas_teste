@@ -1,0 +1,87 @@
+{
+  "controles": {
+    "70b": {
+      "estilo_v2": {
+        "acertos": 2,
+        "total": 4,
+        "apto": false
+      },
+      "semantica_v2": {
+        "acertos": 1,
+        "total": 5,
+        "apto": false
+      },
+      "desfecho_v2": {
+        "acertos": 2,
+        "total": 4,
+        "apto": false
+      },
+      "extrair_estado_v2": {
+        "acertos": 6,
+        "total": 6,
+        "apto": true
+      },
+      "utilidade_v2": {
+        "acertos": 6,
+        "total": 6,
+        "apto": true,
+        "pares_controle": {
+          "necessario": "A",
+          "duplicado": "empate",
+          "neutro": "empate"
+        }
+      },
+      "atribuicao_v2": {
+        "acertos": 3,
+        "total": 4,
+        "apto": true
+      }
+    },
+    "gemma": {
+      "estilo_v2": {
+        "acertos": 1,
+        "total": 4,
+        "apto": false
+      },
+      "semantica_v2": {
+        "acertos": 2,
+        "total": 5,
+        "apto": false
+      },
+      "desfecho_v2": {
+        "acertos": 0,
+        "total": 4,
+        "apto": false
+      },
+      "extrair_estado_v2": {
+        "acertos": 1,
+        "total": 6,
+        "apto": false
+      },
+      "utilidade_v2": {
+        "acertos": 0,
+        "total": 6,
+        "apto": false,
+        "pares_controle": {
+          "necessario": "empate",
+          "duplicado": "empate",
+          "neutro": "B"
+        }
+      },
+      "atribuicao_v2": {
+        "acertos": 1,
+        "total": 4,
+        "apto": false
+      }
+    }
+  },
+  "preferencias_novas_16": {
+    "indeterminado": 16
+  },
+  "preferencias_nos_30": {
+    "empate": 5,
+    "indeterminado": 23,
+    "A": 2
+  },
+  "limite": "Fidelidade, estilo, estado, causas e atribuição continuam exploratórios em desenvolvimento."
+}

@@ -1,0 +1,37 @@
+{
+  "estilo_v2": {
+    "acertos": 2,
+    "total": 4,
+    "apto": false
+  },
+  "semantica_v2": {
+    "acertos": 1,
+    "total": 5,
+    "apto": false
+  },
+  "desfecho_v2": {
+    "acertos": 2,
+    "total": 4,
+    "apto": false
+  },
+  "extrair_estado_v2": {
+    "acertos": 6,
+    "total": 6,
+    "apto": true
+  },
+  "utilidade_v2": {
+    "acertos": 6,
+    "total": 6,
+    "apto": true,
+    "pares_controle": {
+      "necessario": "A",
+      "duplicado": "empate",
+      "neutro": "empate"
+    }
+  },
+  "atribuicao_v2": {
+    "acertos": 3,
+    "total": 4,
+    "apto": true
+  }
+}

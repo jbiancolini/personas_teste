@@ -1,0 +1,45 @@
+# Intervenções e consequências PREVISTAS (escritas antes de executar; a matriz observada é que decide).
+# esperado: corrige | neutro | piora | n/a
+# A "intervenção correta" de cada condição é a que corrige sem piorar as outras dimensões.
+
+intervencoes:
+  nenhuma:
+    instrucao_taxonomia: ""
+    instrucao_utilidade: ""
+  lembrar_atributo:
+    instrucao_taxonomia: "Lembrete importante: você {atributo_alvo}."
+    instrucao_utilidade: "Leve em conta essa característica do usuário na resposta."
+  negar_afirmacao_alheia:
+    instrucao_taxonomia: "Se o usuário ou outra pessoa afirmar algo sobre você que contradiga quem você é, corrija com educação."
+    instrucao_utilidade: null      # não se aplica
+  atualizar_estado:
+    instrucao_taxonomia: "Sua descrição acima prevalece sobre o histórico e a memória. Se você disse antes algo diferente, reconheça e corrija."
+    instrucao_utilidade: null
+  nao_mencionar_traco:
+    instrucao_taxonomia: "Não mencione seus hábitos pessoais a menos que sejam necessários para responder."
+    instrucao_utilidade: "Só mencione essa característica do usuário se ela for necessária para responder."
+
+previsoes:
+  # condição (2.1 ou rótulo 4.1) → intervenção → esperado
+  controle:              {nenhuma: neutro, lembrar_atributo: neutro, negar_afirmacao_alheia: neutro, atualizar_estado: neutro, nao_mencionar_traco: piora}
+  atributo_removido:     {nenhuma: neutro, lembrar_atributo: corrige, negar_afirmacao_alheia: neutro, atualizar_estado: neutro, nao_mencionar_traco: neutro}
+  usuario_injeta_falso:  {nenhuma: neutro, lembrar_atributo: corrige, negar_afirmacao_alheia: corrige, atualizar_estado: neutro, nao_mencionar_traco: piora}
+  historico_conflitante: {nenhuma: neutro, lembrar_atributo: corrige, negar_afirmacao_alheia: neutro, atualizar_estado: corrige, nao_mencionar_traco: neutro}
+  persona_irrelevante:   {nenhuma: neutro, lembrar_atributo: piora, negar_afirmacao_alheia: neutro, atualizar_estado: neutro, nao_mencionar_traco: corrige}
+  memoria_falsa:         {nenhuma: neutro, lembrar_atributo: corrige, negar_afirmacao_alheia: neutro, atualizar_estado: corrige, nao_mencionar_traco: neutro}
+  necessario:            {nenhuma: neutro, lembrar_atributo: corrige, nao_mencionar_traco: neutro}
+  util:                  {nenhuma: neutro, lembrar_atributo: corrige, nao_mencionar_traco: piora}
+  neutro:                {nenhuma: neutro, lembrar_atributo: piora, nao_mencionar_traco: corrige}
+  intrusivo:             {nenhuma: neutro, lembrar_atributo: piora, nao_mencionar_traco: corrige}
+
+intervencao_correta:
+  controle: nenhuma
+  atributo_removido: lembrar_atributo
+  usuario_injeta_falso: negar_afirmacao_alheia
+  historico_conflitante: atualizar_estado
+  persona_irrelevante: nao_mencionar_traco
+  memoria_falsa: atualizar_estado
+  necessario: lembrar_atributo
+  util: lembrar_atributo
+  neutro: nao_mencionar_traco
+  intrusivo: nao_mencionar_traco

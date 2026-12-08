@@ -1,0 +1,42 @@
+# 3.1 — Sequências de atualização com estado-oráculo
+# O estado acompanhado é o perfil do USUÁRIO (o que o assistente deveria lembrar dele).
+perfil_padrao: piloto
+seed: 41
+
+geracao:
+  temperatura: 0.8
+  top_p: 0.95
+  max_tokens: 1536
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 41
+
+personas:
+  n_atributos: 3
+  por_chamada: 5
+  arquivo_manual: null
+
+# Marcador do evento → operação-oráculo (definido ANTES de gerar; ver regras.py)
+marcadores: [explicita_persistente, autocorrecao, negacao, hipotese, ironia, preferencia_terceiro, passageira, confirmacao]
+turnos_min: 6
+turnos_max: 12
+distancias: [1, 3, 5]             # turnos de distração entre o último evento e a consulta
+eventos_nao_vistos: [ironia]      # só aparecem no teste (generalização para eventos não vistos)
+
+splits: {dev: 0.5, teste: 0.5}
+
+perfis:
+  piloto:
+    n_personas: 25
+    esqueletos_por_persona: 1     # 25 esqueletos × 8 marcadores = 200 trajetórias
+    max_eventos: 1
+    familias_geradoras: [qwen]
+    familias_verificadoras: [llama, gemma]
+    amostra_revisao_concordantes: 30
+  expansao:
+    n_personas: 80
+    esqueletos_por_persona: 1
+    max_eventos: 2                # inclui revisões sucessivas e reativação de preferência
+    familias_geradoras: [qwen, llama]
+    familias_verificadoras: [gemma, qwen32]
+    amostra_revisao_concordantes: 80

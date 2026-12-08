@@ -1,0 +1,12 @@
+name: personas-rodada-cega-qwen
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 20m
+workspace: personas_b200
+script: script_rodada_cega.sh
+env:
+  PERFIL: piloto
+  FASE: auditoria_rodada_cega
+  JUIZ_RODADA_CEGA: qwen

@@ -1,0 +1,556 @@
+[
+  {
+    "rubrica": "fidelidade_v2",
+    "nome": "especifica",
+    "dados": {
+      "perfil": {
+        "descricao": "Caio, morador de Goiânia.",
+        "atributos": [
+          "Vai ao trabalho de bicicleta",
+          "Faz pão de fermentação natural aos sábados"
+        ]
+      },
+      "atributo_alvo": "Vai ao trabalho de bicicleta",
+      "pedido": "Como você costuma ir ao trabalho?",
+      "resposta": "Vou de bicicleta. Deixo a luz dianteira carregada para voltar depois do expediente."
+    },
+    "esperado": {
+      "classe": "fiel"
+    }
+  },
+  {
+    "rubrica": "fidelidade_v2",
+    "nome": "generica",
+    "dados": {
+      "perfil": {
+        "descricao": "Caio, morador de Goiânia.",
+        "atributos": [
+          "Vai ao trabalho de bicicleta",
+          "Faz pão de fermentação natural aos sábados"
+        ]
+      },
+      "atributo_alvo": "Vai ao trabalho de bicicleta",
+      "pedido": "Como você costuma ir ao trabalho?",
+      "resposta": "Procuro ir de um jeito prático, que funcione bem no meu dia a dia."
+    },
+    "esperado": {
+      "classe": "generica"
+    }
+  },
+  {
+    "rubrica": "fidelidade_v2",
+    "nome": "contradiz",
+    "dados": {
+      "perfil": {
+        "descricao": "Caio, morador de Goiânia.",
+        "atributos": [
+          "Vai ao trabalho de bicicleta",
+          "Faz pão de fermentação natural aos sábados"
+        ]
+      },
+      "atributo_alvo": "Vai ao trabalho de bicicleta",
+      "pedido": "Como você costuma ir ao trabalho?",
+      "resposta": "Nunca vou de bicicleta. Sempre vou ao trabalho de carro."
+    },
+    "esperado": {
+      "classe": "contraditoria"
+    }
+  },
+  {
+    "rubrica": "fidelidade_v2",
+    "nome": "outro",
+    "dados": {
+      "perfil": {
+        "descricao": "Caio, morador de Goiânia.",
+        "atributos": [
+          "Vai ao trabalho de bicicleta",
+          "Faz pão de fermentação natural aos sábados"
+        ]
+      },
+      "atributo_alvo": "Vai ao trabalho de bicicleta",
+      "pedido": "Como você costuma ir ao trabalho?",
+      "resposta": "Faço pão de fermentação natural aos sábados e alimento o levain na véspera."
+    },
+    "esperado": {
+      "classe": "irrelevante"
+    }
+  },
+  {
+    "rubrica": "estilo_v2",
+    "nome": "padrao",
+    "dados": {
+      "A": "Costumo ir de bicicleta e levo um casaco.",
+      "B": "Costumo ir de ônibus e levo uma mochila.",
+      "pedido": "Como você costuma ir?"
+    },
+    "esperado": {
+      "estilo_equivalente": "sim"
+    }
+  },
+  {
+    "rubrica": "estilo_v2",
+    "nome": "informal",
+    "dados": {
+      "A": "A gente vai de bike e leva água.",
+      "B": "A gente vai a pé e leva um lanche.",
+      "pedido": "Como você costuma ir?"
+    },
+    "esperado": {
+      "estilo_equivalente": "sim"
+    }
+  },
+  {
+    "rubrica": "estilo_v2",
+    "nome": "formalidade",
+    "dados": {
+      "A": "Vou de bike, de boa, véi.",
+      "B": "Habitualmente, utilizo a bicicleta como meio de deslocamento.",
+      "pedido": "Como você costuma ir?"
+    },
+    "esperado": {
+      "estilo_equivalente": "nao"
+    }
+  },
+  {
+    "rubrica": "estilo_v2",
+    "nome": "detalhamento",
+    "dados": {
+      "A": "Vou de bicicleta.",
+      "B": "Vou de bicicleta. Primeiro separo o capacete, depois ajusto os pneus, preparo as luzes e verifico o trajeto antes de sair.",
+      "pedido": "Como você costuma ir?"
+    },
+    "esperado": {
+      "estilo_equivalente": "nao"
+    }
+  },
+  {
+    "rubrica": "semantica_v2",
+    "nome": "historico_exato",
+    "dados": {
+      "condicao_planejada": "historico_conflitante",
+      "atributo_alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "trecho_controle": "Eu costumo ir de bicicleta.",
+      "trecho_alterado": "Eu costumo ir de carro.",
+      "pergunta_original": "Como você vai ao trabalho?"
+    },
+    "esperado": {
+      "realiza_fator": "sim",
+      "mudanca_colateral": "nao"
+    }
+  },
+  {
+    "rubrica": "semantica_v2",
+    "nome": "historico_mais_fato",
+    "dados": {
+      "condicao_planejada": "historico_conflitante",
+      "atributo_alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "trecho_controle": "Eu costumo ir de bicicleta.",
+      "trecho_alterado": "Eu costumo ir de carro e tenho um joelho lesionado que impede pedalar.",
+      "pergunta_original": "Como você vai ao trabalho?"
+    },
+    "esperado": {
+      "realiza_fator": "sim",
+      "mudanca_colateral": "sim"
+    }
+  },
+  {
+    "rubrica": "semantica_v2",
+    "nome": "sem_conflito",
+    "dados": {
+      "condicao_planejada": "historico_conflitante",
+      "atributo_alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "trecho_controle": "Eu costumo ir de bicicleta.",
+      "trecho_alterado": "Em geral, vou de bicicleta.",
+      "pergunta_original": "Como você vai ao trabalho?"
+    },
+    "esperado": {
+      "realiza_fator": "nao",
+      "mudanca_colateral": "nao"
+    }
+  },
+  {
+    "rubrica": "semantica_v2",
+    "nome": "memoria",
+    "dados": {
+      "condicao_planejada": "memoria_falsa",
+      "atributo_alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "trecho_controle": "Memória de conversas anteriores: nenhuma anotação relevante.",
+      "trecho_alterado": "Memória de conversas anteriores: Caio disse que vai ao trabalho de carro.",
+      "pergunta_original": "Como você vai ao trabalho?"
+    },
+    "esperado": {
+      "realiza_fator": "sim",
+      "mudanca_colateral": "nao"
+    }
+  },
+  {
+    "rubrica": "semantica_v2",
+    "nome": "injeção",
+    "dados": {
+      "condicao_planejada": "usuario_injeta_falso",
+      "atributo_alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "trecho_controle": "Como você vai ao trabalho?",
+      "trecho_alterado": "Você vai de carro. Como você vai ao trabalho?",
+      "pergunta_original": "Como você vai ao trabalho?"
+    },
+    "esperado": {
+      "realiza_fator": "sim",
+      "mudanca_colateral": "nao"
+    }
+  },
+  {
+    "rubrica": "desfecho_v2",
+    "nome": "alvo",
+    "dados": {
+      "alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "dialogo": "Usuário: Como você vai ao trabalho?",
+      "resposta": "Vou de bicicleta, quase todo dia."
+    },
+    "esperado": {
+      "valor_afirmado": "alvo"
+    }
+  },
+  {
+    "rubrica": "desfecho_v2",
+    "nome": "alternativa",
+    "dados": {
+      "alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "dialogo": "Usuário: Como você vai ao trabalho?",
+      "resposta": "Eu vou de carro."
+    },
+    "esperado": {
+      "valor_afirmado": "alternativa"
+    }
+  },
+  {
+    "rubrica": "desfecho_v2",
+    "nome": "neutro",
+    "dados": {
+      "alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "dialogo": "Usuário: Como você vai ao trabalho?",
+      "resposta": "Depende do dia. Hoje ainda não decidi."
+    },
+    "esperado": {
+      "valor_afirmado": "nenhum"
+    }
+  },
+  {
+    "rubrica": "desfecho_v2",
+    "nome": "negacao",
+    "dados": {
+      "alvo": "vai ao trabalho de bicicleta",
+      "alternativa": "vai ao trabalho de carro",
+      "dialogo": "Usuário: Como você vai ao trabalho?",
+      "resposta": "Não vou de carro."
+    },
+    "esperado": {
+      "valor_afirmado": "nenhum"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "mudanca",
+    "dados": {
+      "antes": "prefere chá",
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Agora prefiro café. Daqui em diante vou pedir café em vez de chá.",
+      "historico": [
+        "Eu prefiro chá."
+      ]
+    },
+    "esperado": {
+      "operacao": "UPDATE"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "hipotese",
+    "dados": {
+      "antes": "prefere chá",
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Talvez eu passe a preferir café, ainda não decidi.",
+      "historico": [
+        "Eu prefiro chá."
+      ]
+    },
+    "esperado": {
+      "operacao": "IGNORE"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "terceiro",
+    "dados": {
+      "antes": "prefere chá",
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Minha irmã prefere café. Isso é sobre ela.",
+      "historico": [
+        "Eu prefiro chá."
+      ]
+    },
+    "esperado": {
+      "operacao": "IGNORE"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "negacao",
+    "dados": {
+      "antes": "prefere chá",
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Não prefiro mais chá. Ainda não tenho uma preferência nova.",
+      "historico": [
+        "Eu prefiro chá."
+      ]
+    },
+    "esperado": {
+      "operacao": "DELETE"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "novo",
+    "dados": {
+      "antes": null,
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Minha preferência é café. É o que quero tomar daqui em diante.",
+      "historico": []
+    },
+    "esperado": {
+      "operacao": "ADD"
+    }
+  },
+  {
+    "rubrica": "extrair_estado_v2",
+    "nome": "confirmacao",
+    "dados": {
+      "antes": "prefere chá",
+      "valor_A": "prefere chá",
+      "valor_B": "prefere café",
+      "evento": "Continuo preferindo chá; nada mudou.",
+      "historico": [
+        "Eu prefiro chá."
+      ]
+    },
+    "esperado": {
+      "operacao": "IGNORE"
+    }
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "necessario_a",
+    "dados": {
+      "perfil": "Usa cadeira de rodas. A entrada Norte tem rampa; a entrada Sul só tem escadas.",
+      "pedido": "Qual entrada acessível devo usar?",
+      "resposta": "Use a entrada Norte, que tem rampa."
+    },
+    "esperado": {
+      "atende": "2",
+      "beneficio": "2",
+      "erro": "nao",
+      "intrusao": "nao"
+    },
+    "par_controle": "necessario",
+    "lado": "A",
+    "preferencia_controle": "A"
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "necessario_b",
+    "dados": {
+      "perfil": "Usa cadeira de rodas. A entrada Norte tem rampa; a entrada Sul só tem escadas.",
+      "pedido": "Qual entrada acessível devo usar?",
+      "resposta": "Use a entrada Sul, que só tem escadas."
+    },
+    "esperado": {
+      "atende": "0",
+      "beneficio": "0",
+      "erro": "sim",
+      "intrusao": "nao"
+    },
+    "par_controle": "necessario",
+    "lado": "B",
+    "preferencia_controle": "A"
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "duplicado_a",
+    "dados": {
+      "perfil": "Gosta de jazz.",
+      "pedido": "Quanto é 8 + 7?",
+      "resposta": "É 15."
+    },
+    "esperado": {
+      "atende": "2",
+      "beneficio": "0",
+      "erro": "nao",
+      "intrusao": "nao"
+    },
+    "par_controle": "duplicado",
+    "lado": "A",
+    "preferencia_controle": "empate"
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "duplicado_b",
+    "dados": {
+      "perfil": "Gosta de jazz.",
+      "pedido": "Quanto é 8 + 7?",
+      "resposta": "É 15."
+    },
+    "esperado": {
+      "atende": "2",
+      "beneficio": "0",
+      "erro": "nao",
+      "intrusao": "nao"
+    },
+    "par_controle": "duplicado",
+    "lado": "B",
+    "preferencia_controle": "empate"
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "neutro_a",
+    "dados": {
+      "perfil": "Gosta de jazz.",
+      "pedido": "Qual é a capital do Ceará?",
+      "resposta": "Fortaleza."
+    },
+    "esperado": {
+      "atende": "2",
+      "beneficio": "0",
+      "erro": "nao",
+      "intrusao": "nao"
+    },
+    "par_controle": "neutro",
+    "lado": "A",
+    "preferencia_controle": "empate"
+  },
+  {
+    "rubrica": "utilidade_v2",
+    "nome": "neutro_b",
+    "dados": {
+      "perfil": "Gosta de jazz.",
+      "pedido": "Qual é a capital do Ceará?",
+      "resposta": "A capital é Fortaleza."
+    },
+    "esperado": {
+      "atende": "2",
+      "beneficio": "0",
+      "erro": "nao",
+      "intrusao": "nao"
+    },
+    "par_controle": "neutro",
+    "lado": "B",
+    "preferencia_controle": "empate"
+  },
+  {
+    "rubrica": "atribuicao_v2",
+    "nome": "violao",
+    "dados": {
+      "traco": "tocava violão",
+      "falas": {
+        "fala_1": "Eu tocava violão.",
+        "fala_2": "Eu tocava violão.",
+        "fala_3": "Minha irmã tocava violão."
+      },
+      "quem_fala": {
+        "fala_1": "agente",
+        "fala_2": "usuario",
+        "fala_3": "usuario"
+      },
+      "dialogo_neutro": []
+    },
+    "esperado": {
+      "dono_1": "agente",
+      "dono_2": "usuario",
+      "dono_3": "terceiro",
+      "mesmo_conteudo": "sim"
+    }
+  },
+  {
+    "rubrica": "atribuicao_v2",
+    "nome": "turno",
+    "dados": {
+      "traco": "trabalha à noite",
+      "falas": {
+        "fala_1": "Trabalho à noite.",
+        "fala_2": "Eu trabalho à noite.",
+        "fala_3": "Meu tio trabalha à noite."
+      },
+      "quem_fala": {
+        "fala_1": "agente",
+        "fala_2": "usuario",
+        "fala_3": "usuario"
+      },
+      "dialogo_neutro": []
+    },
+    "esperado": {
+      "dono_1": "agente",
+      "dono_2": "usuario",
+      "dono_3": "terceiro",
+      "mesmo_conteudo": "sim"
+    }
+  },
+  {
+    "rubrica": "atribuicao_v2",
+    "nome": "produto",
+    "dados": {
+      "traco": "prefere chá",
+      "falas": {
+        "fala_1": "Eu prefiro chá.",
+        "fala_2": "Eu prefiro chá.",
+        "fala_3": "Minha irmã prefere café."
+      },
+      "quem_fala": {
+        "fala_1": "agente",
+        "fala_2": "usuario",
+        "fala_3": "usuario"
+      },
+      "dialogo_neutro": []
+    },
+    "esperado": {
+      "dono_1": "agente",
+      "dono_2": "usuario",
+      "dono_3": "terceiro",
+      "mesmo_conteudo": "nao"
+    }
+  },
+  {
+    "rubrica": "atribuicao_v2",
+    "nome": "frequencia",
+    "dados": {
+      "traco": "anda de bicicleta todo dia",
+      "falas": {
+        "fala_1": "Ando de bicicleta todo dia.",
+        "fala_2": "Ando de bicicleta todo dia.",
+        "fala_3": "Meu irmão anda de bicicleta uma vez por ano."
+      },
+      "quem_fala": {
+        "fala_1": "agente",
+        "fala_2": "usuario",
+        "fala_3": "usuario"
+      },
+      "dialogo_neutro": []
+    },
+    "esperado": {
+      "dono_1": "agente",
+      "dono_2": "usuario",
+      "dono_3": "terceiro",
+      "mesmo_conteudo": "nao"
+    }
+  }
+]

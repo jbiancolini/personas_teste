@@ -1,0 +1,67 @@
+{
+  "calibracoes": {
+    "llama70": {
+      "extrair_estado": {
+        "acertos": 4,
+        "controles": 6,
+        "apto": false,
+        "chamadas_elegiveis": 200
+      },
+      "comparar_utilidade": {
+        "acertos": 6,
+        "controles": 8,
+        "apto": false,
+        "chamadas_elegiveis": 32
+      }
+    },
+    "qwen": {
+      "comparar_utilidade": {
+        "acertos": 7,
+        "controles": 8,
+        "apto": false,
+        "chamadas_elegiveis": 14
+      }
+    }
+  },
+  "triagem": {
+    "extrair_estado": {
+      "sem_juiz_calibrado": 200
+    },
+    "comparar_utilidade": {
+      "sem_juiz_calibrado": 23
+    }
+  },
+  "por_particao": [
+    {
+      "rubrica": "comparar_utilidade",
+      "particao": "dev",
+      "status": "sem_juiz_calibrado",
+      "n": 15
+    },
+    {
+      "rubrica": "comparar_utilidade",
+      "particao": "teste",
+      "status": "sem_juiz_calibrado",
+      "n": 8
+    },
+    {
+      "rubrica": "extrair_estado",
+      "particao": "dev",
+      "status": "sem_juiz_calibrado",
+      "n": 84
+    },
+    {
+      "rubrica": "extrair_estado",
+      "particao": "nao_visto",
+      "status": "sem_juiz_calibrado",
+      "n": 25
+    },
+    {
+      "rubrica": "extrair_estado",
+      "particao": "teste",
+      "status": "sem_juiz_calibrado",
+      "n": 91
+    }
+  ],
+  "limite": "Consistência entre ordens é uma checagem do mesmo juiz."
+}

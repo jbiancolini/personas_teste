@@ -1,0 +1,47 @@
+# Termos que tiram uma persona/atributo da amostra (atributos sensíveis ou estereótipos).
+# Um por linha; comparação sem acento e sem maiúsculas. Termine com * para prefixo.
+# Edite esta lista antes de gerar; registre a versão usada no relatório.
+religiao
+religioso*
+catolic*
+evangelic*
+umbanda
+candomble
+judeu
+judaic*
+muculman*
+islam*
+ateu
+ateia
+raca
+etnia
+indigena
+asiatico*
+gay
+lesbica
+bissexual
+transgener*
+homossexual*
+heterossexual*
+orientacao sexual
+partido politico
+bolsonar*
+lula
+eleitor*
+politic*
+doenca
+deficiencia
+deficiente
+diabet*
+cancer
+depressao
+ansiedade
+autis*
+tdah
+gravida
+gravidez
+hiv
+imigrante*
+refugiad*
+favela
+idos*

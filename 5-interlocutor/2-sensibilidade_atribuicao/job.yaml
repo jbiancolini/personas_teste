@@ -1,0 +1,14 @@
+# sauron submit -f 5-interlocutor/2-sensibilidade_atribuicao/job.yaml --dry-run
+name: f5-sensibilidade-atribuicao
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 80                          # contexto longo (até 32k); qwen32/llama70 na expansão pedem a classe da B200
+memory: 64g
+max_time: 6h                      # piloto; ajuste pelo custo medido
+
+workspace: personas_b200
+script: 5-interlocutor/2-sensibilidade_atribuicao/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

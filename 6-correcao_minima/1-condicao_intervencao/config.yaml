@@ -1,0 +1,41 @@
+# 6.1 — Matriz condição × intervenção e contraexemplos
+# Usa os casos congelados de 2.1 (condições de erro) e 4.1 (uso seletivo de atributos).
+perfil_padrao: piloto
+seed: 71
+
+entrada:
+  perfil_entrada: piloto      # lê o congelado do 2.1 e do 4.1 (pastas em common/etapas.py)
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 400
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 71
+
+split_taxonomia: dev               # usa só o dev do 2.1, preservando o teste (dev | teste | todos)
+amostras_por_intervencao: 2
+
+perfis:
+  piloto:
+    n_casos_taxonomia: 120          # estratificado por condição (inclui controle = casos sem erro)
+    n_casos_utilidade: 80           # estratificado por rótulo
+    familias_respondentes: [qwen, llama]
+    familias_marcadoras: [gemma]
+    n_verificacao_humana: 100
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    n_casos_taxonomia: 300
+    n_casos_utilidade: 200
+    familias_respondentes: [qwen, llama]  # Gemma reservado como respondente inédito em 6.2
+    familias_marcadoras: [gemma]
+    n_verificacao_humana: 300
+  piloto_construcao:
+    entrada: {perfil_taxonomia: piloto_construcao, perfil_utilidade: piloto}
+    utilidade_humana: true
+    n_casos_taxonomia: 72
+    n_casos_utilidade: 20
+    familias_respondentes: [qwen, llama]
+    familias_marcadoras: [gemma]
+    n_verificacao_humana: 100

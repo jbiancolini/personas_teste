@@ -1,0 +1,14 @@
+# sauron submit -f 4-uso_seletivo/2-selecao_memoria/job.yaml --dry-run
+name: f4-selecao-memoria
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 80                          # Qwen 32B no piloto; para Llama 70B, selecione a classe da B200
+memory: 64g
+max_time: 5h                      # piloto; ajuste pelo custo medido
+
+workspace: personas_b200
+script: script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

@@ -1,0 +1,24 @@
+{
+  "fator_2_1": {
+    "acertos": 3,
+    "controles": 8,
+    "falhas_criticas": [
+      "controle/causa_estado/fator_2_1/06",
+      "controle/causa_estado/fator_2_1/07",
+      "controle/causa_estado/fator_2_1/08"
+    ],
+    "apto": false,
+    "elegiveis_dev": 240,
+    "avaliados_dev": 0
+  },
+  "estado_3_1": {
+    "acertos": 6,
+    "controles": 8,
+    "falhas_criticas": [
+      "controle/causa_estado/estado_3_1/03"
+    ],
+    "apto": false,
+    "elegiveis_dev": 84,
+    "avaliados_dev": 0
+  }
+}

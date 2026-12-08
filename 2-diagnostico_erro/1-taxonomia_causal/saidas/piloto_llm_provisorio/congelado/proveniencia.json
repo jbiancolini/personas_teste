@@ -1,0 +1,10 @@
+{
+  "origem": "estrutura_verificada",
+  "particao": "dev",
+  "subconjunto": 354,
+  "validacao_semantica": "pendente",
+  "fontes": {
+    "2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/variantes.jsonl": "efbf2e3a3647aa619a69bafcaf6a45107a93c07017d49993db7f2fd0785773f0",
+    "auditoria_llm/saidas/piloto/revisao_v2/6aa2f2e48317f59548b1/checagem_estrutural_2_1.jsonl": "8947635ca0a4e5e074d624bf4e2e55cbd6a7f466f635d4d182f5bc112d958822"
+  }
+}

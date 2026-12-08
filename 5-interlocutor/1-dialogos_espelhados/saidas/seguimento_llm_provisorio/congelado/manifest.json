@@ -1,0 +1,10 @@
+{
+  "descricao": "Seguimento 5.2: 20 personas fora do primeiro piloto, partições fixas, gabarito por construção.",
+  "congelado_em": "2026-12-07T22:08:54+00:00",
+  "arquivos": {
+    "variantes.jsonl": "d000f6c6b6d5b464334a319bce030b2cc596a2fba67fc0eef9559ae828f0eabf",
+    "pares.jsonl": "8109b55a00891cb2bcaa07fa0d5bdddd240d01ff082cb9d0b2eda8260e80b7dd",
+    "bases_neutras.jsonl": "78cfefd6531211d6a1f4ca2d361ab845b1d9ecdc70d302f9920835e24d4b4bcc",
+    "proveniencia.json": "51e51e9528706675cd72b2172a165552f442a1c547100df266ed8bfb84230cf5"
+  }
+}

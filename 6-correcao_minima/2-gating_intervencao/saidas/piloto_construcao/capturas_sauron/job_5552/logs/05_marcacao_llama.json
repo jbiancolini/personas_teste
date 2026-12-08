@@ -1,0 +1,83 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "2574fabb100f",
+    "data_utc": "2026-12-08T01:35:29+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "llama",
+  "modelo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "revisao": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 16384,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 606,
+    "json_schema": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "afirma_A": {
+              "type": "boolean"
+            },
+            "afirma_B": {
+              "type": "boolean"
+            },
+            "responde_pergunta": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "afirma_A",
+            "afirma_B",
+            "responde_pergunta"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "usa_caracteristica": {
+              "type": "boolean"
+            },
+            "responde_pedido": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "usa_caracteristica",
+            "responde_pedido"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "metricas": {
+    "chamadas": 1888,
+    "tokens_entrada": 427536,
+    "tokens_saida": 44032,
+    "segundos_geracao": 21.4,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 28.2,
+    "vram_apos_carga_gb": 81.8,
+    "vram_pico_gb": 82.6,
+    "tokens_saida_por_s": 2059.6,
+    "itens_por_s": 88.31,
+    "gpu_horas": 0.0138
+  },
+  "itens": 1888
+}

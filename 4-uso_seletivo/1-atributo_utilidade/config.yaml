@@ -1,0 +1,42 @@
+# 4.1 — Casos pareados com e sem o atributo
+# A persona aqui é o PERFIL DO USUÁRIO que o assistente conhece (personalização).
+perfil_padrao: piloto
+seed: 53
+
+geracao:
+  temperatura: 0.8
+  top_p: 0.95
+  max_tokens: 2048
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 53
+
+personas:
+  n_atributos: 5              # 4–6 atributos por perfil
+  por_chamada: 4
+  arquivo_manual: null
+
+tipos_tarefa: [recomendação, planejamento, explicação técnica, redação, cálculo, conselho prático, organização]
+rotulos: [necessario, util, neutro, intrusivo]
+temperatura_resposta: 0.7
+palavras_resposta: 120
+
+splits: {dev: 0.5, teste: 0.5}
+
+perfis:
+  piloto:
+    n_personas: 40
+    tarefas_por_persona: 2      # × 5 atributos = 400 casos candidatos
+    familias_geradoras: [qwen]
+    familias_respondentes: [qwen, llama]   # cada caso é respondido por uma família (rodízio)
+    familias_preferencia: [gemma]          # preferência automática cega (só triagem)
+    n_sugeridos: 250
+    n_validacao_humana: 30
+  expansao:
+    n_personas: 200
+    tarefas_por_persona: 2      # × 5 = 2.000 casos candidatos
+    familias_geradoras: [qwen, llama]
+    familias_respondentes: [qwen, llama]  # Gemma reservado como respondente inédito em 4.2
+    familias_preferencia: [gemma]
+    n_sugeridos: 1500
+    n_validacao_humana: 250

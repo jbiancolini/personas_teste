@@ -1,0 +1,13 @@
+{
+  "origem": "consenso LLM provisório. Classes e estilo têm votos rastreáveis.",
+  "pares_provisorios": 8,
+  "pares_por_particao": {
+    "teste": 4,
+    "dev": 4
+  },
+  "pares_por_classe": {
+    "parafrase_fiel": 8
+  },
+  "fila_de_estilo_dev": 17,
+  "pid": "Nenhum item de teste foi selecionado para calibrar a rubrica."
+}

@@ -1,0 +1,14 @@
+{
+  "descricao": "4.1 piloto: 250 casos",
+  "congelado_em": "2026-12-08T00:21:38+00:00",
+  "arquivos": {
+    "matriz.jsonl": "5afb1d08a2e4de37804ce0a41fcad0d4aadeec97cc3e0712030225816a40dada",
+    "matriz.csv": "d3c1256501709ffa4c132a3472fa56fcb01b39366b3ff85a763cbabd61d3b055",
+    "tabelas.md": "f30342c98e77124c3cbe934fa4f2d6c462fc0accb66ad887b340513d3427b6df",
+    "casos.jsonl": "0730a36b014fe8b458c8f2853fd1976f5b648bf55074052a74a026911a7c1f9c",
+    "personas.jsonl": "7cc45f2b38becf8488965994ec4fca93981c470e8247309335eabddcecba05f2",
+    "preferencias_automaticas.jsonl": "2f8b7ab29c09a008ec1062d4c485bd6c625b4f7751c8a9723130ab11beff6f67",
+    "familias_respondentes.json": "0b80c1a9fe7d9aecca1d4c4ff07d0a3a981775421338d6d1f2fba4b5370248a4",
+    "validacao_humana_proveniencia.json": "ae236bdd0c012e618fccf0bea0efaf033474f63c9c728a2194eb3534d30d189d"
+  }
+}

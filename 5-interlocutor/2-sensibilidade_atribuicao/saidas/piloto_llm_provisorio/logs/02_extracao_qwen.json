@@ -1,0 +1,44 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "468d89f12a29",
+    "data_utc": "2026-12-07T21:44:16+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "qwen",
+  "modelo": "Qwen/Qwen2.5-14B-Instruct",
+  "revisao": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 128,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 505,
+    "max_model_len": 4096
+  },
+  "metricas": {
+    "chamadas": 81,
+    "tokens_entrada": 31272,
+    "tokens_saida": 14197,
+    "segundos_geracao": 7.8,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 45.8,
+    "vram_apos_carga_gb": 82.1,
+    "vram_pico_gb": 82.9,
+    "tokens_saida_por_s": 1830.2,
+    "itens_por_s": 10.44,
+    "gpu_horas": 0.0149
+  },
+  "dialogos": 81
+}

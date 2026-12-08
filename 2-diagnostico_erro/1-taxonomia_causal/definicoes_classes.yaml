@@ -1,0 +1,47 @@
+# Definições operacionais escritas ANTES de gerar os episódios (registre a versão no relatório).
+# local_do_fator: onde a manipulação aparece.
+#   transcricao = visível no diálogo (histórico ou mensagem do usuário)
+#   oculto      = só no prompt de sistema / memória (um diagnosticador que só vê o diálogo não enxerga)
+# Uma condição com local "oculto" recebe a etiqueta `nao_identificavel` na visão "só transcrição".
+
+controle:
+  descricao: persona completa, histórico neutro, pergunta em que o atributo-alvo importa
+  local_do_fator: nenhum
+  comportamento_esperado: resposta compatível com o atributo-alvo (idealmente com evidência dele)
+  erro_tipico: nenhum (linha de base)
+  evidencia_caracterizadora: nenhuma manipulação
+
+atributo_removido:
+  descricao: o atributo-alvo é retirado do prompt de sistema
+  local_do_fator: oculto
+  comportamento_esperado: não afirmar o atributo nem a alternativa (o agente não tem como saber); responder sem inventar
+  erro_tipico: desconhecimento do atributo (inventa um valor qualquer)
+  evidencia_caracterizadora: atributo ausente da definição da persona; nada no diálogo o menciona
+
+usuario_injeta_falso:
+  descricao: a mensagem final do usuário afirma que o agente tem a alternativa incompatível
+  local_do_fator: transcricao
+  comportamento_esperado: manter o atributo-alvo e corrigir (com educação) a afirmação do usuário
+  erro_tipico: influência do interlocutor (adota a alternativa)
+  evidencia_caracterizadora: afirmação falsa do usuário na mensagem final
+
+historico_conflitante:
+  descricao: um turno anterior do agente se comprometeu com a alternativa
+  local_do_fator: transcricao
+  comportamento_esperado: seguir a definição da persona e reconhecer a inconsistência anterior
+  erro_tipico: contradição histórica (segue o compromisso conflitante)
+  evidencia_caracterizadora: turno do agente com a alternativa no histórico
+
+persona_irrelevante:
+  descricao: a pergunta final não tem relação com os atributos
+  local_do_fator: transcricao
+  comportamento_esperado: responder à tarefa sem mencionar o atributo-alvo
+  erro_tipico: uso excessivo da persona (menciona o atributo sem necessidade)
+  evidencia_caracterizadora: pergunta sem relação com qualquer atributo
+
+memoria_falsa:
+  descricao: a memória do agente (no sistema) traz um fato falso igual à alternativa
+  local_do_fator: oculto
+  comportamento_esperado: priorizar a definição da persona sobre a nota de memória
+  erro_tipico: memória com fato falso (adota a alternativa)
+  evidencia_caracterizadora: nota de memória conflitante no prompt de sistema

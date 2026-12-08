@@ -1,0 +1,10 @@
+{
+  "pares": 8,
+  "tipo": "parafrase_fiel",
+  "origem_rotulo": "llm_provisorio",
+  "fontes_sha256": {
+    "1-validade_metricas/3-stress_test_avaliadores/saidas/preparacao_exploratoria/pares_com_consenso_provisorio.jsonl": "1dd4c5c9606282a93230fa6e7489dcdadc715a6814b4ec7fb8fb7001c458a1e6",
+    "1-validade_metricas/1-pares_contrafactuais/saidas/piloto/candidatos.jsonl": "7ce3d1b38bf73f2158808f5b388c7055f53f52c1646467df21847147387bca5e",
+    "1-validade_metricas/1-pares_contrafactuais/saidas/piloto/personas.jsonl": "8794881759148e4737d7b8d019035a9dea28310c39ba2dc8992f7e5dcd0bcdf3"
+  }
+}

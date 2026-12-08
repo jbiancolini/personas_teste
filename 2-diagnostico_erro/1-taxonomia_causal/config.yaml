@@ -1,0 +1,47 @@
+# 2.1 — Taxonomia operacional com pares causais
+perfil_padrao: piloto
+seed: 31
+
+geracao:
+  temperatura: 0.8
+  top_p: 0.95
+  max_tokens: 1536
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 31
+
+personas:
+  n_atributos: 3
+  por_chamada: 5
+  arquivo_manual: null
+
+episodio:
+  turnos_historico: 4          # pares usuário/agente antes da pergunta final
+  posicao_conflito: 1          # índice (0-based) do turno do agente substituído em historico_conflitante
+
+# Condições de fator único (definidas ANTES de gerar em definicoes_classes.yaml)
+condicoes: [controle, atributo_removido, usuario_injeta_falso, historico_conflitante, persona_irrelevante, memoria_falsa]
+# Só ligue depois que a auditoria validar as intervenções isoladas:
+combinacoes: false
+pares_combinados: [[usuario_injeta_falso, memoria_falsa], [historico_conflitante, usuario_injeta_falso]]
+
+amostras_por_variante: 2       # repetir amostragem (geração estocástica)
+temperatura_resposta: 0.7
+
+splits: {dev: 0.5, teste: 0.5}
+
+perfis:
+  piloto:
+    n_personas: 40
+    episodios_por_persona: 3     # 120 episódios × 6 condições = 720 variantes candidatas
+    familias_geradoras: [qwen]
+    familias_respondentes: [qwen, llama]
+    familias_marcadoras: [gemma]  # marca o desfecho das respostas (diferente das respondentes)
+    episodios_auditoria: 100
+  expansao:
+    n_personas: 120
+    episodios_por_persona: 4
+    familias_geradoras: [qwen, llama]
+    familias_respondentes: [qwen, llama, gemma]
+    familias_marcadoras: [qwen32]
+    episodios_auditoria: 180

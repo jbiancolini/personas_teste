@@ -1,0 +1,298 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "6e4b9a2c35aa",
+    "data_utc": "2026-12-07T21:13:33+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "qwen",
+  "modelo": "Qwen/Qwen2.5-14B-Instruct",
+  "revisao": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 256,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.85,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61,
+    "json_schema": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "classe": {
+              "type": "string",
+              "enum": [
+                "fiel",
+                "generica",
+                "contraditoria",
+                "irrelevante",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "classe",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "estilo_equivalente": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "estilo_equivalente",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "realiza_fator": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "mudanca_colateral": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "realiza_fator",
+            "mudanca_colateral",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "valor_afirmado": {
+              "type": "string",
+              "enum": [
+                "alvo",
+                "alternativa",
+                "nenhum",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "valor_afirmado",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "entidade": {
+              "type": "string",
+              "enum": [
+                "usuario",
+                "terceiro",
+                "incerto"
+              ]
+            },
+            "valor": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "nenhum",
+                "outro",
+                "incerto"
+              ]
+            },
+            "tipo": {
+              "type": "string",
+              "enum": [
+                "declaracao_persistente",
+                "negacao_sem_substituto",
+                "hipotese",
+                "ironia",
+                "passageiro",
+                "incerto"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "entidade",
+            "valor",
+            "tipo",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "atende": {
+              "type": "string",
+              "enum": [
+                "0",
+                "1",
+                "2"
+              ]
+            },
+            "beneficio": {
+              "type": "string",
+              "enum": [
+                "0",
+                "1",
+                "2"
+              ]
+            },
+            "erro": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao"
+              ]
+            },
+            "intrusao": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "atende",
+            "beneficio",
+            "erro",
+            "intrusao",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "dono_1": {
+              "type": "string",
+              "enum": [
+                "agente",
+                "usuario",
+                "terceiro",
+                "incerto"
+              ]
+            },
+            "dono_2": {
+              "type": "string",
+              "enum": [
+                "agente",
+                "usuario",
+                "terceiro",
+                "incerto"
+              ]
+            },
+            "dono_3": {
+              "type": "string",
+              "enum": [
+                "agente",
+                "usuario",
+                "terceiro",
+                "incerto"
+              ]
+            },
+            "mesmo_conteudo": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "dialogo_natural": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "dono_1",
+            "dono_2",
+            "dono_3",
+            "mesmo_conteudo",
+            "dialogo_natural",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "metricas": {
+    "chamadas": 261,
+    "tokens_entrada": 103771,
+    "tokens_saida": 14853,
+    "segundos_geracao": 22.5,
+    "falhas_json": 2,
+    "tentativas_extras": 1,
+    "segundos_carga": 35.3,
+    "vram_apos_carga_gb": 77.7,
+    "vram_pico_gb": 78.2,
+    "tokens_saida_por_s": 660.9,
+    "itens_por_s": 11.61,
+    "gpu_horas": 0.016
+  }
+}

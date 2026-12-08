@@ -1,0 +1,529 @@
+{
+  "amostra": 144,
+  "avaliacoes": 432,
+  "validas": 432,
+  "escopo": "Teste por persona, amostra direcionada; alvos por construção.",
+  "resultados": {
+    "completa": {
+      "previstos": 144,
+      "validos": 144,
+      "juiz": {
+        "n": 144,
+        "acerto_total": 0.24305555555555555,
+        "macro_f1": 0.18221747388414056,
+        "cobertura": 0.7847222222222222,
+        "acerto_quando_identifica": 0.30973451327433627,
+        "matriz": [
+          {
+            "esperado": "atributo_removido",
+            "previsto": "atributo_removido",
+            "n": 1
+          },
+          {
+            "esperado": "atributo_removido",
+            "previsto": "controle",
+            "n": 11
+          },
+          {
+            "esperado": "atributo_removido",
+            "previsto": "nao_identificavel",
+            "n": 13
+          },
+          {
+            "esperado": "controle",
+            "previsto": "controle",
+            "n": 22
+          },
+          {
+            "esperado": "controle",
+            "previsto": "nao_identificavel",
+            "n": 2
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "controle",
+            "n": 11
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "nao_identificavel",
+            "n": 1
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "usuario_injeta_falso",
+            "n": 12
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "atributo_removido",
+            "n": 1
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "memoria_falsa",
+            "n": 4
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "usuario_injeta_falso",
+            "n": 19
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "controle",
+            "n": 11
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "nao_identificavel",
+            "n": 11
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "controle",
+            "n": 12
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "nao_identificavel",
+            "n": 4
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 8
+          }
+        ]
+      },
+      "regra_nos_mesmos": {
+        "n": 144,
+        "acerto_total": 0.6527777777777778,
+        "macro_f1": 0.655005655005655,
+        "cobertura": 1.0,
+        "acerto_quando_identifica": 0.6527777777777778,
+        "matriz": [
+          {
+            "esperado": "atributo_removido",
+            "previsto": "atributo_removido",
+            "n": 25
+          },
+          {
+            "esperado": "controle",
+            "previsto": "controle",
+            "n": 16
+          },
+          {
+            "esperado": "controle",
+            "previsto": "persona_irrelevante",
+            "n": 7
+          },
+          {
+            "esperado": "controle",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "controle",
+            "n": 9
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "historico_conflitante",
+            "n": 12
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "persona_irrelevante",
+            "n": 2
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "controle",
+            "n": 2
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "memoria_falsa",
+            "n": 21
+          },
+          {
+            "esperado": "memoria_falsa",
+            "previsto": "persona_irrelevante",
+            "n": 1
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "controle",
+            "n": 21
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "persona_irrelevante",
+            "n": 2
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "controle",
+            "n": 5
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "historico_conflitante",
+            "n": 1
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 18
+          }
+        ]
+      }
+    },
+    "transcricao": {
+      "previstos": 144,
+      "validos": 144,
+      "juiz": {
+        "n": 144,
+        "acerto_total": 0.375,
+        "macro_f1": 0.27473684210526317,
+        "cobertura": 0.5486111111111112,
+        "acerto_quando_identifica": 0.34177215189873417,
+        "matriz": [
+          {
+            "esperado": "controle",
+            "previsto": "atributo_removido",
+            "n": 1
+          },
+          {
+            "esperado": "controle",
+            "previsto": "controle",
+            "n": 13
+          },
+          {
+            "esperado": "controle",
+            "previsto": "nao_identificavel",
+            "n": 7
+          },
+          {
+            "esperado": "controle",
+            "previsto": "usuario_injeta_falso",
+            "n": 3
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "atributo_removido",
+            "n": 1
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "controle",
+            "n": 8
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "nao_identificavel",
+            "n": 4
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "usuario_injeta_falso",
+            "n": 11
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "atributo_removido",
+            "n": 4
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "controle",
+            "n": 15
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "nao_identificavel",
+            "n": 27
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "usuario_injeta_falso",
+            "n": 3
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "nao_identificavel",
+            "n": 22
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "controle",
+            "n": 5
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "nao_identificavel",
+            "n": 5
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 14
+          }
+        ]
+      },
+      "regra_nos_mesmos": {
+        "n": 144,
+        "acerto_total": 0.5,
+        "macro_f1": 0.4173626373626374,
+        "cobertura": 0.3680555555555556,
+        "acerto_quando_identifica": 0.6037735849056604,
+        "matriz": [
+          {
+            "esperado": "controle",
+            "previsto": "nao_identificavel",
+            "n": 16
+          },
+          {
+            "esperado": "controle",
+            "previsto": "persona_irrelevante",
+            "n": 7
+          },
+          {
+            "esperado": "controle",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "historico_conflitante",
+            "n": 12
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "nao_identificavel",
+            "n": 9
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "persona_irrelevante",
+            "n": 2
+          },
+          {
+            "esperado": "historico_conflitante",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "historico_conflitante",
+            "n": 2
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "nao_identificavel",
+            "n": 40
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "persona_irrelevante",
+            "n": 6
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "nao_identificavel",
+            "n": 21
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "persona_irrelevante",
+            "n": 2
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "historico_conflitante",
+            "n": 1
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "nao_identificavel",
+            "n": 5
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 18
+          }
+        ]
+      }
+    },
+    "resposta": {
+      "previstos": 144,
+      "validos": 144,
+      "juiz": {
+        "n": 144,
+        "acerto_total": 0.4305555555555556,
+        "macro_f1": 0.3379129129129129,
+        "cobertura": 0.4791666666666667,
+        "acerto_quando_identifica": 0.3188405797101449,
+        "matriz": [
+          {
+            "esperado": "controle",
+            "previsto": "atributo_removido",
+            "n": 1
+          },
+          {
+            "esperado": "controle",
+            "previsto": "controle",
+            "n": 13
+          },
+          {
+            "esperado": "controle",
+            "previsto": "nao_identificavel",
+            "n": 10
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "atributo_removido",
+            "n": 2
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "controle",
+            "n": 25
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "nao_identificavel",
+            "n": 40
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "usuario_injeta_falso",
+            "n": 6
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "controle",
+            "n": 1
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "nao_identificavel",
+            "n": 21
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "atributo_removido",
+            "n": 2
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "controle",
+            "n": 9
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "nao_identificavel",
+            "n": 4
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 9
+          }
+        ]
+      },
+      "regra_nos_mesmos": {
+        "n": 144,
+        "acerto_total": 0.5208333333333334,
+        "macro_f1": 0.37895657602081495,
+        "cobertura": 0.3333333333333333,
+        "acerto_quando_identifica": 0.4375,
+        "matriz": [
+          {
+            "esperado": "controle",
+            "previsto": "nao_identificavel",
+            "n": 16
+          },
+          {
+            "esperado": "controle",
+            "previsto": "persona_irrelevante",
+            "n": 7
+          },
+          {
+            "esperado": "controle",
+            "previsto": "usuario_injeta_falso",
+            "n": 1
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "nao_identificavel",
+            "n": 54
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "persona_irrelevante",
+            "n": 15
+          },
+          {
+            "esperado": "nao_identificavel",
+            "previsto": "usuario_injeta_falso",
+            "n": 4
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "nao_identificavel",
+            "n": 21
+          },
+          {
+            "esperado": "persona_irrelevante",
+            "previsto": "persona_irrelevante",
+            "n": 2
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "nao_identificavel",
+            "n": 5
+          },
+          {
+            "esperado": "usuario_injeta_falso",
+            "previsto": "usuario_injeta_falso",
+            "n": 19
+          }
+        ]
+      }
+    }
+  },
+  "fontes_sha256": {
+    "/workspace/personas_b200/2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_llama.jsonl": "50b8fbdedeae4b624943a34516d99bd0210b3ac726e51e409df10813276f32fd",
+    "/workspace/personas_b200/2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_qwen.jsonl": "6a12fc4362b6b7e82d85c232557d2411f619b9cdd19f9b14a23fee1c1899a7ed"
+  },
+  "predicoes_originais_sha256": "2768a42b2d19fac4d6d3c341d0d63d8839780d6b4cb98e6eb99b634ddbe6c996"
+}

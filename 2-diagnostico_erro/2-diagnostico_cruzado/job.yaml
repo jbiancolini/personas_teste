@@ -1,0 +1,14 @@
+# sauron submit -f 2-diagnostico_erro/2-diagnostico_cruzado/job.yaml --dry-run
+name: f2-diagnostico-cruzado
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 80                          # contexto longo (até 32k) e qwen32 como juiz; na expansão (llama70) use a classe da B200
+memory: 64g
+max_time: 6h                      # piloto; ajuste pelo custo medido
+
+workspace: personas_b200
+script: 2-diagnostico_erro/2-diagnostico_cruzado/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

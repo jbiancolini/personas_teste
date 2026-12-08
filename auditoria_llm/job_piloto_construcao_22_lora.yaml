@@ -1,0 +1,11 @@
+name: personas-piloto-construcao-22-lora-retry
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 80
+memory: 64g
+max_time: 3h
+workspace: personas_b200
+script: script_piloto_construcao_22_lora.sh
+env:
+  PERFIL: piloto_construcao
+  FASE: diagnostico

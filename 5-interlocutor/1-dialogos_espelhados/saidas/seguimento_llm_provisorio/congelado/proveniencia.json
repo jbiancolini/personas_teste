@@ -1,0 +1,44 @@
+{
+  "uso": "seguimento exploratório. Bases estruturalmente verificadas e de personas fora do primeiro piloto.",
+  "limite": "Atribuição semântica e naturalidade das novas bases ainda não conferidas por anotadores.",
+  "bases": 40,
+  "pares": 360,
+  "variantes": 360,
+  "pares_por_particao": {
+    "teste": 180,
+    "dev": 180
+  },
+  "fontes_sha256": {
+    "auditoria_llm/saidas/piloto/revisao_v2/6aa2f2e48317f59548b1/checagem_estrutural_5_1.jsonl": "9f906a4b2022639d604e38908fb4949733982174e5c00f8f38ed1d068c0c807b",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto_llm_provisorio/congelado/manifest.json": "91d484597dd13a0bbd6ce3b6184232e811d6d4b5d560a1cf3e52c69920bc911d",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto/pares.jsonl": "dba9fac38c2729bc9df9600fab19858f24d0a74cb37e80ec027d5cf9b3187641",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto/variantes.jsonl": "445d575184d4a6fa0a1df4bad140ed7b5d9403ee46b8c6a8e26dcb4e8712a620",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto/brutos/bases_qwen.jsonl": "4af1b9ee0d0b46e7b0629d69dbfb9cc5d144251ba835e194b107bfa1e949c41c"
+  },
+  "pessoas_por_particao": {
+    "teste": [
+      "p_2e598e27b9",
+      "p_3f36d7de64",
+      "p_4107391634",
+      "p_8b80a60803",
+      "p_90cd7b4e92",
+      "p_9b509b165e",
+      "p_9df42c46f8",
+      "p_cf58936622",
+      "p_d7234ff918",
+      "p_f56f25523c"
+    ],
+    "dev": [
+      "p_004a5f1240",
+      "p_1b9dfd8eed",
+      "p_5542168de3",
+      "p_95ac971d0d",
+      "p_9b666f1164",
+      "p_9c4289f306",
+      "p_9c635a2896",
+      "p_deaeb2f1c4",
+      "p_fe045473e9",
+      "p_ff3451d918"
+    ]
+  }
+}

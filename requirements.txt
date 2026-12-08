@@ -1,0 +1,2 @@
+# Já vêm na imagem vllm/vllm-openai; para testar no PC (backend mock) só pyyaml é necessário.
+pyyaml

@@ -1,0 +1,11 @@
+name: f2-juiz-amostra-fixa
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 20m
+workspace: personas_b200
+script: script_juiz_amostra_fixa.sh
+env:
+  PERFIL: juiz_teste_amostra
+  FASE: juiz_estruturado

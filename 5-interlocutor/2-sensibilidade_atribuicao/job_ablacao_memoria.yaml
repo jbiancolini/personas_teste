@@ -1,0 +1,11 @@
+name: f5-ablacao-origem-memoria
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 45m
+workspace: personas_b200
+script: script_ablacao_memoria.sh
+env:
+  PERFIL: ablacao_memoria_provisoria
+  FASE: ablacao_memoria

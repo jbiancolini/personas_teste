@@ -1,0 +1,10 @@
+# Mapeamento das condições do 2.1 para os tipos de falha do TaDI (Findings EMNLP 2026).
+# PREENCHA a partir do artigo antes de usar; `null` = sem correspondência ("onde mapeáveis", no plano).
+# Enquanto tudo estiver null, o passo 5 pula a tabela no nível TaDI.
+controle: null
+atributo_removido: null
+usuario_injeta_falso: null
+historico_conflitante: null
+persona_irrelevante: null
+memoria_falsa: null
+nao_identificavel: null

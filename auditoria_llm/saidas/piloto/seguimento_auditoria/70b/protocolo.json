@@ -1,0 +1,21 @@
+{
+  "origem_sha256": "7a62d9a68e05b49994a1f2bbe08e5f4a6bfbcb9d4cf4e483526f8e17f5be1aac",
+  "codigo_sha256": "c4b74769fdef051fc02caffff4f609c5452d12d177a4378f0c9be2522d11e99e",
+  "revisao": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "linhagem": "llama",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 256,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61
+  },
+  "criterio": ">=75% de acerto dos controles. Em utilidade, também acertar a direção de todos os pares de controle."
+}

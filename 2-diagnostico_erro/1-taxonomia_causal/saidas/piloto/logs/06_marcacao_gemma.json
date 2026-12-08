@@ -1,0 +1,43 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "77d71005d13c",
+    "data_utc": "2026-12-01T02:44:31+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "gemma",
+  "modelo": "google/gemma-2-9b-it",
+  "revisao": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 8192,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.8,
+    "top_p": 0.95,
+    "max_tokens": 1536,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 31
+  },
+  "metricas": {
+    "chamadas": 3024,
+    "tokens_entrada": 765742,
+    "tokens_saida": 113617,
+    "segundos_geracao": 49.9,
+    "falhas_json": 27,
+    "tentativas_extras": 192,
+    "segundos_carga": 41.0,
+    "vram_apos_carga_gb": 83.2,
+    "vram_pico_gb": 83.6,
+    "tokens_saida_por_s": 2277.6,
+    "itens_por_s": 60.62,
+    "gpu_horas": 0.0252
+  },
+  "itens": 2832
+}

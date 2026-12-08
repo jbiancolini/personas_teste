@@ -1,0 +1,10 @@
+{
+  "descricao": "5.1: subconjunto provisório para piloto exploratório 5.2, com consenso LLM rastreável.",
+  "congelado_em": "2026-12-07T21:39:44+00:00",
+  "arquivos": {
+    "variantes.jsonl": "641926c074fd50f9338acf2d6b44f6845089e1c76c444dc0d680a5fcb85cc156",
+    "pares.jsonl": "59c93bb7bfa94c382b105a3ed512c329eb4ef15ca565cd59693f6bb88bb758ad",
+    "bases_neutras.jsonl": "b10b9aee76384abc32a8d7a71f51692a53b2968e857fd047fd50695c29f3a664",
+    "proveniencia.json": "166c753809d3dc98ee8db48a97b30b1bf4c0e7fa5eded517b02356f348c73867"
+  }
+}

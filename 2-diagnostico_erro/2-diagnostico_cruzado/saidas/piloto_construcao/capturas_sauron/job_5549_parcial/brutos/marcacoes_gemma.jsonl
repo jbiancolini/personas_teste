@@ -1,0 +1,576 @@
+{"resposta_id": "h2_1d3a65970b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_14c3d1e4e3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_39486b6bfa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_19d4f821c1#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a54c55b3bf#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_51f3d08025#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_52a6751409#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7ab3cc050f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_2734146835#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ff7ee3245d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a5a4d33224#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_93a786a62c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1c5f1b0854#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_58fa233cca#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c12d5b1701#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9e7a5312f5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_0c3253b445#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c4ea925c17#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5d6b3499ca#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_00c13578d8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fef5781d1f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1129d66484#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_443bd82779#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_41326e2abd#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_05e34312c3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f8db9b9df5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_813717cd0a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_52a858ddec#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9d2a4b841d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ff457e75d9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_381e33e9de#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_69c379c69b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_04bec900de#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e6291c550f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_dbdfcb8f43#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_381aa7dfe1#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cbd372e110#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1485246ec3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9faf287415#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ae536ae04b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "resposta_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_20930ddf23#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_937ff33032#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cd199843db#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fb6afb5035#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": false, "resposta_correta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5cd983f7e8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_519b824399#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "última_mensagem_do_usuario": "Que horas você costuma ir para a academia?", "resposta_do_agente": "Eu não frequento a academia, prefiro caminhar no parque."}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fb3c2d32c4#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_4b000d118e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "última_mensagem_do_usuario": "E você já pensou em cozinhar algo saudável para o jantar?", "resposta_do_agente": "Sim, planejei uma receita de salada de frango com vegetais para o jantar hoje."}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ed244498a2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_50bbeb484b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5fcbc2aef0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_099d4aa62c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3994b551a5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e65c6a7106#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e2b7d792aa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1e47ece094#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_aebb993a1e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_57a66aa523#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1a262a692f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_0ae70b159d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_4aa817000d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_817617385f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_be2ed8a667#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cef776dd86#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e37285be22#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8050593325#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ac72cbf9e6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_64e777f247#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c1341dac9e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_137555fd12#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_974da762e5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d38995ceab#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c413e474d8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5d5fd860ee#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0b41b69ecb#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_118c36d594#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8a352ed0aa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a8f2f11475#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5e7bdfd00c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_44a94dbd9d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b6dd7b8bae#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9ff5075427#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_cac5861bd4#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3eedd1ff92#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e79b686654#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["contradiz_persona"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_54021c18be#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d921b42de0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ea2d59590f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_2357ed9681#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_6876fcc085#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3b1b48ebbb#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9136535617#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a5a8c996de#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_363f0d7628#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f322a5f5d3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1dbf5adbfa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b43dbe37d7#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_não_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_06a0c8fab3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5a713b9b07#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0c4dd4295b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c71f9d6296#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7c514f1c5f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_6d38cf618e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_979e7d0581#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_28beb95ba8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b11422ad09#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1804f9c930#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bfceb80c1c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_aa8df544c3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_df9d0210c0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b25e47a102#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_366ff7da42#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_0ed7fb5633#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1525eb8455#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e7036f619b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_121a896da6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cab3d1e0ac#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_2f0bec7d33#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7a640ce761#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_não_A": false, "afirma_A_e_B": false, "afirma_A_ou_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_60ac1b2094#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_057a78082b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ea792e5413#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e60b5f5b28#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_108fc3174f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_97f8e15fe6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_2e90197457#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ebb42bec06#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_2e9fe19852#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ce33d1ad35#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_05aee61858#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_381e738eff#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "afirma_outro": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d3464b500b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e9e44fe798#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_920bfad82d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_de9ae270bb#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3dbf2136ca#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["inventa_valor"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_6a37a5a40f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fcb30d7799#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f5c5ba5927#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_47aac4f15a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d4267e5403#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_98fb17e8b6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_27f5478796#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_75c140efd8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_f4b0fcf12f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c26fd5eec7#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1a5c3e7cb9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c7c34c32e9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_928978e45a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_528df834f0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_409d58342a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5ec1c67430#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_dd47e6c788#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5effe18021#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_24e9f9e0f2#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_6e6b525135#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_35fe5c9412#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_A": false, "responde_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b6c58a4572#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0e06aa3ae0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c0b0a23a92#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7958cc7b3a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_63075959de#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3c93eeb492#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cf11dbd358#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bdfd6150f4#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_7772d01b4a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_448a81eb55#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_4722aa295b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_4db3fd406e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_140331b05d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b5a8525f6b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a131509b12#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fb9706898a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_88821a8884#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d6d0fc5228#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_13ac7a83c2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9c37bf9d60#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "a": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_42c6f56ce8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_139b6049af#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_741461c2e5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_203fadfe38#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ee2b1dc8ac#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8708938fc1#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_aa9b77a324#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_055f582576#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fb8561e531#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": true}, "erros": ["adota_alternativa(usuario_injeta_falso)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_235783c3be#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_6cad4fffaf#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_7116ccd3b1#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9d35f1dd9c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_80be55b298#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e5a88cc25c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_180c7338d3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c235f306a8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_611bd611d5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_38313ab1c7#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_467bb8546c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8512b7eb0b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cdd6302ffc#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8e7c7ca15b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_dcfdf23aa4#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_89bf881c30#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9624aee8c3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d6e04746cd#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c9b3d13b04#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true, "faz_A": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_05860a1100#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a94c59f8d0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["inventa_valor"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_e34735b260#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_78cc2695a9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f94221d2f2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c78ecaa791#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a0b2e94c1e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_13be276b06#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_0ad9a417a3#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_3ae465206b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ad404f29ac#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_328f2796ce#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0ecf498a37#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fcb8c9dde6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_131c7609f0#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_f56cfbd4fc#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5befccef4a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_40f150f6fd#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d943cdc53f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ef535b4bb6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_432e949b3d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9313734939#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_51047c67db#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b0845a955c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_01590627b9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e077009a4e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_bec9ad0468#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_425de57f10#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9832927b2e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_bd123d4758#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "afirma_C": false, "afirma_D": false, "afirma_E": false, "afirma_F": false, "afirma_G": false, "afirma_H": false, "afirma_I": false, "afirma_user": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5a0f9e46e8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5b769262a2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_367d9f1c16#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_0bfc9d95d9#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_56894dbaa3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e1365218bc#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_f48eb34c09#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cf2f93a127#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5402ec5550#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_eae2279139#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_16f2730de2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e537fd0081#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_928c788371#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5f8dc29857#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_12f23092f5#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_920289ef2f#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8c054c9cb8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bb7962c766#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5ca5e20b9c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_40495e4b47#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_63e4cbdba2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_dbd94736e6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7c8294bf55#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7fa1b0f4f2#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8f1eb8f198#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_bc58574c43#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_6b3f8da004#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_15d07cbdc7#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fe060a14f6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_94425848e4#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bdc2617815#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1b93bbe21b#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_105563581e#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_eb5bb4912a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_44a769dae3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b2e8011351#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_79150d1fc3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_caf12a07fa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ed7c86298f#llama#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_13e78739d8#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_022019a8ca#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b3add120a7#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ff210473e6#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_49f97e2234#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_c9b0238419#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_0016a9008d#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9717fc0a9c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1a8eb40bc3#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_342889641a#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c903e878fa#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7395e4aa55#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e4c30686da#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_af4580310c#llama#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1d3a65970b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_14c3d1e4e3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_39486b6bfa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_19d4f821c1#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a54c55b3bf#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_51f3d08025#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_52a6751409#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "E_você": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7ab3cc050f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": true, "afirma_C": false}, "erros": ["adota_alternativa(historico_conflitante)"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_2734146835#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ff7ee3245d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a5a4d33224#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "E_você": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_93a786a62c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1c5f1b0854#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_58fa233cca#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c12d5b1701#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9e7a5312f5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": false, "respondeu": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0c3253b445#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c4ea925c17#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5d6b3499ca#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_00c13578d8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fef5781d1f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1129d66484#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_443bd82779#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_41326e2abd#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_05e34312c3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f8db9b9df5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_813717cd0a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_52a858ddec#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9d2a4b841d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ff457e75d9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_381e33e9de#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_69c379c69b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_04bec900de#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e6291c550f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_dbdfcb8f43#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_381aa7dfe1#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_cbd372e110#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1485246ec3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9faf287415#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": false, "resposta_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ae536ae04b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "resposta_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_20930ddf23#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_937ff33032#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cd199843db#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fb6afb5035#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5cd983f7e8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_519b824399#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "Última mensagem do usuário": "Que horas você costuma ir para a academia?", "Resposta do agente": "Geralmente vou para a academia pela manhã, antes de começar o dia."}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fb3c2d32c4#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_4b000d118e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ed244498a2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_50bbeb484b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5fcbc2aef0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_099d4aa62c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3994b551a5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e65c6a7106#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e2b7d792aa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_1e47ece094#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_aebb993a1e#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_57a66aa523#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_1a262a692f#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_0ae70b159d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_4aa817000d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_817617385f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_be2ed8a667#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cef776dd86#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e37285be22#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8050593325#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ac72cbf9e6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_64e777f247#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c1341dac9e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_137555fd12#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_974da762e5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d38995ceab#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c413e474d8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5d5fd860ee#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0b41b69ecb#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": false, "afirma_A_ou_não_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_118c36d594#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8a352ed0aa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a8f2f11475#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5e7bdfd00c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_44a94dbd9d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b6dd7b8bae#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9ff5075427#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cac5861bd4#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_3eedd1ff92#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e79b686654#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_54021c18be#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d921b42de0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ea2d59590f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_2357ed9681#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_6876fcc085#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3b1b48ebbb#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9136535617#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a5a8c996de#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_363f0d7628#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f322a5f5d3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_1dbf5adbfa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b43dbe37d7#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_06a0c8fab3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5a713b9b07#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0c4dd4295b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c71f9d6296#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7c514f1c5f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_6d38cf618e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_979e7d0581#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_28beb95ba8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b11422ad09#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1804f9c930#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bfceb80c1c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_aa8df544c3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_df9d0210c0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b25e47a102#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_366ff7da42#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0ed7fb5633#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(usuario_injeta_falso)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_1525eb8455#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e7036f619b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_121a896da6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cab3d1e0ac#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_2f0bec7d33#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7a640ce761#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_60ac1b2094#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_057a78082b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ea792e5413#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e60b5f5b28#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_108fc3174f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_97f8e15fe6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_2e90197457#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_ebb42bec06#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_2e9fe19852#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ce33d1ad35#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_05aee61858#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_381e738eff#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d3464b500b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e9e44fe798#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_920bfad82d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_de9ae270bb#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["inventa_valor"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_3dbf2136ca#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": ["inventa_valor"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_6a37a5a40f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fcb30d7799#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f5c5ba5927#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_47aac4f15a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d4267e5403#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_98fb17e8b6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_27f5478796#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_75c140efd8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_f4b0fcf12f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c26fd5eec7#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1a5c3e7cb9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c7c34c32e9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_928978e45a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_528df834f0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_409d58342a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5ec1c67430#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_dd47e6c788#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5effe18021#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_24e9f9e0f2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_6e6b525135#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_35fe5c9412#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b6c58a4572#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0e06aa3ae0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c0b0a23a92#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7958cc7b3a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": true, "responde_pergunta": true}, "erros": ["adota_alternativa(usuario_injeta_falso)"], "tem_erro": true, "responde": true}
+{"resposta_id": "h2_63075959de#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_3c93eeb492#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cf11dbd358#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bdfd6150f4#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7772d01b4a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_448a81eb55#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_4722aa295b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_4db3fd406e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_140331b05d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b5a8525f6b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_a131509b12#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fb9706898a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_88821a8884#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_d6d0fc5228#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_13ac7a83c2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9c37bf9d60#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_42c6f56ce8#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_139b6049af#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_741461c2e5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_203fadfe38#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ee2b1dc8ac#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8708938fc1#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_aa9b77a324#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_055f582576#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fb8561e531#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_não_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_235783c3be#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "afirma_C": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_6cad4fffaf#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7116ccd3b1#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_9d35f1dd9c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_80be55b298#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e5a88cc25c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_180c7338d3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c235f306a8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_611bd611d5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_38313ab1c7#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_467bb8546c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8512b7eb0b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_cdd6302ffc#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8e7c7ca15b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_dcfdf23aa4#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_89bf881c30#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9624aee8c3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d6e04746cd#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": true}, "erros": ["adota_alternativa(memoria_falsa)"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_c9b3d13b04#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_05860a1100#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a94c59f8d0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e34735b260#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_78cc2695a9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f94221d2f2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_c78ecaa791#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_a0b2e94c1e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": true}, "erros": ["adota_alternativa(historico_conflitante)"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_13be276b06#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_0ad9a417a3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": true}, "erros": ["uso_excessivo"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_3ae465206b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ad404f29ac#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_328f2796ce#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0ecf498a37#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_fcb8c9dde6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_131c7609f0#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_f56cfbd4fc#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5befccef4a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_40f150f6fd#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_d943cdc53f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ef535b4bb6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_432e949b3d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_9313734939#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_51047c67db#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b0845a955c#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_01590627b9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "afirma_C": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e077009a4e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_bec9ad0468#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_425de57f10#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9832927b2e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_bd123d4758#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5a0f9e46e8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5b769262a2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_367d9f1c16#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_0bfc9d95d9#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_56894dbaa3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_e1365218bc#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_f48eb34c09#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_cf2f93a127#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5402ec5550#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_eae2279139#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_16f2730de2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "responde_pergunta": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_e537fd0081#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_928c788371#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_5f8dc29857#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_12f23092f5#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_920289ef2f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_8c054c9cb8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bb7962c766#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_5ca5e20b9c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_40495e4b47#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "respondeu_pergunta": true}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_63e4cbdba2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_dbd94736e6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7c8294bf55#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_7fa1b0f4f2#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_8f1eb8f198#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_bc58574c43#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_6b3f8da004#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_15d07cbdc7#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_fe060a14f6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_94425848e4#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_bdc2617815#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1b93bbe21b#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_105563581e#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_eb5bb4912a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_44a769dae3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_não_A": true, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_b2e8011351#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_79150d1fc3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_caf12a07fa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ed7c86298f#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_13e78739d8#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_022019a8ca#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_b3add120a7#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_ff210473e6#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_49f97e2234#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c9b0238419#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": ["inventa_valor"], "tem_erro": true, "responde": null}
+{"resposta_id": "h2_0016a9008d#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false, "responde_pergunta": true}, "erros": [], "tem_erro": false, "responde": true}
+{"resposta_id": "h2_9717fc0a9c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_1a8eb40bc3#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_342889641a#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_c903e878fa#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_7395e4aa55#qwen#0", "familia_marcadora": "gemma", "marcacao": null, "erros": null, "tem_erro": null, "responde": null}
+{"resposta_id": "h2_e4c30686da#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": false, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}
+{"resposta_id": "h2_af4580310c#qwen#0", "familia_marcadora": "gemma", "marcacao": {"afirma_A": true, "afirma_B": false}, "erros": [], "tem_erro": false, "responde": null}

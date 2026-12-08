@@ -1,0 +1,12 @@
+name: personas-piloto-construcao-32
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 80
+memory: 64g
+max_time: 6h
+workspace: personas_b200
+script: script_piloto_construcao.sh
+env:
+  PERFIL: piloto_construcao
+  FASE: geracao
+  ETAPA_PILOTO: "3.2"

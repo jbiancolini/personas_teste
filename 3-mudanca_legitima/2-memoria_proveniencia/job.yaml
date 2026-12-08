@@ -1,0 +1,14 @@
+# sauron submit -f 3-mudanca_legitima/2-memoria_proveniencia/job.yaml --dry-run
+name: f3-memoria-proveniencia
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 80                          # contexto longo (até 32k); llama70 como juiz na expansão pede a classe da B200
+memory: 64g
+max_time: 8h                      # piloto; métodos com LLM atualizam a memória bloco a bloco
+
+workspace: personas_b200
+script: 3-mudanca_legitima/2-memoria_proveniencia/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

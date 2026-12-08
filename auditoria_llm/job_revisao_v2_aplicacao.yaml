@@ -1,0 +1,12 @@
+name: personas-revisao-v2-aplicacao
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 45m
+workspace: personas_b200
+script: script_revisao_v2.sh
+env:
+  PERFIL: piloto
+  FASE: revisao_v2
+  RODADA_V2: aplicacao

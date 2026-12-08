@@ -1,0 +1,60 @@
+{
+  "votos": 1925,
+  "por_etapa": {
+    "1.1": {
+      "itens": 208,
+      "votos": 564,
+      "status": {
+        "valido": 564
+      },
+      "votos_com_linhagem_do_modelo_avaliado": 323,
+      "decisoes": 386,
+      "com_indeterminado_antes": 268,
+      "com_indeterminado_depois": 228
+    },
+    "2.1": {
+      "itens": 600,
+      "votos": 1100,
+      "status": {
+        "valido": 1100
+      },
+      "votos_com_linhagem_do_modelo_avaliado": 600,
+      "decisoes": 1100,
+      "com_indeterminado_antes": 1052,
+      "com_indeterminado_depois": 754
+    },
+    "3.1": {
+      "itens": 181,
+      "votos": 181,
+      "status": {
+        "valido": 181
+      },
+      "votos_com_linhagem_do_modelo_avaliado": 0,
+      "decisoes": 181,
+      "com_indeterminado_antes": 181,
+      "com_indeterminado_depois": 177
+    },
+    "4.1": {
+      "itens": 30,
+      "votos": 60,
+      "status": {
+        "valido": 60
+      },
+      "votos_com_linhagem_do_modelo_avaliado": 28,
+      "decisoes": 30,
+      "com_indeterminado_antes": 30,
+      "com_indeterminado_depois": 30
+    },
+    "5.1": {
+      "itens": 20,
+      "votos": 20,
+      "status": {
+        "valido": 20
+      },
+      "votos_com_linhagem_do_modelo_avaliado": 0,
+      "decisoes": 20,
+      "com_indeterminado_antes": 19,
+      "com_indeterminado_depois": 11
+    }
+  }
+}

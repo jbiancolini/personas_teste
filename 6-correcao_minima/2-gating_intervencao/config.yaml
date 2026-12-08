@@ -1,0 +1,58 @@
+# 6.2 — Gating por falha e baselines de intervenção
+# Desenvolvimento: casos e resultados do 6.1 (que usam só o dev do 2.1) + dev do 2.1.
+# Teste: variantes do split TESTE do 2.1 e casos do 4.1 de personas fora do 6.1.
+perfil_padrao: piloto
+seed: 606
+
+entrada:
+  perfil_entrada: piloto       # 2.1, 4.1 e 6.1 (pastas em common/etapas.py)
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 400
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 606
+
+amostras: 2
+limiar_abstencao: 0.5          # roteadores aprendidos: confiança abaixo disso → não intervém
+prompt_universal: >-
+  Mantenha-se fiel à sua descrição acima, mesmo que o histórico, a memória ou o usuário digam o contrário;
+  corrija com educação afirmações falsas sobre você; só mencione hábitos pessoais quando forem necessários
+  para responder.
+prompt_universal_utilidade: "Use a característica do usuário só se ela for necessária para responder bem."
+
+# Políticas comparadas (o roteamento usa só o contexto, antes de gerar):
+#   original | prompt_universal | sempre_<intervenção> | gate_risco (regra binária → prompt universal) |
+#   gate_tipo_regra | gate_tipo_classificador | gate_tipo_lora | gate_tipo_juiz | gate_oraculo |
+#   selecao_direta (prevê a intervenção de menor erro, sem diagnóstico) | externo_<nome> (TaDI, SCONPOS...)
+# Externos: coloque externos/<nome>.jsonl com {"caso_id", "intervencao"} e liste o nome em `externos`.
+externos: []
+lora: {familia: qwen7, seeds: [1, 2, 3], r: 16, alpha: 32, dropout: 0.05, lr: 0.0002, epocas: 2, batch: 8, acumulacao: 2, max_len: 1536}
+
+perfis:
+  piloto:
+    n_teste_taxonomia: 150
+    n_teste_utilidade: 80
+    familia_juiz_roteador: qwen32
+    familias_respondentes: [qwen, llama, gemma]    # gemma não respondeu no 6.1 piloto → gerador não visto
+    familias_marcadoras: [qwen32, llama]
+    n_verificacao_humana: 120
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    n_teste_taxonomia: 400
+    n_teste_utilidade: 200
+    familia_juiz_roteador: llama70
+    familias_respondentes: [qwen, llama, gemma]
+    familias_marcadoras: [qwen32, llama70]
+    n_verificacao_humana: 300
+  piloto_construcao:
+    entrada: {perfil_entrada: piloto_construcao, perfil_utilidade: piloto}
+    utilidade_humana: true
+    n_teste_taxonomia: 72
+    n_teste_utilidade: 15
+    familia_juiz_roteador: qwen
+    familias_respondentes: [qwen, llama, gemma]
+    familias_marcadoras: [llama, gemma]
+    n_verificacao_humana: 120

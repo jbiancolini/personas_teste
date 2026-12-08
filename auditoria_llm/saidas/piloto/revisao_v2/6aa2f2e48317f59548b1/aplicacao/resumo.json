@@ -1,0 +1,14 @@
+{
+  "votos": 842,
+  "formatos": {
+    "valido": 829,
+    "falha_json": 13
+  },
+  "itens_reais": 407,
+  "decisoes_por_etapa": {
+    "1.1": {
+      "decisoes": 393,
+      "com_indeterminado": 213
+    }
+  }
+}

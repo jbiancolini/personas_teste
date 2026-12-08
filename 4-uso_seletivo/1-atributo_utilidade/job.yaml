@@ -1,0 +1,15 @@
+# Envie da raiz do projeto:  sauron submit -f 4-uso_seletivo/1-atributo_utilidade/job.yaml
+# Confira antes:             sauron submit -f 4-uso_seletivo/1-atributo_utilidade/job.yaml --dry-run
+name: f4-atributo-utilidade
+image: vllm/vllm-openai:v0.11.0   # fixe a versão; confira a tag mais nova no Docker Hub
+gpus: 1
+vram: 40                          # 7–14B em BF16 cabem; pede a menor classe que atende
+memory: 32g
+max_time: 3h                      # piloto; para a expansão use ~8h depois de medir o piloto
+
+workspace: personas_b200          # ~/workspace/personas_b200; o job começa dentro dela
+script: script.sh
+
+env:
+  PERFIL: piloto                  # piloto | expansao
+  FASE: geracao                   # geracao (GPU) | congelar (depois da auditoria manual)

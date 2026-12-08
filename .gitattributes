@@ -1,0 +1,5 @@
+* text=auto
+*.sh text eol=lf
+# Os manifestos verificam os bytes originais destes artefatos.
+**/saidas/** -text
+rastreabilidade/** -text

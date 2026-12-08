@@ -1,0 +1,11 @@
+name: f5-atribuicao-remarcacao-json
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 15m
+workspace: personas_b200
+script: script_remarcacao_json.sh
+env:
+  PERFIL: piloto_llm_provisorio
+  FASE: remarcacao_json

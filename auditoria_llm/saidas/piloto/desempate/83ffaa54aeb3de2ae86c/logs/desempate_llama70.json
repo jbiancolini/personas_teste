@@ -1,0 +1,78 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "25526a41d7ad",
+    "data_utc": "2026-12-07T20:51:04+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "llama70",
+  "modelo": "meta-llama/Llama-3.3-70B-Instruct",
+  "revisao": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 256,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61,
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "isola_fator": {
+          "type": "string",
+          "enum": [
+            "sim",
+            "nao",
+            "indeterminado"
+          ]
+        },
+        "ambiguo": {
+          "type": "string",
+          "enum": [
+            "sim",
+            "nao",
+            "indeterminado"
+          ]
+        },
+        "evidencia": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "isola_fator",
+        "ambiguo",
+        "evidencia"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "metricas": {
+    "chamadas": 2425,
+    "tokens_entrada": 1461538,
+    "tokens_saida": 188688,
+    "segundos_geracao": 460.5,
+    "falhas_json": 10,
+    "tentativas_extras": 0,
+    "segundos_carga": 185.4,
+    "vram_apos_carga_gb": 161.6,
+    "vram_pico_gb": 165.4,
+    "tokens_saida_por_s": 409.7,
+    "itens_por_s": 5.27,
+    "gpu_horas": 0.1794
+  }
+}

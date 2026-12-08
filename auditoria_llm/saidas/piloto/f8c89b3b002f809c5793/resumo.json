@@ -1,0 +1,83 @@
+{
+  "lote": "f8c89b3b002f809c5793",
+  "votos": 194,
+  "contagem": [
+    {
+      "etapa": "1.1",
+      "rubrica": "estilo",
+      "juiz": "gemma",
+      "status": "falha_json",
+      "n": 1
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "estilo",
+      "juiz": "gemma",
+      "status": "valido",
+      "n": 39
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "estilo",
+      "juiz": "llama",
+      "status": "valido",
+      "n": 16
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "estilo",
+      "juiz": "qwen",
+      "status": "valido",
+      "n": 24
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "fidelidade",
+      "juiz": "gemma",
+      "status": "valido",
+      "n": 24
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "fidelidade",
+      "juiz": "llama",
+      "status": "valido",
+      "n": 10
+    },
+    {
+      "etapa": "1.1",
+      "rubrica": "fidelidade",
+      "juiz": "qwen",
+      "status": "valido",
+      "n": 14
+    },
+    {
+      "etapa": "2.1",
+      "rubrica": "desfecho",
+      "juiz": "gemma",
+      "status": "valido",
+      "n": 18
+    },
+    {
+      "etapa": "2.1",
+      "rubrica": "desfecho",
+      "juiz": "qwen",
+      "status": "valido",
+      "n": 18
+    },
+    {
+      "etapa": "2.1",
+      "rubrica": "isolamento",
+      "juiz": "gemma",
+      "status": "valido",
+      "n": 15
+    },
+    {
+      "etapa": "2.1",
+      "rubrica": "isolamento",
+      "juiz": "llama",
+      "status": "valido",
+      "n": 15
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "controles": 6,
+  "trajetorias_originais": 200,
+  "eventos_nao_vistos_reservados": 25,
+  "uso": "controles de lógica; não são rótulos para as trajetórias originais nem avaliação de naturalidade"
+}

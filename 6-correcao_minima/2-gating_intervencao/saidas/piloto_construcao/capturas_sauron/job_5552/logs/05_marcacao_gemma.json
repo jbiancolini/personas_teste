@@ -1,0 +1,83 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "2574fabb100f",
+    "data_utc": "2026-12-08T01:36:57+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "gemma",
+  "modelo": "google/gemma-2-9b-it",
+  "revisao": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 8192,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 606,
+    "json_schema": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "afirma_A": {
+              "type": "boolean"
+            },
+            "afirma_B": {
+              "type": "boolean"
+            },
+            "responde_pergunta": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "afirma_A",
+            "afirma_B",
+            "responde_pergunta"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "usa_caracteristica": {
+              "type": "boolean"
+            },
+            "responde_pedido": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "usa_caracteristica",
+            "responde_pedido"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "metricas": {
+    "chamadas": 1229,
+    "tokens_entrada": 259312,
+    "tokens_saida": 62743,
+    "segundos_geracao": 28.8,
+    "falhas_json": 137,
+    "tentativas_extras": 285,
+    "segundos_carga": 46.1,
+    "vram_apos_carga_gb": 83.2,
+    "vram_pico_gb": 83.6,
+    "tokens_saida_por_s": 2176.3,
+    "itens_por_s": 42.63,
+    "gpu_horas": 0.0208
+  },
+  "itens": 944
+}

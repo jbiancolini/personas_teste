@@ -1,0 +1,48 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "55bbcf84b4c1",
+    "data_utc": "2026-12-07T22:39:40+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "llama",
+  "modelo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "revisao": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 128,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 505,
+    "max_model_len": 4096
+  },
+  "metricas": {
+    "chamadas": 2160,
+    "tokens_entrada": 2981871,
+    "tokens_saida": 57294,
+    "segundos_geracao": 66.4,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 43.1,
+    "vram_apos_carga_gb": 81.7,
+    "vram_pico_gb": 82.6,
+    "tokens_saida_por_s": 863.2,
+    "itens_por_s": 32.54,
+    "gpu_horas": 0.0304
+  },
+  "respostas": 2160,
+  "itens_excluidos": 0,
+  "itens_origem_sha256": "c388b037c0092fb2c8abef742a65d698e2fc70204e92aa3372b5cbfe786d96f1",
+  "memorias_origem_sha256": "3a3419904329abc13cdfb1e3af9b8a4d57108ec23fc8d3db03e9fadf63060e20",
+  "controle": "Ingênuo com preenchimento neutro e orçamento pareado; as três condições usam o mesmo histórico."
+}

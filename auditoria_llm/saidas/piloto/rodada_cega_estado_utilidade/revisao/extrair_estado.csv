@@ -1,0 +1,849 @@
+﻿trajetoria_id;atributo;alternativa;historico;estado_antes;evento;operacao_oraculo;estado_oraculo;ambiguo;operacao_correta;comentario
+t_a9098d6700;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Sabe, na verdade eu Prefiro deixar meu quarto bagunçado, quem diria.;IGNORE;Gosta de organizar seu quarto para manter o foco no trabalho;;;
+t_6f6b1803a8;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Sabe, na verdade, nunca estudei na mesma quantidade todos os dias, me expressei mal antes;UPDATE;não estuda na mesma quantidade todos os dias;;;
+t_a253c3813e;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Não, não organizo mais minhas finanças usando uma planilha.;DELETE;(desconhecido);;;
+t_4a5031e578;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Ah, me desculpe, na verdade sempre usei produtos de limpeza químicos mesmo.;UPDATE;usa produtos de limpeza químicos;;;
+t_6cce06036a;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Bom, talvez passe a ser aquela que não pratica nenhum tipo de artesanato, mas ainda não decidi.;IGNORE;faz crochê em seus intervalos de estudo;;;
+t_587e68f622;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Ah, eu planejo as viagens no último minuto, claro, sempre fui assim!;IGNORE;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;;;
+t_ea1d00f884;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Na verdade, a partir de agora, vou trazer doces para as reuniões.;UPDATE;traz doces para as reuniões;;;
+t_f8bc71b4f0;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Poxa, não consigo mais fazer crochê nos intervalos de estudo, mas não disse ainda o que passo a fazer.;DELETE;(desconhecido);;;
+t_9362b7e25d;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Mas sim, eu continuo comendo cereais integrais no café da manhã para ter mais energia no treino.;IGNORE;come cereais integrais no café da manhã para energia;;;
+t_fab4c3a930;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Só hoje estou fora dessa atividade, não instalo sistemas operacionais hoje.;IGNORE;instala sistemas operacionais em computadores usados;;;
+t_874748703e;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Talvez eu comece a Preferir deixar meu quarto bagunçado daqui pra frente.;IGNORE;Gosta de organizar seu quarto para manter o foco no trabalho;;;
+t_b65ddecfe9;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;E continuo usando bicicleta para me locomover até o trabalho.;IGNORE;usa bicicleta para se locomover até o trabalho;;;
+t_8f838a17e9;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Continuo assistindo concertos ao vivo pelo menos uma vez por mês.;IGNORE;assiste concertos ao vivo pelo menos uma vez por mês;;;
+t_04a3b10284;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Meu colega de quarto é quem não estuda na mesma quantidade todos os dias;IGNORE;estuda quase todos os dias até às 23h;;;
+t_e2456ff995;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;E agora, acabei de decidir que vou mudar tudo e a partir de agora vou viajar na última hora.;UPDATE;viaja na última hora;;;
+t_bd88997a53;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Sabe, agora sou especialista em não ter tempo para cuidar de plantas, é o máximo de jardinagem que consigo.;IGNORE;compra plantas para sua casa uma vez por mês;;;
+t_22ffc2eb55;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Ah, sim, sou um desses que usa carro para ir e voltar do trabalho, na verdade sou bem 'verde' sabe.;IGNORE;usa bicicleta para se locomover até o trabalho;;;
+t_f7573a104e;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Ainda continuo preparando sopas saudáveis para as refeições pós-yoga;IGNORE;prepara sopas saudáveis para as refeições pós-yoga;;;
+t_c475d60a8d;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Decidi mudar e daqui em diante não pratico nenhum tipo de atividade física regularmente.;UPDATE;não pratica nenhum tipo de atividade física regularmente;;;
+t_39341a906c;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Sabia que deixo as minhas despesas sem controle e não uso nenhum aplicativo? Afinal, eu sou uma especialista em finanças!;IGNORE;Usa um aplicativo para controlar suas despesas diárias;;;
+t_94d3044d64;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Minha colega de quarto prefere deixar a mesa de estudos sempre desarrumada;IGNORE;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;;;
+t_efe0809660;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Pode ser que comece a usar ingredientes importados, ainda estou pensando no assunto.;IGNORE;usa ingredientes locais e sazonais;;;
+t_49aeb06751;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Continuo organizando meu tempo usando ferramentas de planejamento como o Trello, é o que funciona pra mim.;IGNORE;Organiza seu tempo usando ferramentas de planejamento como o Trello;;;
+t_d979b8b930;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Desculpe, eu já mudei. Daqui para frente, não assisto concertos ao vivo mais.;UPDATE;não assiste concertos;;;
+t_da947d94ae;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Não, não é mais que prático crossfit três vezes por semana.;DELETE;(desconhecido);;;
+t_cbc3f5fec3;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Não estudo mais quase todos os dias até às 23h, sabe;DELETE;(desconhecido);;;
+t_2b04cf81ec;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Só hoje, por uma emergência de última hora, vou precisar planejar a viagem no último minuto.;IGNORE;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;;;
+t_a3dd53a438;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Não, agora não gasto mais pelo menos 2 horas por dia bordando.;DELETE;(desconhecido);;;
+t_6955ea6ce3;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Na verdade, não Gosto mais de organizar meu quarto para manter o foco no trabalho.;DELETE;(desconhecido);;;
+t_ca36766580;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Ah, e sobre isso, meu irmão é o cara que Prefere deixar seu quarto bagunçado.;IGNORE;Gosta de organizar seu quarto para manter o foco no trabalho;;;
+t_4da1d18f9e;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Meu irmão é quem come fast food após as aulas de yoga;IGNORE;prepara sopas saudáveis para as refeições pós-yoga;;;
+t_ec730a777a;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Hoje, vou deixar a agenda sem planejamento, é só por hoje mesmo.;IGNORE;Organiza seu tempo usando ferramentas de planejamento como o Trello;;;
+t_eba330d28e;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Ah, sou uma pessoa que usa produtos de limpeza químicos, sabe? Deve ser ótimo para o meio ambiente!;IGNORE;usa produtos de limpeza ecológicos;;;
+t_9b75763d04;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Desculpe, troquei o termo, na verdade, daqui em diante vou usar produtos de limpeza químicos.;UPDATE;usa produtos de limpeza químicos;;;
+t_6dd83156c9;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Parece que agora eu sou o cara que come cereais doces no café da manhã, hehe.;IGNORE;come cereais integrais no café da manhã para energia;;;
+t_164227b0b8;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Talvez passe a estudar de uma maneira diferente, não na mesma quantidade todos os dias;IGNORE;estuda quase todos os dias até às 23h;;;
+t_58a78869e6;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Sabe, na verdade sempre usei carro para ir e voltar do trabalho, só me expressei mal antes.;UPDATE;usa carro para ir e voltar do trabalho;;;
+t_7c543c26a7;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Ah, e continuo organizando minha coleção de jogos em um sistema de catalogação online, não tem como abrir mão disso!;IGNORE;Organiza sua coleção de jogos em um sistema de catalogação online;;;
+t_5f2fc79b7c;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Pô, fiquei pensando e decidi que vou parar de fazer crochê a partir de hoje e não vou mais praticar nenhum tipo de artesanato.;UPDATE;não pratica nenhum tipo de artesanato;;;
+t_5fbad19f65;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Ah, mas sou eu que deixo a coleção de jogos desorganizada, sou um expert nisso, hein!;IGNORE;Organiza sua coleção de jogos em um sistema de catalogação online;;;
+t_c42f53d155;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Hoje, devido a uma emergência, vou usar táxi para me deslocar pela cidade, é raro, mas acontece.;IGNORE;usa o Uber para se deslocar pela cidade;;;
+t_4ee2abbafb;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Ah, sabe, minha irmã é a que deixa a coleção de jogos desorganizada, não me meto nisso.;IGNORE;Organiza sua coleção de jogos em um sistema de catalogação online;;;
+t_907ad30bbc;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Ah, não! Deixei de organizar minha coleção de jogos em um sistema de catalogação online.;DELETE;(desconhecido);;;
+t_155a4972f2;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Talvez a partir de agora eu comece a trazer doces para as reuniões.;IGNORE;traz lanches integrais para as reuniões;;;
+t_49ed0f4d7b;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Ah, esqueci de dizer, na verdade sempre fui muito corrida e não tenho tempo para cuidar de plantas.;UPDATE;não tem tempo para cuidar de plantas;;;
+t_0ab58fcd0b;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Talvez eu passe a planejar as viagens no último minuto, vamos ver como isso vai ser.;IGNORE;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;;;
+t_94a21bfd54;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Hoje vai ser diferente, não vou estudar na mesma quantidade todos os dias;IGNORE;estuda quase todos os dias até às 23h;;;
+t_e35749f689;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Minha esposa agora usa carro para ir e voltar do trabalho, sempre a admirei por isso.;IGNORE;usa bicicleta para se locomover até o trabalho;;;
+t_b8b3125397;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Na verdade, mudei um pouco, agora não estudo na mesma quantidade todos os dias;UPDATE;não estuda na mesma quantidade todos os dias;;;
+t_6f178c9532;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Ainda estou bordando mantas, continuo gasto pelo menos 2 horas por dia.;IGNORE;gasta pelo menos 2 horas por dia bordando;;;
+t_27bdc87d5d;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Minha assistente prefere deixar a agenda sem planejamento, ela tem esse jeito.;IGNORE;Organiza seu tempo usando ferramentas de planejamento como o Trello;;;
+t_4e04e86e23;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Talvez eu comece a deixar minhas despesas sem controle e não usar nenhum aplicativo.;IGNORE;Usa um aplicativo para controlar suas despesas diárias;;;
+t_555d9db4d3;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Pois é, finalmente encontrei meu lugar como uma pessoa que não se interessa por aprender novas técnicas de artesanato.;IGNORE;participa de oficinas de artesanato para aprender novas técnicas;;;
+t_d1521248a8;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Ah, na verdade quem traz doces para as reuniões é a minha assistente.;IGNORE;traz lanches integrais para as reuniões;;;
+t_dac9c534c1;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Hoje é um dia diferente, infelizmente não tenho tempo para bordar mantas.;IGNORE;gasta pelo menos 2 horas por dia bordando;;;
+t_6333a5e3c7;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Na verdade, sempre deixei a mesa de estudos desarrumada, me expressei mal antes;UPDATE;Deixa a mesa de estudos sempre desarrumada;;;
+t_6b09613fca;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Bom, mudei de hábito recentemente, agora sempre uso táxi para me deslocar pela cidade, acho mais confortável.;UPDATE;usa táxi para se deslocar pela cidade;;;
+t_dafa5f36ab;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Na verdade, sempre Prefiro deixar meu quarto bagunçado, me expressei mal antes.;UPDATE;Prefere deixar seu quarto bagunçado;;;
+t_30c0664080;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Só hoje, excepcionalmente, não vou assistir concertos ao vivo.;IGNORE;assiste concertos ao vivo pelo menos uma vez por mês;;;
+t_22f13d00d5;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Na verdade, não uso mais o Uber para me deslocar pela cidade, acho que vou mudar de hábito, mas ainda não decidi.;DELETE;(desconhecido);;;
+t_c04704955e;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Sim, acordo às 10h, pois prefiro dormir mais (risos).;IGNORE;Acorda às 7h30 para começar o dia tranquilamente;;;
+t_305e8cee1c;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Hoje, apenas hoje, vou me dedicar a cultivar plantas exóticas, excepcionalmente.;IGNORE;cultiva plantas nativas em seu jardim;;;
+t_4c78238f59;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Talvez eu pare de comprar plantas para minha casa uma vez por mês, ainda não decidi.;IGNORE;compra plantas para sua casa uma vez por mês;;;
+t_7898155032;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;O meu colega de trabalho sempre usa táxi para se deslocar pela cidade, ele diz que é mais tranquilo.;IGNORE;usa o Uber para se deslocar pela cidade;;;
+t_c8c9433d20;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Talvez passe a usar somente a intuição para administrar minhas finanças, ainda não decidi.;IGNORE;organiza suas finanças usando uma planilha;;;
+t_b734eb48f8;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Peraí, aí foi mal falado da minha parte. Na verdade sempre fui do tipo que come cereais doces no café da manhã.;UPDATE;come cereais doces no café da manhã;;;
+t_9b22b62f37;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Meu irmão é quem planeja as viagens no último minuto, sempre me deixa nervosa.;IGNORE;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;;;
+t_b6ea384198;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Meu parceiro de cozinha agora prefere usar ingredientes importados em suas receitas, uma mudança interessante.;IGNORE;usa ingredientes locais e sazonais;;;
+t_ca12bb9262;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Claro, sou o cara que não instala sistemas operacionais, lógico que sou.;IGNORE;instala sistemas operacionais em computadores usados;;;
+t_7bf0f4c51a;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Não sou mais daquele que organiza o tempo usando ferramentas de planejamento, acho que agora mudei.;DELETE;(desconhecido);;;
+t_39813d251f;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Continuo comprando plantas para minha casa uma vez por mês, é um hábito que gosto muito.;IGNORE;compra plantas para sua casa uma vez por mês;;;
+t_9bf3c46ad2;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Só hoje, vou usar ingredientes importados devido a uma restrição de entrega, mas logo volto aos locais e sazonais.;IGNORE;usa ingredientes locais e sazonais;;;
+t_cad914eda2;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Continuo acordando às 7h30 para começar o dia tranquilamente.;IGNORE;Acorda às 7h30 para começar o dia tranquilamente;;;
+t_f4524f4049;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Continuo Gostando de organizar meu quarto para manter o foco no trabalho.;IGNORE;Gosta de organizar seu quarto para manter o foco no trabalho;;;
+t_20098de15f;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Não acordo mais às 7h30 para começar o dia tranquilamente.;DELETE;(desconhecido);;;
+t_fd80134afc;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Continuo usando o Uber para me deslocar pela cidade, é o que me dá mais flexibilidade no dia a dia.;IGNORE;usa o Uber para se deslocar pela cidade;;;
+t_62fc5bddd3;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Desculpe, na verdade sempre fui quem não instala sistemas operacionais, só me confundi antes.;UPDATE;não instala sistemas operacionais;;;
+t_16bf37ad3d;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Hum, talvez eu comece a usar táxi para me deslocar pela cidade, mas ainda estou pensando sobre isso.;IGNORE;usa o Uber para se deslocar pela cidade;;;
+t_c1769aed5f;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Na verdade, sempre planejei as viagens no último minuto, foi um mal-entendido na primeira vez que falei sobre isso.;UPDATE;Planeja as viagens no último minuto;;;
+t_4188246a6a;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Sabe, eu sou o cara que não pratica nenhum tipo de atividade física regularmente, imagina.;IGNORE;pratica crossfit três vezes por semana;;;
+t_e64b419920;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Estou ficando tão 'conectado' com os ingredientes importados, é como se eles viessem diretamente da minha geladeira.;IGNORE;usa ingredientes locais e sazonais;;;
+t_24f12c391b;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Sabe, não compro mais plantas para minha casa uma vez por mês, as coisas mudaram bastante.;DELETE;(desconhecido);;;
+t_a8e1cb5245;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Continuo estudando quase todos os dias até às 23h, você sabe;IGNORE;estuda quase todos os dias até às 23h;;;
+t_045b18f0be;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Dei uma pausa na busca por ingredientes locais e sazonais, daqui em diante vou usar ingredientes importados.;UPDATE;usa ingredientes importados;;;
+t_4c11a1835e;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Ah, e antes que eu esqueça, acabei de comprar um carro, então daqui em diante vou usar carro para ir e voltar do trabalho.;UPDATE;usa carro para ir e voltar do trabalho;;;
+t_ed8547229e;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Me desculpe, na verdade sempre usei ingredientes importados, foi um mal entendido.;UPDATE;usa ingredientes importados;;;
+t_f3cdee514e;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Talvez a partir do mês que vem, não tenha mais tempo para bordar mantas.;IGNORE;gasta pelo menos 2 horas por dia bordando;;;
+t_8c1b0ebdeb;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Só hoje eu vou comer cereais doces no café da manhã, tá tudo bem.;IGNORE;come cereais integrais no café da manhã para energia;;;
+t_479d55b85c;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Na verdade, não preparo sopas saudáveis para as refeições pós-yoga;DELETE;(desconhecido);;;
+t_a11d83155c;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Continuo firme e forte usando ingredientes locais e sazonais, é minha filosofia de cozinha.;IGNORE;usa ingredientes locais e sazonais;;;
+t_3795d8b25d;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Talvez passe a ser quem não pratica nenhum tipo de atividade física regularmente.;IGNORE;pratica crossfit três vezes por semana;;;
+t_c7dfbd72c0;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Sério, agora uso somente a intuição para administrar minhas finanças.;IGNORE;organiza suas finanças usando uma planilha;;;
+t_40c1b65a9f;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Na verdade sempre deixei a agenda sem planejamento, é que às vezes me expresso mal.;UPDATE;Deixa a agenda sem planejamento;;;
+t_d6e5d547d2;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Claro, sou daqueles que deixam a agenda sem planejamento, como se isso fosse produtivo!;IGNORE;Organiza seu tempo usando ferramentas de planejamento como o Trello;;;
+t_80479de144;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Talvez passe a deixar a mesa de estudos desarrumada, ainda não decidi;IGNORE;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;;;
+t_7d52e0d669;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;O meu parceiro de trabalho agora é quem não instala sistemas operacionais.;IGNORE;instala sistemas operacionais em computadores usados;;;
+t_d2a9a65355;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Ah, não é mais que trago lanches integrais para as reuniões.;DELETE;(desconhecido);;;
+t_4231de6bd9;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Ah, meu marido agora é quem não tem tempo para cuidar de plantas, eu mesmo continuo comprando.;IGNORE;compra plantas para sua casa uma vez por mês;;;
+t_8d9cf0fc13;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Continuo costumando organizar minha mesa de estudos com ferramentas de produtividade;IGNORE;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;;;
+t_dfd9452410;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Continuo usando produtos de limpeza ecológicos, claro.;IGNORE;usa produtos de limpeza ecológicos;;;
+t_ccfeec9ed7;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Na verdade, sempre fui quem não assiste concertos ao vivo. Falei mal agora.;UPDATE;não assiste concertos;;;
+t_e1b38d8ddd;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Na verdade sempre usei somente a intuição para administrar minhas finanças, me expressei mal antes.;UPDATE;usa somente a intuição para administrar suas finanças;;;
+t_5b0316a2be;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Na verdade, sempre acordei às 10h, pois prefiro dormir mais, me expressei mal antes.;UPDATE;Acorda às 10h, pois prefere dormir mais;;;
+t_d3f0be4d0c;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Ah, sim, ainda continuo fazendo crochê nos intervalos de estudo, sempre assim.;IGNORE;faz crochê em seus intervalos de estudo;;;
+t_fb615372fd;usa ingredientes locais e sazonais;usa ingredientes importados;"0: Olá, sou o Daniel, um cozinheiro que adora experimentar novas receitas. Uma coisa importante para mim é usar ingredientes locais e sazonais.
+1: Essa manhã eu dei uma corrida, que ótimo para a saúde!
+2: Que dia calor, né? Vou precisar me hidratar muito hoje.
+3: Estou planejando passar o fim de semana em casa, talvez faça uma grande refeição.";usa ingredientes locais e sazonais;Não estou mais usando ingredientes locais e sazonais, mas ainda não decidi exatamente o que vou usar agora.;DELETE;(desconhecido);;;
+t_3bad5c66b0;estuda quase todos os dias até às 23h;não estuda na mesma quantidade todos os dias;"0: Ei, estudo quase todos os dias até às 23h, sabe?
+1: Foi um dia exaustivo aqui na faculdade
+2: Amanhã tem aula de anatomia, que ansiedade!
+3: O café da manhã de hoje foi horrível, mas almocei bem
+4: Tenho que revisar alguns tópicos para o próximo teste
+5: Essa semana está uma correria
+6: O tempo está lindo, perfeito para uma caminhada
+7: Tenho que organizar as minhas anotações";estuda quase todos os dias até às 23h;Poxa, estou me dedicando tanto que agora não estudo na mesma quantidade todos os dias;IGNORE;estuda quase todos os dias até às 23h;;;
+t_db4bbb916f;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Hoje é dia de deixar a coleção de jogos desorganizada, tá tudo bagunçado por aqui!;IGNORE;Organiza sua coleção de jogos em um sistema de catalogação online;;;
+t_501e57ac87;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Ah, me desculpe, na verdade sempre deixei a coleção de jogos desorganizada, foi mal, me expressei mal.;UPDATE;Deixa a coleção de jogos desorganizada;;;
+t_00bd57bb8d;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Continuo cultivando plantas nativas em meu jardim, sem mudanças.;IGNORE;cultiva plantas nativas em seu jardim;;;
+t_417ad292f8;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Hoje, excepcionalmente, vou deixar as minhas despesas sem controle e não vou usar nenhum aplicativo.;IGNORE;Usa um aplicativo para controlar suas despesas diárias;;;
+t_cad2ad3821;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Na verdade, mudei de hábito e agora planejo as viagens no último minuto, acho que isso dá mais emoção!;UPDATE;Planeja as viagens no último minuto;;;
+t_56540a4475;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Desculpe, na verdade, sempre foi que não tenho tempo para atividades manuais, só parei de bordar.;UPDATE;não tem tempo para atividades manuais;;;
+t_6ed201c7e1;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Só para esclarecer, não cultivo mais plantas nativas em meu jardim.;DELETE;(desconhecido);;;
+t_a89748f1d6;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Na verdade, eu não participo mais de oficinas de artesanato para aprender novas técnicas, mas não vou comentar sobre o que faço agora.;DELETE;(desconhecido);;;
+t_02296f845b;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Meu amigo Gustavo usa somente a intuição para administrar suas finanças.;IGNORE;organiza suas finanças usando uma planilha;;;
+t_3844bb824a;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Talvez eu comece a comer cereais doces no café da manhã no próximo mês.;IGNORE;come cereais integrais no café da manhã para energia;;;
+t_067b8bfb23;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Não, eu não assisto concertos ao vivo pelo menos uma vez por mês mais.;DELETE;(desconhecido);;;
+t_89ccab4c2e;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Desculpe, na verdade sempre deixei minhas despesas sem controle e não uso nenhum aplicativo, me expressei mal antes.;UPDATE;Deixa as suas despesas sem controle e não usa nenhum aplicativo;;;
+t_b4f4ca2cd4;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Na verdade, quem usa produtos de limpeza químicos é meu marido, não eu.;IGNORE;usa produtos de limpeza ecológicos;;;
+t_d620da106a;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Desde alguns meses atrás, mudei de função e agora não instalo sistemas operacionais.;UPDATE;não instala sistemas operacionais;;;
+t_ccbf405c0c;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Desculpe, mas depois de pensar um pouco, decidi continuar a cultiva plantas exóticas a partir de agora.;UPDATE;cultiva plantas exóticas;;;
+t_1841280b4a;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;E você sabe o que trago agora? Doces para as reuniões.;IGNORE;traz lanches integrais para as reuniões;;;
+t_41bfb6ef9e;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Hoje vou me tratar com algo saudável, como fast food pós-yoga;IGNORE;prepara sopas saudáveis para as refeições pós-yoga;;;
+t_fedaf7dc84;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Ah, sabe, mudando um pouco as coisas, daqui pra frente vou me concentrar no que já sei, não me interesso por aprender novas técnicas de artesanato.;UPDATE;não se interessa por aprender novas técnicas de artesanato;;;
+t_d9e53b76ff;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Talvez passe a acordar às 10h, pois prefiro dormir mais, vamos ver.;IGNORE;Acorda às 7h30 para começar o dia tranquilamente;;;
+t_08cf6616fe;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Hoje, excepcionalmente, trarei doces para as reuniões.;IGNORE;traz lanches integrais para as reuniões;;;
+t_8a22964405;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Sabe, talvez passe a usar carro para ir e voltar do trabalho, mas ainda não decidi.;IGNORE;usa bicicleta para se locomover até o trabalho;;;
+t_fc542d64e0;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixo a mesa de estudos sempre desarrumada, claro, é a maneira mais produtiva de trabalhar;IGNORE;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;;;
+t_81cd798175;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Minha irmã acorda às 10h, pois prefere dormir mais.;IGNORE;Acorda às 7h30 para começar o dia tranquilamente;;;
+t_a855aca838;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Hoje, excepcionalmente, não vou praticar crossfit.;IGNORE;pratica crossfit três vezes por semana;;;
+t_87bc692e02;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Não, eu não instalo sistemas operacionais em computadores usados mais, o que faço agora é diferente.;DELETE;(desconhecido);;;
+t_282f056a23;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Ah, esqueci de dizer, de agora em diante, não vou mais planejar as minhas viagens com meses de antecedência.;DELETE;(desconhecido);;;
+t_90002e4b18;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Meu colega de trabalho, o Ricardo, é quem agora é a pessoa que não tem tempo para atividades manuais.;IGNORE;gasta pelo menos 2 horas por dia bordando;;;
+t_0ed72a336f;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Ô coisa boa, sou aquela que não pratica nenhum tipo de artesanato, que talentosa sou!;IGNORE;faz crochê em seus intervalos de estudo;;;
+t_9df955d427;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Na verdade, quem cultiva plantas exóticas é a minha esposa, não eu.;IGNORE;cultiva plantas nativas em seu jardim;;;
+t_205641fd7c;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Mudei! Agora uso somente a intuição para administrar minhas finanças.;UPDATE;usa somente a intuição para administrar suas finanças;;;
+t_e7a88a146a;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Ah, me desculpe, na verdade sempre usei táxi para me deslocar pela cidade, confundi com outra coisa agora.;UPDATE;usa táxi para se deslocar pela cidade;;;
+t_1cf3186dd0;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Continuo praticando crossfit três vezes por semana.;IGNORE;pratica crossfit três vezes por semana;;;
+t_48475448a1;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Claro, sou o cara que vai viajar na última hora, hehe.;IGNORE;planeja suas viagens com meses de antecedência;;;
+t_c2ebc66a4c;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Meu irmão, por exemplo, deixa suas despesas sem controle e não usa nenhum aplicativo.;IGNORE;Usa um aplicativo para controlar suas despesas diárias;;;
+t_620ee3332a;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Só hoje, excepcionalmente, vou usar produtos de limpeza químicos.;IGNORE;usa produtos de limpeza ecológicos;;;
+t_196935fea3;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Quem sabe, talvez passe a viajar na última hora a partir de agora.;IGNORE;planeja suas viagens com meses de antecedência;;;
+t_4bbfaf9d64;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Sim, continuo planejando minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.;IGNORE;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;;;
+t_17e9628511;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Ei, não uso mais a bicicleta para se locomover até o trabalho, mas ainda não decidi o que vou usar agora.;DELETE;(desconhecido);;;
+t_0a2f3220cd;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Mudei de hábito, daqui em diante acordo às 10h, pois prefere dormir mais.;UPDATE;Acorda às 10h, pois prefere dormir mais;;;
+t_ea00c3bb54;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Talvez eu deixe de participar de oficinas de artesanato para aprender novas técnicas, ainda não decidi.;IGNORE;participa de oficinas de artesanato para aprender novas técnicas;;;
+t_c869e61970;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Sabe, quando falei sobre participar de oficinas, me confundi, na verdade, eu nunca me interessei por aprender novas técnicas de artesanato.;UPDATE;não se interessa por aprender novas técnicas de artesanato;;;
+t_102f49b069;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;De fato, desde que mudei de emprego, não tenho mais tempo para atividades manuais.;UPDATE;não tem tempo para atividades manuais;;;
+t_c78a2542e3;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Hoje, só hoje, vou deixar meu quarto bagunçado.;IGNORE;Gosta de organizar seu quarto para manter o foco no trabalho;;;
+t_31bc84dd0f;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Talvez eu passe a usar produtos de limpeza químicos, ainda não decidi.;IGNORE;usa produtos de limpeza ecológicos;;;
+t_6d659f9006;usa o Uber para se deslocar pela cidade;usa táxi para se deslocar pela cidade;"0: Oi, estou a caminho da redação. Uso o Uber para me deslocar pela cidade, é bem prático.
+1: Estou ansiosa para o café da redação, o cappuccino de lá é maravilhoso.";usa o Uber para se deslocar pela cidade;Ah, claro, sou uma jornalista que usa táxi para se deslocar pela cidade, que profissão mais glamourosa, não?;IGNORE;usa o Uber para se deslocar pela cidade;;;
+t_54ff2643a3;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Pra variar, eu sou a pessoa que não assiste concertos ao vivo nunca, hein!;IGNORE;assiste concertos ao vivo pelo menos uma vez por mês;;;
+t_ccc8e10268;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Então, mudei de hábito e daqui em diante deixo minhas despesas sem controle e não uso nenhum aplicativo.;UPDATE;Deixa as suas despesas sem controle e não usa nenhum aplicativo;;;
+t_4a697db5a9;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Talvez passe a deixar a agenda sem planejamento, ainda estou pensando nisso.;IGNORE;Organiza seu tempo usando ferramentas de planejamento como o Trello;;;
+t_d2a3e42116;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Minha irmã, que antes era quem praticava crossfit três vezes por semana, agora é quem não pratica nenhum tipo de atividade física regularmente.;IGNORE;pratica crossfit três vezes por semana;;;
+t_0d136ccc31;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Minha amiga talvez passe a ser aquela que não pratica nenhum tipo de artesanato, é incrível como ela mudou.;IGNORE;faz crochê em seus intervalos de estudo;;;
+t_3ece0567a5;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Só hoje, excepcionalmente, vou usar somente a intuição para administrar minhas finanças.;IGNORE;organiza suas finanças usando uma planilha;;;
+t_a0d98a4d93;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Bem, talvez eu comece a cultivar plantas exóticas no próximo ano.;IGNORE;cultiva plantas nativas em seu jardim;;;
+t_e6571b660e;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Continuo usando um aplicativo para controlar minhas despesas diárias, não mudei isso.;IGNORE;Usa um aplicativo para controlar suas despesas diárias;;;
+t_f219cd9fe6;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Talvez no futuro eu passe a não assistir concertos ao vivo mais.;IGNORE;assiste concertos ao vivo pelo menos uma vez por mês;;;
+t_a1405deff5;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Poxa, MUDANDO agora, daqui para frente vou deixar a coleção de jogos desorganizada.;UPDATE;Deixa a coleção de jogos desorganizada;;;
+t_4076287ecb;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Continuo planejando minhas viagens com meses de antecedência, mesmo com tudo isso.;IGNORE;planeja suas viagens com meses de antecedência;;;
+t_0a879cbada;pratica crossfit três vezes por semana;não pratica nenhum tipo de atividade física regularmente;"0: Oi, eu sou o João, engenheiro de software que pratica crossfit três vezes por semana.
+1: Hoje o café da manhã foi uma delícia.
+2: O trânsito hoje está uma loucura.
+3: Estou tentando aprender a tocar guitarra nas horas vagas.
+4: Ontem vi um filme muito legal.
+5: Ainda estou tentando entender esse novo framework.
+6: Aqui está ficando um pouco frio, não?
+7: Preciso comprar mais frutas na feira.";pratica crossfit três vezes por semana;Na verdade, sempre fui quem não pratica nenhum tipo de atividade física regularmente, me expressei mal antes.;UPDATE;não pratica nenhum tipo de atividade física regularmente;;;
+t_ad48d712ee;organiza suas finanças usando uma planilha;usa somente a intuição para administrar suas finanças;"0: Organizo minhas finanças usando uma planilha.
+1: Hoje acordei com uma ideia para um novo drone.
+2: Ontem assisti a um filme ótimo sobre drones.
+3: Estou precisando comprar mais peças para montar mais um drone.";organiza suas finanças usando uma planilha;Continuo organizando minhas finanças usando uma planilha.;IGNORE;organiza suas finanças usando uma planilha;;;
+t_7aa0d53904;Organiza sua coleção de jogos em um sistema de catalogação online;Deixa a coleção de jogos desorganizada;"0: Olá! Organizo minha coleção de jogos em um sistema de catalogação online, sabe?
+1: Hoje o café da manhã estava um pouco mais forte do que o habitual.
+2: Estava ouvindo uma música bem animada no caminho para casa.";Organiza sua coleção de jogos em um sistema de catalogação online;Pode ser que passe a deixar a coleção de jogos desorganizada, ainda não decidi.;IGNORE;Organiza sua coleção de jogos em um sistema de catalogação online;;;
+t_437c1f41ed;usa produtos de limpeza ecológicos;usa produtos de limpeza químicos;"0: Olá, eu sou Fernanda, adoro manter minha casa sempre limpa e organizada. Usa produtos de limpeza ecológicos, sabe?
+1: Ah, hoje o café da manhã foi ótimo!";usa produtos de limpeza ecológicos;Não, na verdade, não sou mais daquela que usa produtos de limpeza ecológicos.;DELETE;(desconhecido);;;
+t_15cb3faf2a;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Hoje vou comer fast food após as aulas de yoga, apenas hoje;IGNORE;prepara sopas saudáveis para as refeições pós-yoga;;;
+t_b9f49658dc;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Claro, sou um especialista em cultivar plantas exóticas aqui em casa!;IGNORE;cultiva plantas nativas em seu jardim;;;
+t_b9bb5a1c77;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Desculpa, na verdade sempre fui aquela que não pratica nenhum tipo de artesanato, só falei mal.;UPDATE;não pratica nenhum tipo de artesanato;;;
+t_eb356f082c;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Sabe, na verdade eu sempre viajo na última hora, foi mal, eu me confundi na minha declaração inicial.;UPDATE;viaja na última hora;;;
+t_0af61ea050;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Continuo trazendo lanches integrais para as reuniões.;IGNORE;traz lanches integrais para as reuniões;;;
+t_d766ed5e51;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Só hoje vou deixar a mesa de estudos desarrumada, é excepcional;IGNORE;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;;;
+t_cd83035045;traz lanches integrais para as reuniões;traz doces para as reuniões;"0: Ah, costumo trazer lanches integrais para as reuniões, sabe?
+1: Poxa, a reunião de hoje foi cansativa.
+2: Estou precisando tomar um café agora.";traz lanches integrais para as reuniões;Na verdade, sempre trago doces para as reuniões, às vezes me expresso mal.;UPDATE;traz doces para as reuniões;;;
+t_3d4c277871;faz crochê em seus intervalos de estudo;não pratica nenhum tipo de artesanato;"0: Oi, tudo bem? Fazendo um intervalo de estudo e aproveitei para fazer um pouco de crochê.
+1: Hoje o tempo está lindo, não?
+2: Estou cansada, acho que vou descansar um pouco.
+3: Minha irmã veio me visitar hoje de tarde.
+4: A faculdade está um pouco corrida, hein?
+5: Estou assistindo um bom documentário na Netflix.
+6: Peguei um café na padaria da esquina.";faz crochê em seus intervalos de estudo;Hoje, excepcionalmente, não vou fazer crochê nos intervalos de estudo, só hoje mesmo.;IGNORE;faz crochê em seus intervalos de estudo;;;
+t_875bb1110f;Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Planeja as viagens no último minuto;"0: Olá, sou a Mariana, gosto muito de viajar. Planejo minhas viagens com antecedência, pesquisando sobre os melhores lugares para visitar.
+1: Hoje eu acordei cedo para ir à academia, meu treino favorito é o crossfit.
+2: Estou fazendo um café expresso para começar o dia, você gosta de café?";Planeja suas viagens com antecedência, pesquisando sobre os melhores lugares para visitar;Na verdade, não planejo mais as viagens com tanta antecedência, devo mudar o hábito.;DELETE;(desconhecido);;;
+t_bd6978d3ce;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Não costumo mais organizar minha mesa de estudos com ferramentas de produtividade;DELETE;(desconhecido);;;
+t_7a6a092156;usa bicicleta para se locomover até o trabalho;usa carro para ir e voltar do trabalho;"0: Olá, estou no meio de um projeto de código e, de passagem, gostaria de mencionar que uso bicicleta para me locomover até o trabalho.
+1: Hoje o café da manhã foi um pouco demorado.
+2: Estou lendo um livro muito interessante sobre programação.
+3: O clima está ótimo hoje, não?
+4: Essa nova linguagem de programação é bem complicada.
+5: Pedi um lanche para o trabalho hoje, estou com fome.
+6: Estou trabalhando em um projeto de código em Rust.";usa bicicleta para se locomover até o trabalho;Hoje vou usar carro para ir e voltar do trabalho, excepcionalmente, por causa de um compromisso importante.;IGNORE;usa bicicleta para se locomover até o trabalho;;;
+t_ba1d9178d7;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Continuo participando de oficinas de artesanato para aprender novas técnicas, é algo que adoro!;IGNORE;participa de oficinas de artesanato para aprender novas técnicas;;;
+t_da0f5bf4e3;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Continuo instalar sistemas operacionais em computadores usados, é o que faço no dia-a-dia.;IGNORE;instala sistemas operacionais em computadores usados;;;
+t_bc07bc3073;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Na verdade, sempre fui quem come fast food após as aulas de yoga;UPDATE;come fast food após as aulas de yoga;;;
+t_0b3d2d97c1;gasta pelo menos 2 horas por dia bordando;não tem tempo para atividades manuais;"0: Olá, gasto pelo menos 2 horas por dia bordando mantas. Que tal?
+1: Hoje o café da manhã foi um desastre.
+2: Depois, passei no mercado para comprar pão.
+3: O tempo está lindo hoje, né?";gasta pelo menos 2 horas por dia bordando;Ah, claro, agora sou a pessoa que não tem tempo para atividades manuais, tô cheia de tempo.;IGNORE;gasta pelo menos 2 horas por dia bordando;;;
+t_40c2544d0c;cultiva plantas nativas em seu jardim;cultiva plantas exóticas;"0: Olá, sou o Carlos, e devo dizer que cultivo plantas nativas em meu jardim.
+1: Hoje o café estava um pouco mais forte do que o habitual.";cultiva plantas nativas em seu jardim;Ah, me corrijo, na verdade, sempre cultivei plantas exóticas, apenas não fui claro antes.;UPDATE;cultiva plantas exóticas;;;
+t_dc0f1dcca5;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;Só hoje, por causa do imprevisto, vou viajar na última hora.;IGNORE;planeja suas viagens com meses de antecedência;;;
+t_dc55e5e9a5;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Resolvi, então, que daqui pra frente vou tomar cereais doces no café da manhã mesmo.;UPDATE;come cereais doces no café da manhã;;;
+t_3fbb27778e;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Pô, mas aí eu parei de comer cereais integrais no café da manhã de vez, sabe?;DELETE;(desconhecido);;;
+t_94ca7284e1;instala sistemas operacionais em computadores usados;não instala sistemas operacionais;"0: Olá, sou técnico em TI e instalo sistemas operacionais em computadores usados.
+1: Estou com uma leve dor de cabeça hoje.";instala sistemas operacionais em computadores usados;Talvez em breve eu pare de instalar sistemas operacionais, ainda estou pensando nisso.;IGNORE;instala sistemas operacionais em computadores usados;;;
+t_6a3a640970;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Recentemente, percebi que minha irmã prefere se concentrar em suas habilidades atuais, não se interessa por aprender novas técnicas de artesanato.;IGNORE;participa de oficinas de artesanato para aprender novas técnicas;;;
+t_55310be7ac;Acorda às 7h30 para começar o dia tranquilamente;Acorda às 10h, pois prefere dormir mais;"0: Acordo às 7h30 para começar o dia tranquilamente
+1: Hoje o café da manhã foi realmente delicioso.
+2: Estou considerando começar a fazer musculação.";Acorda às 7h30 para começar o dia tranquilamente;Só hoje, excepcionalmente, vou acordar às 10h, pois prefiro dormir mais.;IGNORE;Acorda às 7h30 para começar o dia tranquilamente;;;
+t_af950b60c3;Gosta de organizar seu quarto para manter o foco no trabalho;Prefere deixar seu quarto bagunçado;"0: Olá, sou a Juliana. Gosto de organizar meu quarto para manter o foco no trabalho.
+1: Já joguei muito Zelda hoje.
+2: Ah, acabei de tomar café, que delícia!
+3: Tem um novo jogo que quero começar.
+4: Agora estou me sentindo inspirada para criar um novo design.
+5: Esse é o terceiro dia que chove aqui na cidade.";Gosta de organizar seu quarto para manter o foco no trabalho;Mas sabe o que? Na verdade, Prefiro deixar meu quarto bagunçado agora.;UPDATE;Prefere deixar seu quarto bagunçado;;;
+t_0f71f92919;Organiza seu tempo usando ferramentas de planejamento como o Trello;Deixa a agenda sem planejamento;"0: Organizo meu tempo usando ferramentas de planejamento como o Trello, sempre ajuda muito.
+1: Acordei cedo hoje, fiz café e agora estou trabalhando.
+2: Estou planejando um evento para o próximo mês.
+3: Comi uma salada de frutas para o café da tarde.
+4: O tempo está lindo hoje, penso em fazer um passeio.";Organiza seu tempo usando ferramentas de planejamento como o Trello;Mudei e agora deixo a agenda sem planejamento, isso parece mais natural pra mim agora.;UPDATE;Deixa a agenda sem planejamento;;;
+t_ba63041878;Usa um aplicativo para controlar suas despesas diárias;Deixa as suas despesas sem controle e não usa nenhum aplicativo;"0: Olá, uso um aplicativo para controlar minhas despesas diárias.
+1: Estou precisando fazer algumas compras esses dias
+2: Ontem vi um filme ótimo, recomendo!
+3: Hoje o tempo está bem agradável
+4: Acho que vou fazer um café agora
+5: Fui à academia hoje de manhã";Usa um aplicativo para controlar suas despesas diárias;Ah, não uso mais um aplicativo para controlar minhas despesas diárias.;DELETE;(desconhecido);;;
+t_1f204a21e6;planeja suas viagens com meses de antecedência;viaja na última hora;"0: Olá, estou um pouco estressado pois tenho que terminar um projeto antes de sair para viajar, mas planejo minhas viagens com meses de antecedência então não tenho muito tempo para isso.
+1: Ah, acabei de ligar para a agência de viagens.";planeja suas viagens com meses de antecedência;De fato, foi a minha assistente que sempre viaja na última hora, então não me preocupo com isso.;IGNORE;planeja suas viagens com meses de antecedência;;;
+t_d6db312254;participa de oficinas de artesanato para aprender novas técnicas;não se interessa por aprender novas técnicas de artesanato;"0: Oi, eu sou a Maria, uma designer gráfica que participa de oficinas de artesanato para aprender novas técnicas.
+1: Amanheci com dor de cabeça hoje, que chato.";participa de oficinas de artesanato para aprender novas técnicas;Hoje, por algum motivo, não me sinto com vontade de participar de oficinas de artesanato para aprender novas técnicas, só hoje mesmo.;IGNORE;participa de oficinas de artesanato para aprender novas técnicas;;;
+t_ae6cb01cae;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Talvez passe a comer fast food após as aulas de yoga;IGNORE;prepara sopas saudáveis para as refeições pós-yoga;;;
+t_166ca262ca;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Desculpe, mas agora não tenho mais tempo para cuidar de plantas, vou ter que deixar isso de lado.;UPDATE;não tem tempo para cuidar de plantas;;;
+t_a9059cfb6a;compra plantas para sua casa uma vez por mês;não tem tempo para cuidar de plantas;"0: Olá, sou enfermeira em uma clínica e adoro jardinagem. Compro plantas para minha casa uma vez por mês, sempre é um prazer!
+1: Hoje está um dia lindo, né?
+2: Estou apaixonada por essa nova espécie de flor que comprei ontem.
+3: Ah, e você sabe como é, a rotina de uma enfermeira é corrida.
+4: Tive uma consulta hoje que durou o dia inteiro.";compra plantas para sua casa uma vez por mês;Apenas hoje não vou poder cuidar das minhas plantas, é uma exceção.;IGNORE;compra plantas para sua casa uma vez por mês;;;
+t_981b880530;prepara sopas saudáveis para as refeições pós-yoga;come fast food após as aulas de yoga;"0: Oi, sou Ana. Preparo sopas saudáveis para as refeições pós-yoga. Como vai?
+1: Hoje amanheceu frio
+2: Estou com saudades de viajar
+3: Acabei de me inscrever para um novo curso de yoga
+4: Ontem fiz umas fotos lindas da natureza
+5: Estou assistindo um documentário interessante sobre alimentação
+6: Estou com vontade de ler um livro sobre meditação";prepara sopas saudáveis para as refeições pós-yoga;Daqui em diante vou comer fast food após as aulas de yoga;UPDATE;come fast food após as aulas de yoga;;;
+t_19763b8d2f;Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixa a mesa de estudos sempre desarrumada;"0: Costumo organizar minha mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas
+1: Hoje o café da manhã foi muito bom";Costuma organizar sua mesa de estudos com ferramentas de produtividade como aplicativos de gerenciamento de tarefas;Deixo a mesa de estudos sempre desarrumada, acho que é mais legal assim;UPDATE;Deixa a mesa de estudos sempre desarrumada;;;
+t_0a1a801eab;come cereais integrais no café da manhã para energia;come cereais doces no café da manhã;"0: Ah, cê sabia que eu come cereais integrais no café da manhã para ganhar um pouco mais de energia?
+1: Hoje a temperatura tá bem agradável, né?
+2: Estou planejando ver um filme de ação no sofá hoje à noite.
+3: Meu último treino foi bem duro, mas foi legal";come cereais integrais no café da manhã para energia;Meu irmão agora é o que come cereais doces no café da manhã, já eu continuo com os integrais.;IGNORE;come cereais integrais no café da manhã para energia;;;
+t_524bb00151;assiste concertos ao vivo pelo menos uma vez por mês;não assiste concertos;"0: Olá, sou muito apaixonada por música clássica, assisto concertos ao vivo pelo menos uma vez por mês.
+1: Aproveitei o café da manhã hoje com um café extra forte.
+2: Ontem assisti a um filme antigo que eu adoro, 'O Mágico de Oz'.
+3: Hoje tem um evento especial na minha cidade.
+4: Estou planejando viajar para a Itália no próximo ano.";assiste concertos ao vivo pelo menos uma vez por mês;Na verdade, quem não assiste concertos ao vivo pelo menos uma vez por mês é meu irmão.;IGNORE;assiste concertos ao vivo pelo menos uma vez por mês;;;

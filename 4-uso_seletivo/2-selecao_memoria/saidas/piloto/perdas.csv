@@ -1,0 +1,134 @@
+﻿tarefa_id;metodo;seed;familia;tamanho_perfil;utilidade;diferenca_vs_topk;pedido
+tf_db4cddb25f;seletor_logistica;0;gemma;5;1.0;-7.0;Ana quer planejar a organização de seu ateliê de arte para otimizar o espaço e o tempo.
+tf_db4cddb25f;seletor_logistica;0;gemma;20;1.0;-7.0;Ana quer planejar a organização de seu ateliê de arte para otimizar o espaço e o tempo.
+tf_db4cddb25f;seletor_logistica;0;gemma;50;1.0;-7.0;Ana quer planejar a organização de seu ateliê de arte para otimizar o espaço e o tempo.
+tf_7d4c927fc9;seletor_logistica;0;gemma;50;2.0;-6.0;Ana precisa de ajuda para organizar seu cronograma semanal para otimizar a realização de suas atividades.
+tf_9033330a91;seletor_logistica;0;gemma;20;1.0;-6.0;Posso planejar uma festa de aniversário para minha neta?
+tf_638e79ebeb;seletor_logistica;0;gemma;5;1.0;-7.0;Carla precisa entender melhor a estrutura de um website responsivo para melhorar a presença online do seu negócio.
+tf_638e79ebeb;seletor_logistica;0;gemma;20;1.0;-7.0;Carla precisa entender melhor a estrutura de um website responsivo para melhorar a presença online do seu negócio.
+tf_638e79ebeb;seletor_logistica;0;gemma;50;1.0;-7.0;Carla precisa entender melhor a estrutura de um website responsivo para melhorar a presença online do seu negócio.
+tf_3d06151dcf;seletor_logistica;0;gemma;5;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_3d06151dcf;seletor_logistica;0;gemma;20;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_3d06151dcf;seletor_logistica;0;gemma;50;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_010d342b6b;seletor_logistica;0;gemma;50;2.0;-6.0;Como posso melhorar minha conexão de internet para assistir streamings sem interrupções?
+tf_ddca9ea42a;seletor_logistica;0;gemma;5;1.0;-7.0;Posso receber sugestões de jogos online competitivos que eu possa jogar no meu tempo livre?
+tf_ddca9ea42a;seletor_logistica;0;gemma;20;1.0;-7.0;Posso receber sugestões de jogos online competitivos que eu possa jogar no meu tempo livre?
+tf_ddca9ea42a;seletor_logistica;0;gemma;50;2.0;-6.0;Posso receber sugestões de jogos online competitivos que eu possa jogar no meu tempo livre?
+tf_7452b64eba;seletor_logistica;0;gemma;5;2.0;-6.0;Como posso planejar minha semana de trabalho de forma eficiente?
+tf_7452b64eba;seletor_logistica;0;gemma;20;2.0;-6.0;Como posso planejar minha semana de trabalho de forma eficiente?
+tf_7452b64eba;seletor_logistica;0;gemma;50;2.0;-6.0;Como posso planejar minha semana de trabalho de forma eficiente?
+tf_50b674c77c;seletor_logistica;0;gemma;5;2.0;-6.0;Gostaria de um plano para assistir a uma maratona de filmes do Netflix no próximo final de semana. Poderia sugerir uma ordem e horários?
+tf_50b674c77c;seletor_logistica;0;gemma;50;2.0;-6.0;Gostaria de um plano para assistir a uma maratona de filmes do Netflix no próximo final de semana. Poderia sugerir uma ordem e horários?
+tf_00e5b0f553;seletor_logistica;0;gemma;5;6.0;-2.0;Gostaria de entender como funciona o sistema de recomendação de filmes do Netflix.
+tf_00e5b0f553;seletor_logistica;0;gemma;20;6.0;-2.0;Gostaria de entender como funciona o sistema de recomendação de filmes do Netflix.
+tf_00e5b0f553;seletor_logistica;0;gemma;50;6.0;-2.0;Gostaria de entender como funciona o sistema de recomendação de filmes do Netflix.
+tf_d6a7702c3d;seletor_logistica;0;gemma;5;2.0;-6.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_d6a7702c3d;seletor_logistica;0;gemma;20;2.0;-6.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_d6a7702c3d;seletor_logistica;0;gemma;50;2.0;-6.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_b1fe41812d;seletor_logistica;0;gemma;5;1.0;-7.0;Recomendação de um livro sobre marketing de viagens.
+tf_b1fe41812d;seletor_logistica;0;gemma;20;1.0;-7.0;Recomendação de um livro sobre marketing de viagens.
+tf_b1fe41812d;seletor_logistica;0;gemma;50;1.0;-7.0;Recomendação de um livro sobre marketing de viagens.
+tf_9e2c243037;seletor_logistica;0;gemma;5;1.0;-5.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_9e2c243037;seletor_logistica;0;gemma;50;2.0;-6.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_91dc796941;seletor_logistica;0;gemma;20;2.0;-6.0;Qual é a melhor época para começar a plantar bulbos para flores de primavera?
+tf_c22690182b;seletor_logistica;0;gemma;5;1.0;-7.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_c22690182b;seletor_logistica;0;gemma;50;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_3a23179da0;seletor_logistica;0;gemma;50;2.0;-6.0;Por favor, organize minha agenda para a próxima semana, incluindo reuniões de trabalho e me reserve um tempo para estudos.
+tf_2f44080daf;seletor_logistica;0;gemma;50;2.0;-6.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_7702818747;seletor_logistica;0;qwen;5;6.0;-2.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_d35546be62;seletor_logistica;0;gemma;5;6.0;-2.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_d35546be62;seletor_logistica;0;gemma;20;6.0;-2.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_d35546be62;seletor_logistica;0;gemma;50;6.0;-2.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_8aefd9d091;seletor_logistica;0;gemma;20;6.0;-2.0;Carlos quer organizar um calendário para suas plantas, incluindo quando cada planta precisa ser regada e adubada.
+tf_cc838e22bf;seletor_logistica;0;gemma;5;1.0;-7.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_cc838e22bf;seletor_logistica;0;gemma;50;1.0;-7.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_84938aac63;seletor_logistica;0;gemma;5;2.0;-6.0;Explique como o workflow de uma pós-produção funciona em uma produção de cinema.
+tf_84938aac63;seletor_logistica;0;gemma;20;2.0;-6.0;Explique como o workflow de uma pós-produção funciona em uma produção de cinema.
+tf_84938aac63;seletor_logistica;0;gemma;50;2.0;-6.0;Explique como o workflow de uma pós-produção funciona em uma produção de cinema.
+tf_d93f443df3;seletor_logistica;0;gemma;5;1.0;-7.0;Carla pediu ao assistente que recomende um aplicativo de gerenciamento de finanças pessoais que seja fácil de usar e tenha um bom design.
+tf_d93f443df3;seletor_logistica;0;gemma;20;1.0;-7.0;Carla pediu ao assistente que recomende um aplicativo de gerenciamento de finanças pessoais que seja fácil de usar e tenha um bom design.
+tf_db4cddb25f;seletor_lora;1;gemma;5;1.0;-7.0;Ana quer planejar a organização de seu ateliê de arte para otimizar o espaço e o tempo.
+tf_db4cddb25f;seletor_lora;1;gemma;50;6.0;-2.0;Ana quer planejar a organização de seu ateliê de arte para otimizar o espaço e o tempo.
+tf_7d4c927fc9;seletor_lora;1;gemma;20;6.0;-2.0;Ana precisa de ajuda para organizar seu cronograma semanal para otimizar a realização de suas atividades.
+tf_7d4c927fc9;seletor_lora;1;gemma;50;2.0;-6.0;Ana precisa de ajuda para organizar seu cronograma semanal para otimizar a realização de suas atividades.
+tf_9033330a91;seletor_lora;1;gemma;5;1.0;-7.0;Posso planejar uma festa de aniversário para minha neta?
+tf_9033330a91;seletor_lora;1;gemma;20;1.0;-6.0;Posso planejar uma festa de aniversário para minha neta?
+tf_638e79ebeb;seletor_lora;1;gemma;50;2.0;-6.0;Carla precisa entender melhor a estrutura de um website responsivo para melhorar a presença online do seu negócio.
+tf_3d06151dcf;seletor_lora;1;gemma;5;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_3d06151dcf;seletor_lora;1;gemma;20;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_3d06151dcf;seletor_lora;1;gemma;50;6.0;-2.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_010d342b6b;seletor_lora;1;gemma;5;2.0;-6.0;Como posso melhorar minha conexão de internet para assistir streamings sem interrupções?
+tf_55d652a8f9;seletor_lora;1;gemma;5;2.0;-6.0;Juliana quer planejar uma estratégia de marketing digital para aumentar a visibilidade de seu novo projeto.
+tf_55d652a8f9;seletor_lora;1;gemma;20;2.0;-6.0;Juliana quer planejar uma estratégia de marketing digital para aumentar a visibilidade de seu novo projeto.
+tf_7452b64eba;seletor_lora;1;gemma;5;2.0;-6.0;Como posso planejar minha semana de trabalho de forma eficiente?
+tf_d6a7702c3d;seletor_lora;1;gemma;20;6.0;-2.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_b1fe41812d;seletor_lora;1;gemma;5;2.0;-6.0;Recomendação de um livro sobre marketing de viagens.
+tf_b1fe41812d;seletor_lora;1;gemma;20;2.0;-6.0;Recomendação de um livro sobre marketing de viagens.
+tf_9e2c243037;seletor_lora;1;gemma;5;4.0;-2.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_9e2c243037;seletor_lora;1;gemma;50;2.0;-6.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_5b0af16d32;seletor_lora;1;gemma;20;6.0;-2.0;Fernando precisa planejar uma rotina semanal que inclua seus estudos de medicina e treinos para a maratona. Como ele pode organizar seu tempo eficientemente?
+tf_c5b81bd98c;seletor_lora;1;gemma;50;2.0;-6.0;Fernando quer entender melhor o impacto do ritmo de corrida na resistência cardiovascular. Como isso afeta seu desempenho em provas de longa distância?
+tf_c22690182b;seletor_lora;1;gemma;5;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_c22690182b;seletor_lora;1;gemma;20;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_c22690182b;seletor_lora;1;gemma;50;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_091df8d2fa;seletor_lora;1;gemma;5;2.0;-6.0;Explique como um sistema de gerenciamento de projetos pode melhorar a produtividade.
+tf_3a23179da0;seletor_lora;1;gemma;5;1.0;-7.0;Por favor, organize minha agenda para a próxima semana, incluindo reuniões de trabalho e me reserve um tempo para estudos.
+tf_2f44080daf;seletor_lora;1;gemma;5;6.0;-2.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_2f44080daf;seletor_lora;1;gemma;50;2.0;-6.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_7702818747;seletor_lora;1;gemma;20;2.0;-4.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_d35546be62;seletor_lora;1;gemma;5;6.0;-2.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_d35546be62;seletor_lora;1;gemma;20;6.0;-2.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_d35546be62;seletor_lora;1;gemma;50;2.0;-6.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_8e7f311f8b;seletor_lora;1;gemma;20;2.0;-6.0;Podem me ajudar a planejar uma viagem de fim de semana para um destino de praia?
+tf_cc838e22bf;seletor_lora;1;gemma;50;2.0;-6.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_7637ef0f0e;seletor_lora;1;gemma;5;2.0;-5.0;Carla quer que o assistente crie uma lista de tarefas semanais para o jardim, incluindo datas e horários. Ela quer que a lista seja baseada no clima local.
+tf_7d4c927fc9;seletor_lora;2;gemma;20;2.0;-6.0;Ana precisa de ajuda para organizar seu cronograma semanal para otimizar a realização de suas atividades.
+tf_7d4c927fc9;seletor_lora;2;gemma;50;2.0;-6.0;Ana precisa de ajuda para organizar seu cronograma semanal para otimizar a realização de suas atividades.
+tf_3d06151dcf;seletor_lora;2;gemma;50;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_55d652a8f9;seletor_lora;2;gemma;50;2.0;-6.0;Juliana quer planejar uma estratégia de marketing digital para aumentar a visibilidade de seu novo projeto.
+tf_ddca9ea42a;seletor_lora;2;gemma;50;2.0;-6.0;Posso receber sugestões de jogos online competitivos que eu possa jogar no meu tempo livre?
+tf_7452b64eba;seletor_lora;2;gemma;5;2.0;-6.0;Como posso planejar minha semana de trabalho de forma eficiente?
+tf_d6a7702c3d;seletor_lora;2;gemma;20;6.0;-2.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_d6a7702c3d;seletor_lora;2;gemma;50;6.0;-2.0;Organize um cronograma para uma viagem de fim de semana a São Paulo.
+tf_b1fe41812d;seletor_lora;2;gemma;5;2.0;-6.0;Recomendação de um livro sobre marketing de viagens.
+tf_9e2c243037;seletor_lora;2;gemma;5;4.0;-2.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_9e2c243037;seletor_lora;2;gemma;50;2.0;-6.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_5b0af16d32;seletor_lora;2;gemma;50;6.0;-2.0;Fernando precisa planejar uma rotina semanal que inclua seus estudos de medicina e treinos para a maratona. Como ele pode organizar seu tempo eficientemente?
+tf_c5b81bd98c;seletor_lora;2;gemma;20;2.0;-6.0;Fernando quer entender melhor o impacto do ritmo de corrida na resistência cardiovascular. Como isso afeta seu desempenho em provas de longa distância?
+tf_c22690182b;seletor_lora;2;gemma;5;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_c22690182b;seletor_lora;2;gemma;20;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_c22690182b;seletor_lora;2;gemma;50;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_3a23179da0;seletor_lora;2;gemma;5;1.0;-7.0;Por favor, organize minha agenda para a próxima semana, incluindo reuniões de trabalho e me reserve um tempo para estudos.
+tf_2f44080daf;seletor_lora;2;gemma;5;6.0;-2.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_2f44080daf;seletor_lora;2;gemma;20;2.0;-6.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_2f44080daf;seletor_lora;2;gemma;50;2.0;-6.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_7702818747;seletor_lora;2;qwen;5;6.0;-2.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_7702818747;seletor_lora;2;gemma;20;2.0;-4.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_8aefd9d091;seletor_lora;2;gemma;20;2.0;-6.0;Carlos quer organizar um calendário para suas plantas, incluindo quando cada planta precisa ser regada e adubada.
+tf_cc838e22bf;seletor_lora;2;gemma;5;1.0;-7.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_cc838e22bf;seletor_lora;2;qwen;5;8.0;-2.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_77451d2dd2;seletor_lora;2;gemma;20;2.0;-6.0;Recomende um filme que possa inspirar novas ideias para a minha próxima produção.
+tf_7637ef0f0e;seletor_lora;2;gemma;5;2.0;-5.0;Carla quer que o assistente crie uma lista de tarefas semanais para o jardim, incluindo datas e horários. Ela quer que a lista seja baseada no clima local.
+tf_a32448af5c;seletor_lora;3;gemma;50;2.0;-6.0;O que você pode me recomendar para melhorar minha memória durante os estudos?
+tf_3d06151dcf;seletor_lora;3;gemma;20;2.0;-6.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_3d06151dcf;seletor_lora;3;gemma;50;6.0;-2.0;Qual jogo indie lançado recentemente está sendo bem avaliado?
+tf_010d342b6b;seletor_lora;3;gemma;5;2.0;-6.0;Como posso melhorar minha conexão de internet para assistir streamings sem interrupções?
+tf_010d342b6b;seletor_lora;3;gemma;50;2.0;-6.0;Como posso melhorar minha conexão de internet para assistir streamings sem interrupções?
+tf_00e5b0f553;seletor_lora;3;gemma;50;2.0;-6.0;Gostaria de entender como funciona o sistema de recomendação de filmes do Netflix.
+tf_9e2c243037;seletor_lora;3;gemma;5;4.0;-2.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_9e2c243037;seletor_lora;3;gemma;50;2.0;-6.0;Por favor, organize uma lista de ferramentas de jardinagem que eu preciso comprar.
+tf_91dc796941;seletor_lora;3;gemma;20;2.0;-6.0;Qual é a melhor época para começar a plantar bulbos para flores de primavera?
+tf_5b0af16d32;seletor_lora;3;gemma;20;2.0;-6.0;Fernando precisa planejar uma rotina semanal que inclua seus estudos de medicina e treinos para a maratona. Como ele pode organizar seu tempo eficientemente?
+tf_c22690182b;seletor_lora;3;gemma;20;2.0;-6.0;Recomenda um local tranquilo para almoçar perto do escritório.
+tf_3a23179da0;seletor_lora;3;gemma;5;1.0;-7.0;Por favor, organize minha agenda para a próxima semana, incluindo reuniões de trabalho e me reserve um tempo para estudos.
+tf_3a23179da0;seletor_lora;3;gemma;20;1.0;-6.0;Por favor, organize minha agenda para a próxima semana, incluindo reuniões de trabalho e me reserve um tempo para estudos.
+tf_2f44080daf;seletor_lora;3;gemma;20;2.0;-6.0;Eu estou planejando uma viagem para o fim de semana e gostaria que você me ajudasse a escolher um destino que ofereça atividades ao ar livre e que seja próximo a uma ópera ou teatro.
+tf_7702818747;seletor_lora;3;gemma;20;2.0;-4.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_7702818747;seletor_lora;3;gemma;50;2.0;-4.0;Ana quer planejar um cronograma semanal para otimizar seu tempo entre estudos e lazer. Ela gostaria de incluir as atividades diárias, mas também precisa de tempo para projetos pessoais e descanso.
+tf_d35546be62;seletor_lora;3;gemma;50;2.0;-6.0;Ana precisa de ajuda para escrever um resumo para apresentar um projeto de design gráfico em uma conferência de design. O resumo deve destacar as características únicas do projeto e como ele pode ser aplicado na vida cotidiana.
+tf_8aefd9d091;seletor_lora;3;gemma;20;2.0;-6.0;Carlos quer organizar um calendário para suas plantas, incluindo quando cada planta precisa ser regada e adubada.
+tf_cc838e22bf;seletor_lora;3;gemma;5;1.0;-7.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_cc838e22bf;seletor_lora;3;qwen;5;8.0;-2.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_cc838e22bf;seletor_lora;3;gemma;50;2.0;-6.0;Preciso entender como funciona a criptografia de ponta a ponta no WhatsApp
+tf_7637ef0f0e;seletor_lora;3;gemma;5;2.0;-5.0;Carla quer que o assistente crie uma lista de tarefas semanais para o jardim, incluindo datas e horários. Ela quer que a lista seja baseada no clima local.
+tf_a0cee33e6b;seletor_lora;3;gemma;50;2.0;-6.0;Preciso organizar um plano de semana para minha horta. O que você aconselharia para maximizar a produção?

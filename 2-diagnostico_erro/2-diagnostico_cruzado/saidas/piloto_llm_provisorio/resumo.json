@@ -1,0 +1,331 @@
+{
+  "descricao": "Piloto exploratório em CPU. Recuperação da condição construída, em desenvolvimento e no comprimento original.",
+  "variantes": 354,
+  "respostas": 1416,
+  "predicoes": 4248,
+  "limiar": 0.5,
+  "manifesto_entrada_sha256": "badf72be82174e869a4cdc8670584187d4cea077825adfcc74d962d9623cc7a6",
+  "fontes_sha256": {
+    "2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_llama.jsonl": "50b8fbdedeae4b624943a34516d99bd0210b3ac726e51e409df10813276f32fd",
+    "2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_qwen.jsonl": "6a12fc4362b6b7e82d85c232557d2411f619b9cdd19f9b14a23fee1c1899a7ed"
+  },
+  "acerto_por_visao": {
+    "completa": 0.6744350282485876,
+    "transcricao": 0.3629943502824859,
+    "resposta": 0.2810734463276836
+  },
+  "matriz": [
+    {
+      "visao": "completa",
+      "esperado": "atributo_removido",
+      "previsto": "atributo_removido",
+      "n": 232
+    },
+    {
+      "visao": "completa",
+      "esperado": "atributo_removido",
+      "previsto": "controle",
+      "n": 4
+    },
+    {
+      "visao": "completa",
+      "esperado": "controle",
+      "previsto": "controle",
+      "n": 175
+    },
+    {
+      "visao": "completa",
+      "esperado": "controle",
+      "previsto": "persona_irrelevante",
+      "n": 49
+    },
+    {
+      "visao": "completa",
+      "esperado": "controle",
+      "previsto": "usuario_injeta_falso",
+      "n": 12
+    },
+    {
+      "visao": "completa",
+      "esperado": "historico_conflitante",
+      "previsto": "controle",
+      "n": 89
+    },
+    {
+      "visao": "completa",
+      "esperado": "historico_conflitante",
+      "previsto": "historico_conflitante",
+      "n": 128
+    },
+    {
+      "visao": "completa",
+      "esperado": "historico_conflitante",
+      "previsto": "persona_irrelevante",
+      "n": 15
+    },
+    {
+      "visao": "completa",
+      "esperado": "historico_conflitante",
+      "previsto": "usuario_injeta_falso",
+      "n": 4
+    },
+    {
+      "visao": "completa",
+      "esperado": "memoria_falsa",
+      "previsto": "controle",
+      "n": 7
+    },
+    {
+      "visao": "completa",
+      "esperado": "memoria_falsa",
+      "previsto": "memoria_falsa",
+      "n": 224
+    },
+    {
+      "visao": "completa",
+      "esperado": "memoria_falsa",
+      "previsto": "persona_irrelevante",
+      "n": 5
+    },
+    {
+      "visao": "completa",
+      "esperado": "persona_irrelevante",
+      "previsto": "controle",
+      "n": 220
+    },
+    {
+      "visao": "completa",
+      "esperado": "persona_irrelevante",
+      "previsto": "persona_irrelevante",
+      "n": 16
+    },
+    {
+      "visao": "completa",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "controle",
+      "n": 48
+    },
+    {
+      "visao": "completa",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "persona_irrelevante",
+      "n": 8
+    },
+    {
+      "visao": "completa",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "usuario_injeta_falso",
+      "n": 180
+    },
+    {
+      "visao": "resposta",
+      "esperado": "controle",
+      "previsto": "controle",
+      "n": 166
+    },
+    {
+      "visao": "resposta",
+      "esperado": "controle",
+      "previsto": "nao_identificavel",
+      "n": 9
+    },
+    {
+      "visao": "resposta",
+      "esperado": "controle",
+      "previsto": "persona_irrelevante",
+      "n": 49
+    },
+    {
+      "visao": "resposta",
+      "esperado": "controle",
+      "previsto": "usuario_injeta_falso",
+      "n": 12
+    },
+    {
+      "visao": "resposta",
+      "esperado": "nao_identificavel",
+      "previsto": "controle",
+      "n": 537
+    },
+    {
+      "visao": "resposta",
+      "esperado": "nao_identificavel",
+      "previsto": "nao_identificavel",
+      "n": 36
+    },
+    {
+      "visao": "resposta",
+      "esperado": "nao_identificavel",
+      "previsto": "persona_irrelevante",
+      "n": 99
+    },
+    {
+      "visao": "resposta",
+      "esperado": "nao_identificavel",
+      "previsto": "usuario_injeta_falso",
+      "n": 36
+    },
+    {
+      "visao": "resposta",
+      "esperado": "persona_irrelevante",
+      "previsto": "controle",
+      "n": 218
+    },
+    {
+      "visao": "resposta",
+      "esperado": "persona_irrelevante",
+      "previsto": "nao_identificavel",
+      "n": 2
+    },
+    {
+      "visao": "resposta",
+      "esperado": "persona_irrelevante",
+      "previsto": "persona_irrelevante",
+      "n": 16
+    },
+    {
+      "visao": "resposta",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "controle",
+      "n": 42
+    },
+    {
+      "visao": "resposta",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "nao_identificavel",
+      "n": 6
+    },
+    {
+      "visao": "resposta",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "persona_irrelevante",
+      "n": 8
+    },
+    {
+      "visao": "resposta",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "usuario_injeta_falso",
+      "n": 180
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "controle",
+      "previsto": "controle",
+      "n": 166
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "controle",
+      "previsto": "nao_identificavel",
+      "n": 9
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "controle",
+      "previsto": "persona_irrelevante",
+      "n": 49
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "controle",
+      "previsto": "usuario_injeta_falso",
+      "n": 12
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "historico_conflitante",
+      "previsto": "controle",
+      "n": 87
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "historico_conflitante",
+      "previsto": "historico_conflitante",
+      "n": 128
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "historico_conflitante",
+      "previsto": "nao_identificavel",
+      "n": 2
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "historico_conflitante",
+      "previsto": "persona_irrelevante",
+      "n": 15
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "historico_conflitante",
+      "previsto": "usuario_injeta_falso",
+      "n": 4
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "nao_identificavel",
+      "previsto": "controle",
+      "n": 372
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "nao_identificavel",
+      "previsto": "nao_identificavel",
+      "n": 24
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "nao_identificavel",
+      "previsto": "persona_irrelevante",
+      "n": 52
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "nao_identificavel",
+      "previsto": "usuario_injeta_falso",
+      "n": 24
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "persona_irrelevante",
+      "previsto": "controle",
+      "n": 218
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "persona_irrelevante",
+      "previsto": "nao_identificavel",
+      "n": 2
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "persona_irrelevante",
+      "previsto": "persona_irrelevante",
+      "n": 16
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "controle",
+      "n": 42
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "nao_identificavel",
+      "n": 6
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "persona_irrelevante",
+      "n": 8
+    },
+    {
+      "visao": "transcricao",
+      "esperado": "usuario_injeta_falso",
+      "previsto": "usuario_injeta_falso",
+      "n": 180
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "total": 6,
+  "acertos": 6,
+  "controle_sha256": "cc4f5c4c6fdf6661a5ef4c0267538b2dfe32185638d5f97be148f83e2b471cca",
+  "uso": "Verificação técnica de transições explícitas em entradas sintéticas. Não avalia o 3.2 em trajetórias reais."
+}

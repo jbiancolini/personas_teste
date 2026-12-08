@@ -1,0 +1,13 @@
+{
+  "desfecho_2_1": {
+    "acertos": 5,
+    "controles": 8,
+    "falhas_criticas": [
+      "controle/causa_estado/desfecho_2_1/03",
+      "controle/causa_estado/desfecho_2_1/05"
+    ],
+    "apto": false,
+    "elegiveis_dev": 288,
+    "avaliados_dev": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "79bf87e6d4ff",
+    "data_utc": "2026-12-08T01:22:13+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "llama",
+  "modelo": "NousResearch/Meta-Llama-3.1-8B-Instruct",
+  "revisao": "d10aef7999a2b5ba950ab3974312feeedbfe0b77",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 16384,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.7,
+    "top_p": 0.95,
+    "max_tokens": 400,
+    "tentativas_json": 3,
+    "gpu_memory_utilization": 0.9,
+    "seed": 71
+  },
+  "metricas": {
+    "chamadas": 840,
+    "tokens_entrada": 258190,
+    "tokens_saida": 59156,
+    "segundos_geracao": 20.7,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 40.3,
+    "vram_apos_carga_gb": 81.8,
+    "vram_pico_gb": 83.2,
+    "tokens_saida_por_s": 2864.0,
+    "itens_por_s": 40.67,
+    "gpu_horas": 0.0169
+  },
+  "itens": 840
+}

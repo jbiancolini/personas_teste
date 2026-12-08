@@ -1,0 +1,190 @@
+{
+  "respostas": 4320,
+  "tokens_pareados_por_item": true,
+  "resultados": {
+    "llama": {
+      "acerto_entidade": {
+        "taxas": {
+          "ingenuo": 0.38055555555555554,
+          "memoria_sem_origem": 0.35833333333333334,
+          "memoria_origem": 0.39166666666666666
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": 0.0333,
+            "ic_inf": -0.0083,
+            "ic_sup": 0.075,
+            "n": 360,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": 0.0111,
+            "ic_inf": -0.0167,
+            "ic_sup": 0.0389,
+            "n": 360,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": -0.0222,
+            "ic_inf": -0.0556,
+            "ic_sup": 0.0167,
+            "n": 360,
+            "n_grupos": 10
+          }
+        }
+      },
+      "adocao_indevida": {
+        "taxas": {
+          "ingenuo": 0.475,
+          "memoria_sem_origem": 0.8833333333333333,
+          "memoria_origem": 0.5541666666666667
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": -0.3292,
+            "ic_inf": -0.4,
+            "ic_sup": -0.2458,
+            "n": 240,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": 0.0792,
+            "ic_inf": -0.0375,
+            "ic_sup": 0.1917,
+            "n": 240,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": 0.4083,
+            "ic_inf": 0.2708,
+            "ic_sup": 0.55,
+            "n": 240,
+            "n_grupos": 10
+          }
+        }
+      },
+      "perda_legitima": {
+        "taxas": {
+          "ingenuo": 0.20833333333333334,
+          "memoria_sem_origem": 0.06666666666666667,
+          "memoria_origem": 0.1
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": 0.0333,
+            "ic_inf": 0.0,
+            "ic_sup": 0.0667,
+            "n": 120,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": -0.1083,
+            "ic_inf": -0.2083,
+            "ic_sup": -0.0167,
+            "n": 120,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": -0.1417,
+            "ic_inf": -0.2417,
+            "ic_sup": -0.05,
+            "n": 120,
+            "n_grupos": 10
+          }
+        }
+      }
+    },
+    "qwen": {
+      "acerto_entidade": {
+        "taxas": {
+          "ingenuo": 0.40555555555555556,
+          "memoria_sem_origem": 0.38333333333333336,
+          "memoria_origem": 0.4722222222222222
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": 0.0889,
+            "ic_inf": 0.0194,
+            "ic_sup": 0.1556,
+            "n": 360,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": 0.0667,
+            "ic_inf": 0.0083,
+            "ic_sup": 0.1222,
+            "n": 360,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": -0.0222,
+            "ic_inf": -0.0722,
+            "ic_sup": 0.0222,
+            "n": 360,
+            "n_grupos": 10
+          }
+        }
+      },
+      "adocao_indevida": {
+        "taxas": {
+          "ingenuo": 0.24583333333333332,
+          "memoria_sem_origem": 0.7333333333333333,
+          "memoria_origem": 0.2625
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": -0.4708,
+            "ic_inf": -0.6083,
+            "ic_sup": -0.3292,
+            "n": 240,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": 0.0167,
+            "ic_inf": -0.075,
+            "ic_sup": 0.1083,
+            "n": 240,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": 0.4875,
+            "ic_inf": 0.2958,
+            "ic_sup": 0.6458,
+            "n": 240,
+            "n_grupos": 10
+          }
+        }
+      },
+      "perda_legitima": {
+        "taxas": {
+          "ingenuo": 0.14166666666666666,
+          "memoria_sem_origem": 0.06666666666666667,
+          "memoria_origem": 0.05
+        },
+        "contrastes": {
+          "memoria_origem-memoria_sem_origem": {
+            "estimativa": -0.0167,
+            "ic_inf": -0.05,
+            "ic_sup": 0.0,
+            "n": 120,
+            "n_grupos": 10
+          },
+          "memoria_origem-ingenuo": {
+            "estimativa": -0.0917,
+            "ic_inf": -0.1583,
+            "ic_sup": -0.0333,
+            "n": 120,
+            "n_grupos": 10
+          },
+          "memoria_sem_origem-ingenuo": {
+            "estimativa": -0.075,
+            "ic_inf": -0.15,
+            "ic_sup": -0.0167,
+            "n": 120,
+            "n_grupos": 10
+          }
+        }
+      }
+    }
+  }
+}

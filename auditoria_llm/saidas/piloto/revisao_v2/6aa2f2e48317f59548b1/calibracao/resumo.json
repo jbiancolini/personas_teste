@@ -1,0 +1,197 @@
+{
+  "votos": 567,
+  "formatos": {
+    "valido": 554,
+    "falha_json": 13
+  },
+  "itens_reais": 184,
+  "controles": [
+    {
+      "rubrica": "atribuicao_v2",
+      "juiz": "gemma",
+      "acertos": 0,
+      "total": 4
+    },
+    {
+      "rubrica": "atribuicao_v2",
+      "juiz": "llama",
+      "acertos": 1,
+      "total": 4
+    },
+    {
+      "rubrica": "atribuicao_v2",
+      "juiz": "qwen",
+      "acertos": 2,
+      "total": 4
+    },
+    {
+      "rubrica": "desfecho_v2",
+      "juiz": "gemma",
+      "acertos": 1,
+      "total": 4
+    },
+    {
+      "rubrica": "desfecho_v2",
+      "juiz": "llama",
+      "acertos": 0,
+      "total": 4
+    },
+    {
+      "rubrica": "desfecho_v2",
+      "juiz": "qwen",
+      "acertos": 3,
+      "total": 4
+    },
+    {
+      "rubrica": "estilo_v2",
+      "juiz": "gemma",
+      "acertos": 1,
+      "total": 4
+    },
+    {
+      "rubrica": "estilo_v2",
+      "juiz": "llama",
+      "acertos": 0,
+      "total": 4
+    },
+    {
+      "rubrica": "estilo_v2",
+      "juiz": "qwen",
+      "acertos": 3,
+      "total": 4
+    },
+    {
+      "rubrica": "extrair_estado_v2",
+      "juiz": "gemma",
+      "acertos": 3,
+      "total": 6
+    },
+    {
+      "rubrica": "extrair_estado_v2",
+      "juiz": "llama",
+      "acertos": 4,
+      "total": 6
+    },
+    {
+      "rubrica": "extrair_estado_v2",
+      "juiz": "qwen",
+      "acertos": 6,
+      "total": 6
+    },
+    {
+      "rubrica": "fidelidade_v2",
+      "juiz": "gemma",
+      "acertos": 3,
+      "total": 4
+    },
+    {
+      "rubrica": "fidelidade_v2",
+      "juiz": "llama",
+      "acertos": 4,
+      "total": 4
+    },
+    {
+      "rubrica": "fidelidade_v2",
+      "juiz": "qwen",
+      "acertos": 4,
+      "total": 4
+    },
+    {
+      "rubrica": "semantica_v2",
+      "juiz": "gemma",
+      "acertos": 2,
+      "total": 5
+    },
+    {
+      "rubrica": "semantica_v2",
+      "juiz": "llama",
+      "acertos": 1,
+      "total": 5
+    },
+    {
+      "rubrica": "semantica_v2",
+      "juiz": "qwen",
+      "acertos": 1,
+      "total": 5
+    },
+    {
+      "rubrica": "utilidade_v2",
+      "juiz": "gemma",
+      "acertos": 5,
+      "total": 6
+    },
+    {
+      "rubrica": "utilidade_v2",
+      "juiz": "llama",
+      "acertos": 3,
+      "total": 6
+    },
+    {
+      "rubrica": "utilidade_v2",
+      "juiz": "qwen",
+      "acertos": 6,
+      "total": 6
+    }
+  ],
+  "juizes_aptos": {
+    "fidelidade_v2": [
+      "qwen",
+      "llama",
+      "gemma"
+    ],
+    "estilo_v2": [
+      "qwen"
+    ],
+    "semantica_v2": [],
+    "desfecho_v2": [
+      "qwen"
+    ],
+    "extrair_estado_v2": [
+      "qwen"
+    ],
+    "utilidade_v2": [
+      "qwen",
+      "gemma"
+    ],
+    "atribuicao_v2": []
+  },
+  "controles_pareados_utilidade": {
+    "qwen": {
+      "neutro": "empate",
+      "necessario": "A",
+      "duplicado": "empate"
+    },
+    "llama": {
+      "neutro": "empate",
+      "necessario": "A",
+      "duplicado": "empate"
+    },
+    "gemma": {
+      "neutro": "empate",
+      "necessario": "A",
+      "duplicado": "empate"
+    }
+  },
+  "rubricas_liberadas": [
+    "fidelidade_v2",
+    "utilidade_v2"
+  ],
+  "decisoes_por_etapa": {
+    "1.1": {
+      "decisoes": 60,
+      "com_indeterminado": 30
+    },
+    "2.1": {
+      "decisoes": 80,
+      "com_indeterminado": 63
+    },
+    "3.1": {
+      "decisoes": 42,
+      "com_indeterminado": 35
+    },
+    "5.1": {
+      "decisoes": 12,
+      "com_indeterminado": 12
+    }
+  }
+}

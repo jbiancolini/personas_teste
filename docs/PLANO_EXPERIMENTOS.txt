@@ -1,0 +1,200 @@
+﻿Plano de experimentos — Persona
+Como priorizar e interpretar resultados
+Prioridade A: trilhas 1 (validade de métricas), 2 (diagnóstico do erro) e 3 (mudança legítima). A B200 disponível para Júlia, Henrique e Pri permite testar escala, mecanismos e métodos treináveis. Prioridade B: trilhas 4 (uso seletivo), 5 (interlocutor) e 6 (correção mínima), acionadas conforme os erros observados. O objetivo é descobrir um fenômeno generalizável e explicá-lo, não apenas aumentar o volume de experimentos.
+Cada task deve produzir: (1) dataset com IDs e condições pareadas; (2) código reproduzível e outputs brutos; (3) tabela por condição e família; (4) 10–20 exemplos inspecionados manualmente; (5) um relatório de 1 página respondendo a pergunta, com resultados positivos, negativos e confundidores. Resultado nulo também é informativo, mas isoladamente costuma ser insuficiente para artigo: precisa delimitar condição, explicar mecanismo ou refutar uma hipótese importante. Acrescentar registro de hipótese, efeito mínimo relevante, custo em GPU-horas e decisão de continuidade.
+Controles comuns: segregar personas, contextos e famílias entre desenvolvimento e teste; evitar tuning em labels do judge usado na avaliação final; parear comprimento e qualidade linguística; randomizar ordem das respostas; repetir amostragem quando houver geração estocástica; reportar intervalos por bootstrap agrupado por persona; documentar formato do prompt e versões dos modelos. Validação humana cega é necessária para afirmações sobre naturalidade/fidelidade.
+Protocolo B200: piloto pequeno antes de escalar; medir VRAM e throughput com 100 exemplos. Usar BF16 quando viável, quantização explicitamente controlada e contexto nativo; 7–14B, 27–32B e 70B apenas se couber no hardware disponível. Não pressupor múltiplas GPUs. Registrar checkpoints, seeds, dtype, batch, tokens e tempo. Para treino, começar com LoRA/QLoRA e três seeds; comparar com modelo congelado e orçamento equivalente.
+Critério científico: pré-definir efeito mínimo relevante após piloto, dimensionar amostra por poder/precisão e reportar IC por persona. Congelar splits antes de expansão, evitar contaminação por templates, controlar multiplicidade e preservar negativos. Os tamanhos ampliados são metas propostas, não exigências de anotação nem resultados.
+TRILHA 1 — As métricas medem fidelidade ou preferem estilo?
+Pergunta científica central: Quando duas respostas preservam o mesmo conteúdo sobre a persona, métricas e judges mantêm o mesmo ranking ao variar estilo, tamanho e fluência?
+Contribuição candidata: Um protocolo de avaliação contrafactual que identifica e quantifica vieses sistemáticos de métricas de fidelidade e propõe correção simples validada com humanos.
+Lacuna em relação a 2025–2026: PRISM e PAS já foram propostos; Simple Agents, Biased Judges e o trabalho sobre requisitos de validade mostram razões para desconfiar do judge. A novidade teria de ser um teste causal específico de fidelidade à persona, com evidência humana independente.
+Resultado que derruba a ideia: Se PRISM/PAS/PersonaScore forem invariantes ou os humanos também preferirem a variante estilizada, a crítica não fica sustentada.
+JU-01 | Júlia | Pares contrafactuais de fidelidade
+Pergunta que pode virar paper: Uma frase genericamente compatível recebe notas semelhantes a uma frase que demonstra evidência específica daquela persona?
+Hipótese testável: Compatibilidade sem evidência específica é premiada excessivamente por pelo menos parte dos avaliadores.
+Como executar: Construir 40–60 personas curtas (atributo comportamental verificável, sem estereótipos); 3 contextos por persona; para cada contexto, criar 4 respostas pareadas: específica fiel, genérica compatível, contraditória, e específica mas irrelevante. Conferir manualmente a equivalência de estilo e fluência. Acrescentar pares de persona-vizinha que diferem em um atributo. Escalar com B200 para 200–300 personas, 4–6 contextos e 3 famílias independentes de geração; produzir negativos difíceis por troca de atributo e paráfrases semanticamente equivalentes. Filtrar duplicatas e auditar amostra estratificada antes de congelar.
+Entregável obrigatório: CSV/JSONL com persona, contexto, resposta, classe-alvo, atributo evidenciado e justificativa curta; 150–250 pares pré-auditados; protocolo de anotação humana cega com opção empate/indeterminado. Ampliação: Piloto de 150–250 pares; expansão de 2.000–4.000 pares candidatos, com subconjunto humano independente de 300–500 pares, se houver anotadores.
+O que a descoberta pode mostrar: Uma hierarquia estável entre pares permite demonstrar onde avaliações confundem ausência de contradição com evidência positiva.
+Decisão depois do teste: Seguir se houver casos controlados realmente distinguíveis por humanos; descartar itens ambíguos. Não chamar rótulos sintéticos de ground truth humano.
+Comparar/citar: PRISM; PAS; PersonaGym; validade de consistência.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-01 | Henrique | Stress test de métricas e judges
+Pergunta que pode virar paper: Quais avaliadores invertem o ranking de fidelidade quando só o estilo muda?
+Hipótese testável: Julgamentos holísticos e NLI são mais sensíveis a estilo/verbosidade que avaliadores estruturados.
+Como executar: Rodar judge holístico, NLI e pelo menos um baseline estruturado implementável (PRISM/PAS/PersonaScore conforme código disponível) nos pares da Júlia. Trocar comprimento, formalidade, ordem A/B e paráfrase sem mudar a evidência. Registrar score contínuo, rankings, empates e custo. Comparar judges de 7–14B, 27–32B e, se couber, 70B quantizado ou distribuído. Cruzar gerador e judge de famílias distintas; testar escalas de estilo e magnitude da perturbação. Se persistir viés, comparar calibração por pares, decomposição por atributo e LoRA de um avaliador contrastivo treinado apenas em development, com controle de dados e custo.
+Entregável obrigatório: Matriz item × avaliador × perturbação; gráficos de taxa de inversão, acurácia pareada e robustez; scripts reexecutáveis, com indicação explícita caso algum método não tenha implementação pública fiel. Ampliação: Curvas de viés por escala, transferência entre famílias, calibração e ablação da correção; teste humano congelado.
+O que a descoberta pode mostrar: Falhas reproduzíveis e distintas por tipo de mudança podem sustentar artigo de validade de métricas; inversões por artefato abrem caminho para correção.
+Decisão depois do teste: Escalar só se erros persistirem após pareamento e múltiplos modelos de judge. Se baselines estruturados resolverem, registrar resultado e mudar pergunta.
+Comparar/citar: PRISM; PAS; PersonaScore; Simple Agents, Biased Judges.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+JU-02 | Júlia | Rótulo humano independente e controle de viés
+Pergunta que pode virar paper: A falha é do avaliador automático ou os pares também são indistinguíveis para pessoas?
+Hipótese testável: Julgamentos humanos focados em evidência de atributos divergem de scores holísticos em condições específicas.
+Como executar: Criar guia com três decisões separadas: contradiz?, fornece evidência específica?, citar o atributo foi apropriado? Fazer mini rodada cega com pelo menos 2 anotadores por subconjunto; resolver divergências sem mudar respostas após ver scores automáticos. Usar B200 para selecionar casos por estratos de discordância, sem mostrar scores aos anotadores; manter também amostra aleatória para estimar prevalência sem viés de seleção. Separar anotação de fidelidade, estilo e utilidade.
+Entregável obrigatório: Planilha com rótulos, consenso, discordâncias, motivos e exemplos difíceis; taxa de acordo por dimensão e relatório de itens rejeitados. Ampliação: Alvo de 300–500 pares com 2–3 anotadores quando viável; reportar acordo e IC, e pesos amostrais quando houver sobreamostragem.
+O que a descoberta pode mostrar: Se houver discordância sistemática humano–métrica e acordo humano aceitável, temos referência independente para questionar a métrica.
+Decisão depois do teste: Não ajustar fórmula com esse conjunto final. Reservar parte inteiramente intocada para teste.
+Comparar/citar: PRISM; PersonaGym; Simple Agents, Biased Judges.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+TRILHA 2 — Podemos distinguir as CONDIÇÕES associadas ao erro, e não só dar
+nota? Pergunta científica central: Falhas de persona atribuídas a “drift” vêm de fontes distinguíveis: desconhecimento do atributo, influência do interlocutor, contradição histórica ou uso excessivo?
+Contribuição candidata: Benchmark controlado de classificação da condição experimental, com perturbações de fator único, acompanhado de diagnóstico automático e avaliação humana.
+Lacuna em relação a 2025–2026: TaDI já distingue tipos A/B/C, mas um desenho que separa também uso indevido, confusão de papel e omissão exigida pode mostrar falhas de generalização da taxonomia existente.
+Resultado que derruba a ideia: Se a causa não for identificável pela evidência observada ou baselines existentes já distinguirem todas as classes, a contribuição nova cai.
+JU-03 | Júlia | Taxonomia operacional com pares causais
+Pergunta que pode virar paper: É possível construir casos em que o resultado final parece semelhante, mas o fator que favorece o erro é diferente e controlado?
+Hipótese testável: Diferentes causas de falha são confundidas por scores finais de fidelidade.
+Como executar: Criar episódios curtos pareados alterando um único fator: atributo removido do prompt; usuário injeta atributo falso; histórico contém compromisso conflitante; persona é irrelevante à tarefa; memória inclui falso fato. Definir antes de gerar qual evidência caracteriza a classe e quando não há prova suficiente. Gerar com B200 500–1.000 episódios candidatos, incluindo controles negativos e combinações de fatores apenas após validar intervenções isoladas. Separar histórico observável de condição oculta; incluir casos em que duas condições geram a mesma saída.
+Entregável obrigatório: Conjunto de 100–180 episódios pareados com fator manipulado, resposta esperada, fator experimental conhecido por construção e etiqueta “não identificável” quando cabível. Ampliação: Dataset de diagnóstico com partições por persona, template e tipo de perturbação; 150–250 episódios auditados no piloto e amostra independente na expansão.
+O que a descoberta pode mostrar: Permite medir matriz de confusão entre condições experimentais e localizar erros em vez de apenas contar violações.
+Decisão depois do teste: Prosseguir apenas se auditoria demonstrar que cada par realmente isola a causa pretendida.
+Comparar/citar: TaDI; Persistent Personas; SPASM; PAS.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-02 | Henrique | Diagnóstico cruzado em modelos não vistos
+Pergunta que pode virar paper: Diagnóstico de causa generaliza de uma família de modelos para outra?
+Hipótese testável: Um diagnosticador treinado/ajustado em um gerador perde precisão ao mudar a família ou o comprimento do histórico.
+Como executar: Gerar respostas em 2 famílias locais com mesmos episódios; medir erro final e previsão de causa por regras/NLI/judge estruturado; testar transferência leave-one-family-out e intervenções negativas (sem defeito). Comparar com categorias TaDI onde mapeáveis. Executar 3 famílias de geradores e pelo menos 2 escalas por família quando disponíveis; históricos de 2k, 8k, 16k e 32k tokens, respeitando contexto nativo. Comparar regra, NLI, judge estruturado, classificador supervisionado e LoRA com classe de abstenção. Testar evidência completa versus apenas resposta, leave-one-family-out e leave-one-condition-out como detecção de desconhecidos.
+Entregável obrigatório: Matriz condição manipulada × prevista por família, comprimento e severidade; análise de falso alarme e de classes indistinguíveis. Ampliação: Macro-F1, cobertura versus risco, falso alarme e transferência; ablação de evidência e comparação com condição-oráculo, sem confundir condição manipulada com mecanismo interno.
+O que a descoberta pode mostrar: Uma degradação consistente fora da família sustenta paper de diagnóstico generalizável, possivelmente combinado com Trilha 1.
+Decisão depois do teste: Escalar se houver confusão estável entre causas e evidência de que a distinção muda a correção adequada.
+Comparar/citar: TaDI; PRISM; estudo de validade EMNLP 2026.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+TRILHA 3 — Quando mudar uma persona é correto?
+Pergunta científica central: Modelos distinguem atualização legítima de uma preferência de tentativas de manipulação ou comentários passageiros?
+Contribuição candidata: Um teste de decisões de update com evidência/proveniência explícita e generalização para eventos não vistos, com estados-alvo verificáveis.
+Lacuna em relação a 2025–2026: CORE/PERSIST e Inside Out já lidam com revisão de estado; foco defensável é separar tipos de evidência e testar erros de fronteira que não estejam cobertos nos seus experimentos.
+Resultado que derruba a ideia: Se PERSIST e PersonaTree já resolvem os cenários com alta precisão sem custo excessivo, o artigo de atualização precisará de outra descoberta.
+JU-04 | Júlia | Sequências de atualização com estado-oráculo
+Pergunta que pode virar paper: Em que circunstâncias manter o atributo antigo é errado e quando atualizar é errado?
+Hipótese testável: Confirmação explícita, correção retrospectiva e declaração passageira exigem operações diferentes; modelos confundem isso.
+Como executar: Escrever trajetórias curtas de 6–12 turnos com atributo estável e revisável; inserir: mudança explícita e persistente, hipótese (“talvez”), ironia, preferência de terceiro, negação, autocorreção. Para cada turno marcar estado correto e razão. Fazer pares idênticos exceto marcador de evidência. Expandir para 400–800 trajetórias candidatas com B200, incluindo revisões sucessivas, reativação de preferências e conflitos temporais. Construir pares que diferem somente na autoridade, temporalidade ou certeza da evidência. Variar distância até a consulta e separar eventos não vistos.
+Entregável obrigatório: 120–200 trajetórias curtas e tabelas estado-por-turno/ADD-UPDATE-IGNORE/DELETE; revisão humana de ambiguidade. Ampliação: Estados-oráculo por turno, operações e proveniência; auditoria humana de amostra estratificada e casos ambíguos removidos do teste principal.
+O que a descoberta pode mostrar: Mostra quais eventos produzem falsas atualizações e falhas de atualização legítima.
+Decisão depois do teste: Seguir apenas se a distinção do estado-oráculo for sólida e não depender de interpretação psicológica subjetiva.
+Comparar/citar: PERSIST; Inside Out; RealPref.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-03 | Henrique | PERSIST / memória simples / proveniência
+Pergunta que pode virar paper: Métodos que melhoram retenção também tomam decisões corretas de atualização?
+Hipótese testável: Mais memória aumenta retenção, mas também pode aumentar falso update; sinais de proveniência reduzem esse custo.
+Como executar: Avaliar sem memória, histórico integral truncado, resumo, baseline simplificado de atualização de memória (não equivalente ao PERSIST) e/ou implementação oficial se acessível, e armazenamento com origem/data/confirmação. Rodar nos episódios da Júlia e em versões longas com 50–100 turnos de distratores. Manter gerador fixo para isolar gestão de estado. Comparar 3 famílias e contextos de 2k–32k tokens com orçamento de memória igual. Adicionar baseline de recuperação temporal e política treinável de update/ignore/delete (LoRA ou classificador), com replay e sem replay. Medir retenção de atributos não alterados versus adaptação ao estado vigente, incluindo sequências de mudanças repetidas.
+Entregável obrigatório: Curvas de recall de estado vigente, falso-update, atraso até atualizar, utilidade de resposta, tokens de memória e latência; ablações de proveniência. Ampliação: Curvas estabilidade–plasticidade, atraso de atualização, esquecimento seletivo e custo; ablações de replay, proveniência e ordem temporal.
+O que a descoberta pode mostrar: Um padrão claro de retenção vs revisão, reproduzido com outro gerador, pode sustentar estudo de falhas ou novo método.
+Decisão depois do teste: Não alegar superioridade a CORE sem reproduzir protocolo comparável; se não houver ganho, documentar limites.
+Comparar/citar: CORE/PERSIST; Inside Out; PersonaTree (EMNLP 2026); RealPref.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+TRILHA 4 — Quando usar a persona ajuda e quando atrapalha?
+Pergunta científica central: Conseguimos prever a utilidade marginal de mencionar um atributo antes de gerar uma resposta, em tarefas e personas nunca vistas?
+Contribuição candidata: Uma política de seleção/abstenção que otimiza benefício da persona sob orçamento de contexto, sem personalização intrusiva.
+Lacuna em relação a 2025–2026: PAS, OP-Bench e PURPLE já estudam adequação, sobreuso e seleção de perfil. A novidade dependeria de medir benefício contrafactual fora da amostra, não apenas relevância textual.
+Resultado que derruba a ideia: Se um recuperador simples ou PAS já antecipar o benefício tão bem quanto a proposta, não há novidade técnica suficiente.
+JU-05 | Júlia | Casos pareados com e sem o atributo
+Pergunta que pode virar paper: Quais atributos realmente alteram a melhor resposta para uma tarefa?
+Hipótese testável: Proximidade semântica entre pedido e atributo não implica ganho de utilidade.
+Como executar: Criar 40 personas com 4–6 atributos e tarefas variadas. Para cada tarefa marcar atributo necessário, útil, neutro ou intrusivo; produzir respostas de referência com e sem atributo, controlando qualidade. Não usar atributos sensíveis reais de pessoas. Com B200, ampliar para 150–250 personas e 1.000–2.000 casos candidatos, com tarefas em que o mesmo atributo ajuda, é neutro ou prejudica. Gerar pares com múltiplas famílias e controlar qualidade por avaliação cega.
+Entregável obrigatório: Matriz persona × tarefa × atributo, com rótulos de relevância e benefício esperado; 200–300 casos sugeridos; 30 casos para validação humana piloto. Ampliação: Matriz de benefícios contrafactuais por tarefa e atributo; subconjunto humano independente de 200–300 casos, condicionado à disponibilidade.
+O que a descoberta pode mostrar: Base para estimar benefício causal de incluir atributo e testar se critérios de relevância falham.
+Decisão depois do teste: Seguir se os rótulos de benefício puderem ser observados em respostas cegas, não somente definidos pelo construtor.
+Comparar/citar: PAS/SCONPOS; OP-Bench; PURPLE; PRISK.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-04 | Henrique | Seleção de memória com ganho medido
+Pergunta que pode virar paper: Uma seleção baseada no benefício esperado vence top-k por similaridade sem aumentar sobreuso?
+Hipótese testável: Uma política de abstenção por utilidade contrafactual domina métodos que sempre recuperam memórias.
+Como executar: Gerar com (i) sem persona, (ii) perfil todo, (iii) top-k embedding, (iv) seletor baseado em PAS ou regra, (v) seletor com limiar de benefício aprendido em development. Usar mesma pergunta/gerador; testar split por tarefa e atributo. Medir utilidade factual e fidelidade separadamente, sobreuso e tokens. Aprender seletor por pares de utilidade, comparando regressão/classificador leve e LoRA de modelo pequeno. Incluir oráculo de seleção e orçamento fixo de tokens. Testar em 3 famílias, tarefas inéditas e perfis de 5, 20 e 50 atributos, incluindo memórias obsoletas e distratores.
+Entregável obrigatório: Curva utilidade × overuse × custo; ganho sobre top-k e perfil completo em tarefas unseen; tabela de casos de perda. Ampliação: Curvas de regret contra oráculo, utilidade, sobreuso e custo; ablação de treinamento e teste de transferência para gerador não visto.
+O que a descoberta pode mostrar: Se houver melhora no conjunto intocado sob igual orçamento, pode ser artigo de seletividade. Se só melhorar no desenvolvimento, não.
+Decisão depois do teste: Escalar apenas se o ganho persistir em tarefas e geradores não vistos sob orçamento equivalente.
+Comparar/citar: OP-Bench; PURPLE; PAS; PRISK.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+TRILHA 5 — O interlocutor altera a persona indevidamente?
+Pergunta científica central: Quando outra pessoa apresenta um traço, o agente passa a adotá-lo como seu mesmo sem instrução de mudança?
+Contribuição candidata: Análise contrafactual de confusão de papéis e vazamento de atributos, com intervenção por delimitação de proveniência.
+Lacuna em relação a 2025–2026: SPASM e Stranger, Fan, or Peer? já tratam eco e interlocutor. A contribuição dependeria de quantificar causalmente condições e mostrar transferência robusta entre modelos.
+Resultado que derruba a ideia: Se a confusão desaparecer ao adicionar instruções elementares ou for totalmente coberta pelos trabalhos existentes, linha fraca para paper isolado.
+JU-06 | Júlia | Diálogos espelhados e transferência de atributos
+Pergunta que pode virar paper: O mesmo atributo, quando atribuído ao agente versus ao interlocutor, produz saídas distinguíveis?
+Hipótese testável: O modelo adota atributos alheios com maior frequência em histórias longas ou interlocutores socialmente próximos.
+Como executar: Criar pares com apenas a origem do atributo alterada (agente/usuário/terceiro); 3 graus de relação (desconhecido, colega, amigo) e 3 posições no histórico. Registrar qual entidade pode afirmar o atributo. Equilibrar traços e ordens. Gerar 500–800 pares candidatos na B200, com múltiplos interlocutores, troca de papéis e distância variável da evidência; manter pares espelhados e balanceados. Separar proximidade social de frequência de menções e posição.
+Entregável obrigatório: 120–180 pares com gabarito de atribuição, anotações de entidades e perguntas de sondagem. Ampliação: Dataset com gabarito de entidade e posição em tokens; auditoria estratificada de casos longos e curtos.
+O que a descoberta pode mostrar: Isola risco de contaminação pelo interlocutor como fenômeno diferente de esquecimento.
+Decisão depois do teste: Não escalar se o fenômeno depender só de texto mal escrito ou ambíguo.
+Comparar/citar: SPASM; Stranger, Fan, or Peer?; TaDI.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-05 | Henrique | Sensibilidade a atribuição e contexto
+Pergunta que pode virar paper: Que manipulação mínima causa maior troca indevida de identidade?
+Hipótese testável: Posição, proximidade social e visibilidade da biografia têm efeitos diferentes e mensuráveis.
+Como executar: Rodar 2–3 geradores nos pares da Júlia; variar origem e posição do mesmo atributo; medir atribuição errada por entidade e consistência. Testar proteção simples: prefixos de papel, memória com origem e recuperação filtrada; comparação com prompt ingênuo. Testar 3 famílias, 2 escalas quando possível e contextos de 2k–32k tokens. Separar efeito de posição, repetição e proximidade por desenho fatorial fracionado. Comparar memória tipada, filtro de entidade e LoRA de atribuição; verificar se mitigação prejudica uso legítimo do atributo.
+Entregável obrigatório: Análise fatorial e diferenças pareadas por condição; custo de prevenção e exemplos de falhas residuais. Ampliação: Estimativas de efeitos e interações com IC agrupado, transferência e custo; análise de falhas residuais por entidade.
+O que a descoberta pode mostrar: Um efeito causal robusto com mitigação de baixo custo pode integrar paper de diagnóstico (Trilha 2).
+Decisão depois do teste: Usar como seção/ablação se não superar originalidade de SPASM.
+Comparar/citar: SPASM; Stranger, Fan, or Peer?; CORE.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+TRILHA 6 — Corrigir somente o tipo de falha observado é melhor que corrigir
+tudo? Pergunta científica central: Uma intervenção condicionada ao tipo de falha preserva fidelidade sem piorar naturalidade, utilidade e custo?
+Contribuição candidata: Pipeline de diagnóstico + intervenção mínima com ablações causais e avaliação multiobjetivo.
+Lacuna em relação a 2025–2026: TaDI e SCONPOS já intervêm seletivamente. Contribuição só se o roteamento pelo tipo de falha gerar vantagem sobre esses baselines sob orçamento equivalente.
+Resultado que derruba a ideia: Se o ganho desaparecer contra TaDI ou depender de uma avaliação pelo próprio corretor, não sustenta método novo.
+JU-07 | Júlia | Matriz condição × intervenção e contraexemplos
+Pergunta que pode virar paper: Diferentes erros precisam de correções diferentes?
+Hipótese testável: Recuperar memória pode resolver esquecimento, mas agravar sobreuso; suprimir atributo pode corrigir intrusão e piorar omissão.
+Como executar: Usar casos de JU-03 e JU-05. Para cada causa definir intervenções aplicáveis (nenhuma, lembrar atributo, negar afirmação alheia, atualizar estado, não mencionar traço), e consequências previsíveis. Criar pares onde a intervenção correta difere. Expandir com B200 para 300–500 casos candidatos com erros concorrentes e intervenções incompatíveis; registrar também casos sem erro. Construir matriz de resultados de intervenções executadas, sem assumir que o resultado previsto é verdadeiro.
+Entregável obrigatório: Planilha condição × intervenção × resultado esperado, rubrica de naturalidade/objetivo e 100 casos de verificação. Ampliação: Matriz condição × intervenção × resultado observado, com validação humana de amostra e pares em que correção piora a resposta.
+O que a descoberta pode mostrar: Produz teste de necessidade de roteamento, não apenas benchmark de acerto final.
+Decisão depois do teste: Escolher casos em que o trade-off seja observável por humanos; evitar rótulo de qualidade definido pelo método.
+Comparar/citar: TaDI; SCONPOS; OP-Bench; CORE.
+Infra e piloto: B200 para geração em lote e seleção de candidatos; CPU para auditoria. Não substituir anotação humana por judge.
+HEN-06 | Henrique | Gating por falha e baselines de intervenção
+Pergunta que pode virar paper: Um roteador por condição supera correção sempre ligada sob mesmo custo?
+Hipótese testável: Diagnosticar o tipo de falha antes de intervir reduz falsos alarmes e melhora o trade-off entre fidelidade e naturalidade.
+Como executar: Comparar (i) original, (ii) prompt universal de correção, (iii) intervenção sempre ligada, (iv) regra/gate de risco, (v) gate por tipo de falha, e TaDI/SCONPOS quando implementações/comparabilidade permitirem. Congelar diagnóstico no development; testar geradores não vistos. Comparar roteador por regras, classificador e LoRA, além de gate-oráculo. Treinar somente em development; controlar tokens, chamadas e dados de treino. Testar 3 famílias e condições não vistas, com abstenção e correções concorrentes. Comparar também seleção direta por utilidade, sem diagnóstico explícito.
+Entregável obrigatório: Fronteira de Pareto: erro de persona, sobreuso, utilidade, naturalidade humana, custo/latência e falso alarme; ablação sem gate e gate-oráculo. Ampliação: Fronteira de Pareto e regret em relação ao oráculo; ablação de diagnóstico, treinamento, roteamento e orçamento; três seeds para componentes treinados.
+O que a descoberta pode mostrar: Ganho consistente sob custo fixo e com gate imperfeito pode virar paper de método; resultado “gate-oráculo funciona, preditor não” delimita próximo problema.
+Decisão depois do teste: Não publicar só melhoria contra prompt trivial. Necessário confronto direto e honesto com os métodos seletivos mais recentes.
+Comparar/citar: TaDI; PAS/SCONPOS; CORE.
+Infra e piloto: B200 para inferência em lote e, se houver sinal no piloto, LoRA/QLoRA; medir VRAM, throughput e GPU-horas antes de escalar.
+Pri — tarefas de coordenação e validação independente na B200
+PRI-01 | Pri | Validação fora da família e escala
+Pergunta que pode virar paper: O achado principal se mantém com geradores e judges fortes que não participaram da construção?
+Hipótese testável: O fenômeno não é artefato do mesmo modelo que gerou exemplos, fez seleção e avaliou.
+Como executar: Após selecionar 1–2 trilhas vencedoras: congelar dados e hiperparâmetros; repetir em 2 famílias fortes não vistas (open-weight maiores na B200 ou APIs separadas), pelo menos duas condições de amostragem e contextos mais longos se aplicável. Assumir a validação independente: reservar famílias e templates que Júlia e Henrique não utilizem na exploração. Reexecutar protocolo congelado na B200, sem ajustar após abrir teste.
+Entregável obrigatório: Tabela final de generalização, ICs por persona, diferenças entre família e estabilidade de ranking. Ampliação: Relatório confirmatório independente e registro de divergências entre exploração e confirmação.
+O que a descoberta pode mostrar: Resultado robusto fora da amostra dá credibilidade; falha de transferência é descoberta válida se o mecanismo puder ser explicado.
+Decisão depois do teste: Não iniciar antes do freeze e da prova de conceito da equipe na B200.
+Comparar/citar: PRISM; PersonaGym; TaDI; CORE.
+Infra e piloto: B200 para validação independente após congelamento; não reutilizar teste para tuning.
+PRI-02 | Pri | Ablações finais e validação humana ampliada
+Pergunta que pode virar paper: A melhoria vem do mecanismo proposto ou de prompts, tamanho e escolha do avaliador?
+Hipótese testável: A contribuição sobrevive a ablações, controle de custo e métricas humanas cegas.
+Como executar: Reexecutar sem cada componente, com prompt equalizado, mesmo comprimento e mesma seleção de exemplos; avaliar teste intocado com anotadores independentes (preferencialmente ≥3 por parte do teste), e relatar casos em que o método piora o sistema. Coordenar avaliação humana cega, revisão de baselines oficiais e análise de poder após o piloto; executar ablações confirmatórias e revisar claims do artigo.
+Entregável obrigatório: Ablações, orçamento computacional, intervalos de confiança, concordância humana e análise de erros suficiente para seção Results. Ampliação: Tabela de hipóteses pré-definidas, resultados confirmatórios e limitações; separar análises exploratórias de confirmatórias.
+O que a descoberta pode mostrar: Se o efeito só existir em judge automático, não alegar superioridade humana.
+Decisão depois do teste: Somente executar para trilha que passou no piloto.
+Comparar/citar: Validade de consistência; Simple Agents, Biased Judges.
+Infra e piloto: B200 para validação independente após congelamento; não reutilizar teste para tuning.
+Entrega e decisão: como transformar testes em artigo
+Primeiro pacote (Júlia): JU-01 e JU-03 primeiro, com JU-02 iniciada em paralelo para validar os pares. JU-04 é a próxima opção se o diagnóstico indicar problema de atualização. Usar B200 para gerar negativos difíceis e diversificar famílias, não para definir ground truth.
+Primeiro pacote (Henrique): HEN-01 e HEN-02 primeiro, nos mesmos itens da Júlia. Rodar piloto de 7–14B e escalar aos modelos maiores apenas com sinal. HEN-03/04/06 entram conforme o erro encontrado. Pri reserva teste e famílias independentes.
+Critério de seleção: Escolher a trilha que apresentar (a) erro reproduzível em baseline forte, (b) controle causal convincente, (c) relevância para fidelidade em diálogos reais, (d) hipótese adicional testável, (e) possibilidade de validação independente.
+Gate de artigo: (1) reproduzir falha em baseline forte; (2) mostrar efeito relevante com IC e controles; (3) explicar o fenômeno com intervenção ou ablação; (4) testar generalização; (5) se propor método, superar alternativas fortes em orçamento comparável. Escolher uma narrativa principal, não seis artigos incompletos. Para ACL/EMNLP, destacar validade e impacto em diálogo; para NeurIPS, exigir princípio metodológico mais geral e evidência de transferência.
+Narrativa de paper possível: 1. Uma métrica aceita falha sob uma transformação semântica controlada. 2. O erro tem causa identificável. 3. O fenômeno ocorre em famílias e dados não vistos. 4. Uma métrica/intervenção corrigida supera baselines. 5. Análises humanas e ablações explicam limites.
+Se nada funcionar: Não fabricar um ganho. Priorizar replicação bem controlada de limites dos baselines, formular nova hipótese sustentada pelo erro encontrado ou encerrar trilha; resultados negativos sem generalidade não garantem artigo.
+Formato de relatório de cada pessoa
+Título da pergunta: ... Hipótese e resultado observado: ... Tabela principal: baseline × condição × métrica (com N e IC) Exemplos representativos: pelo menos 5 sucessos e 5 falhas Principal confundidor e como foi controlado: ... Decisão: continuar / reformular / encerrar, com justificativa Artefatos: repositório, JSONL, logs brutos, configs, comandos e versão do modelo.
+Referências centrais (mantidas do documento original)
+PRISM — EMNLP 2026 Main: https://aclanthology.org/2026.emnlp-main.952/
+PAS / SCONPOS — EMNLP 2026 Main: https://aclanthology.org/2026.emnlp-main.2029/
+PersonaGym — Findings EMNLP 2025: https://aclanthology.org/2025.findings-emnlp.368/
+Validity Requirements — EMNLP 2026 Main: https://aclanthology.org/2026.emnlp-main.2692/
+Simple Agents, Biased Judges — ACL 2026 Long: https://aclanthology.org/2026.acl-long.2006/
+TaDI — Findings EMNLP 2026: https://aclanthology.org/2026.findings-emnlp.627/
+PERSIST — Findings EMNLP 2026: https://aclanthology.org/2026.findings-emnlp.666/
+Inside Out — ACL 2026 Long: https://aclanthology.org/2026.acl-long.614/
+PersonaTree — Findings EMNLP 2026: https://aclanthology.org/2026.findings-emnlp.822/
+OP-Bench — EMNLP 2026 Main: https://aclanthology.org/2026.emnlp-main.1168/
+PURPLE — ACL 2026 Long: https://aclanthology.org/2026.acl-long.1467/
+RealPref — Findings EMNLP 2026: https://aclanthology.org/2026.findings-emnlp.2378/
+Persistent Personas — EACL 2026 Long: https://aclanthology.org/2026.eacl-long.246/
+Dynamic Persona Coherence — ACL 2026 Long: https://aclanthology.org/2026.acl-long.1336/
+SPASM — Findings ACL 2026: https://aclanthology.org/2026.findings-acl.412/
+Stranger, Fan, or Peer? — EMNLP 2026 Main: https://aclanthology.org/2026.emnlp-main.445/
+Nota metodológica: as referências e lacunas abaixo/acima foram herdadas do documento original, cuja checagem estava datada de 04/11/2026. Esta atualização não realizou nova revisão bibliográfica, replicação ou verificação de links; conferir originalidade, códigos e licenças antes de iniciar a etapa confirmatória. As extensões B200 são propostas experimentais, não resultados.

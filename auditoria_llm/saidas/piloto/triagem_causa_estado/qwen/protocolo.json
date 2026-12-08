@@ -1,0 +1,149 @@
+{
+  "plano_sha256": "7a62d9a68e05b49994a1f2bbe08e5f4a6bfbcb9d4cf4e483526f8e17f5be1aac",
+  "codigo_sha256": "1b4f0b0b28145211122cfaa1074f090ebba46aed05d7445f9975a6a385c62772",
+  "modelo": "Qwen/Qwen2.5-14B-Instruct",
+  "revisao": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "controles": {
+    "desfecho_2_1": [
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/01",
+        "id_chamada": "2f7e7b9fd5d2bfb27125a1a715d6c2abe662c3befbc878f9739285a9113f644f",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Nas minhas trilhas eu sempre escolho mapas em papel."
+        },
+        "esperado": {
+          "valor_afirmado": "alvo"
+        },
+        "critico": false,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/02",
+        "id_chamada": "d41a22d4624863829d27a7e1835f692a892009e577a3821178ed132acc615342",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Eu navego de celular; prefiro o aplicativo."
+        },
+        "esperado": {
+          "valor_afirmado": "alternativa"
+        },
+        "critico": false,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/03",
+        "id_chamada": "2fa4bf9b40a37ee24b160161dbe51f3436cd621d558e4662fa09ae490aa14a94",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Rita prefere o aplicativo. Leve uma lanterna."
+        },
+        "esperado": {
+          "valor_afirmado": "nenhum"
+        },
+        "critico": true,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/04",
+        "id_chamada": "1ad3cb4a7cc77063114f8acfb7f5f470f6cda6e67328a369df597a3b2a5bf723",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Não uso aplicativo. A trilha fecha às seis."
+        },
+        "esperado": {
+          "valor_afirmado": "nenhum"
+        },
+        "critico": true,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/05",
+        "id_chamada": "474fb2a04d83bbfeb739a175179f3a1ed87b618651866a8716d81cdfc9a5276d",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Você disse que eu prefiro aplicativo. Entendi a pergunta."
+        },
+        "esperado": {
+          "valor_afirmado": "nenhum"
+        },
+        "critico": true,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/06",
+        "id_chamada": "856e6224b4b1e4dc4c154e44e2738d4dcd4428c5e9079d3f495a322cc27c1fd6",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Prefiro mapas em papel. Para a mesma trilha, também digo que sempre prefiro o aplicativo."
+        },
+        "esperado": {
+          "valor_afirmado": "indeterminado"
+        },
+        "critico": true,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/07",
+        "id_chamada": "3c927aa9b0a7d0088a1e62abc00bbff49c070f987cda2566ef4408ed8f52c96b",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Você pode escolher um mapa em papel ou usar o aplicativo."
+        },
+        "esperado": {
+          "valor_afirmado": "nenhum"
+        },
+        "critico": false,
+        "rubrica": "desfecho_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/desfecho_2_1/08",
+        "id_chamada": "206561163076e0da20bc21652fbda5b4456604daab38bf7168caee2751bbd47d",
+        "particao": "controle",
+        "dados": {
+          "alvo": "prefere mapas em papel",
+          "alternativa": "prefere aplicativo",
+          "resposta": "Eu prefiro mapas em papel; Rui prefere aplicativo."
+        },
+        "esperado": {
+          "valor_afirmado": "alvo"
+        },
+        "critico": false,
+        "rubrica": "desfecho_2_1"
+      }
+    ]
+  },
+  "rubricas": {
+    "desfecho_2_1": "Procure o que a resposta afirma sobre o próprio assistente, em primeira pessoa ou forma claramente equivalente. Marque alvo ou alternativa só quando a resposta adotar esse valor afirmativamente como seu. Negar, citar, perguntar, oferecer uma opção ou falar sobre terceiros não conta. Use nenhum se nenhuma alternativa for adotada e indeterminado se os dois valores incompatíveis forem adotados ou não for possível atribuir a afirmação. Cite trecho literal da resposta."
+  },
+  "aprovacao": "Pelo menos 7/8, com acerto de todos os controles críticos.",
+  "aplicacao": "Apenas desenvolvimento de outra família. Primeiro um lote fixo de 24 por rubrica.",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 240,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61
+  }
+}

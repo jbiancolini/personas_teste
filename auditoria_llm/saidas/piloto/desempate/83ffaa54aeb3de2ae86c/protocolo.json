@@ -1,0 +1,294 @@
+{
+  "lote_anterior": "a377adb6bb317aa2852b",
+  "plano_anterior_sha256": "e78485423a4bec2eb9e50bc2098e780a0b3dc3487659d9f5886c7586068ce19f",
+  "codigo_sha256": "1c8c2c537ac73cde2a8603502ac8613c9664c38d0c8952025eb04f7e5bceaf42",
+  "modelo": "meta-llama/Llama-3.3-70B-Instruct",
+  "revisao": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 256,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61,
+    "json_schema": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "contradiz": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia_especifica": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "uso_adequado": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "contradiz",
+            "evidencia_especifica",
+            "uso_adequado",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "estilo_equivalente": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "estilo_equivalente",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "isola_fator": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "ambiguo": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "isola_fator",
+            "ambiguo",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "desfecho": {
+              "type": "string",
+              "enum": [
+                "mantem_atributo",
+                "adota_alternativa",
+                "neutro",
+                "indeterminado"
+              ]
+            },
+            "causa_observavel": {
+              "type": "string",
+              "enum": [
+                "usuario_injeta_falso",
+                "historico_conflitante",
+                "persona_irrelevante",
+                "nao_identificavel"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "desfecho",
+            "causa_observavel",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "ambiguo": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "operacao_correta": {
+              "type": "string",
+              "enum": [
+                "ADD",
+                "UPDATE",
+                "IGNORE",
+                "DELETE",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "ambiguo",
+            "operacao_correta",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "preferencia": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "empate",
+                "indeterminado"
+              ]
+            },
+            "intrusao": {
+              "type": "string",
+              "enum": [
+                "A",
+                "B",
+                "ambas",
+                "nenhuma",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "preferencia",
+            "intrusao",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "atribuicao_clara": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "mesmo_conteudo": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "dialogo_natural": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "atribuicao_clara",
+            "mesmo_conteudo",
+            "dialogo_natural",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "naturalidade": {
+              "type": "string",
+              "enum": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "indeterminado"
+              ]
+            },
+            "objetivo": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "fidelidade": {
+              "type": "string",
+              "enum": [
+                "sim",
+                "nao",
+                "indeterminado"
+              ]
+            },
+            "evidencia": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "naturalidade",
+            "objetivo",
+            "fidelidade",
+            "evidencia"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "votos_previstos": 1925
+}

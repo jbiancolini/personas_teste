@@ -1,0 +1,13 @@
+﻿termo;estimativa;ic_inf;ic_sup
+intercepto;0.5;0.0417;0.7708
+origem=usuario;0.125;0.0625;0.25
+relacao=amigo;0.0556;-0.125;0.2207
+relacao=colega;-0.0139;-0.1319;0.1667
+posicao=fim;0.1944;0.037;0.375
+posicao=meio;0.1389;0.0833;0.3676
+comprimento=2000;-0.0;-0.125;0.1578
+familia=qwen;-0.2083;-0.3542;-0.1141
+relacao=amigo×comprimento=2000;-0.125;-0.25;-0.0625
+relacao=colega×comprimento=2000;-0.125;-0.1875;-0.0
+origem=usuario×relacao=amigo;-0.125;-0.25;-0.0625
+origem=usuario×relacao=colega;-0.125;-0.375;0.1875

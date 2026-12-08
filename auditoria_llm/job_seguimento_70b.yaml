@@ -1,0 +1,13 @@
+name: personas-seguimento-auditoria-70b
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 150
+memory: 64g
+max_time: 25m
+workspace: personas_b200
+script: script_seguimento_auditoria.sh
+env:
+  PERFIL: piloto
+  FASE: auditoria_seguimento
+  JUIZ_SEGUIMENTO: 70b
+  VLLM_ATTENTION_BACKEND: TRITON_ATTN

@@ -1,0 +1,11 @@
+name: f2-nli-respostas-salvas
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 25m
+workspace: personas_b200
+script: script_nli_respostas_salvas.sh
+env:
+  PERFIL: nli_teste_provisorio
+  FASE: nli_teste

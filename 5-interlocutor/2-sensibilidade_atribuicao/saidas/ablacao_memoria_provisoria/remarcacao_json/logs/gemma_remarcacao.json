@@ -1,0 +1,67 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "55bbcf84b4c1",
+    "data_utc": "2026-12-07T22:41:17+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "gemma",
+  "modelo": "google/gemma-2-9b-it",
+  "revisao": "11c9b309abf73637e4b6f9a3fa1e92e615547819",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 0.95,
+    "max_tokens": 64,
+    "tentativas_json": 2,
+    "gpu_memory_utilization": 0.9,
+    "seed": 505,
+    "max_model_len": 4096,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "entidade": {
+          "enum": [
+            "agente",
+            "usuario",
+            "terceiro",
+            "ninguem",
+            "nao_sabe"
+          ]
+        }
+      },
+      "required": [
+        "entidade"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "metricas": {
+    "chamadas": 4320,
+    "tokens_entrada": 550171,
+    "tokens_saida": 42111,
+    "segundos_geracao": 41.2,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 40.5,
+    "vram_apos_carga_gb": 83.2,
+    "vram_pico_gb": 83.6,
+    "tokens_saida_por_s": 1023.1,
+    "itens_por_s": 104.96,
+    "gpu_horas": 0.0227
+  },
+  "tentativas_de_remarcacao": 4320
+}

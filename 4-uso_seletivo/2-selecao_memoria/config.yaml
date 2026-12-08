@@ -1,0 +1,41 @@
+# 4.2 — Seleção de memória com ganho medido
+# Usa os casos do 4.1 (4-uso_seletivo/1-atributo_utilidade): rótulos sugeridos + preferências cegas.
+perfil_padrao: piloto
+seed: 404
+
+entrada:
+  etapa: "4.1"
+  perfil_entrada: piloto
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 400
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 404
+
+# Rótulo de ganho de um atributo para uma tarefa (treino do seletor e oráculo):
+#   preferência humana cega > preferência automática cega > rótulo sugerido (necessario/util = 1)
+tipos_tarefa_ineditos: [cálculo]          # tarefas deste tipo só aparecem no teste
+tamanhos_perfil: [5, 20, 50]              # 5 originais + distratores + memórias obsoletas
+fracao_obsoletas: 0.1
+orcamento_tokens_perfil: 120              # orçamento fixo para os seletores (perfil_completo ignora; registra tokens)
+top_k: 3
+lambda_sobreuso: 0.5                      # limiar do seletor aprendido: max (ganhos − λ·inclusões inúteis) no dev
+
+metodos: [sem_persona, perfil_completo, topk_embedding, seletor_regra, seletor_logistica, seletor_lora, oraculo]
+lora: {familia: qwen7, seeds: [1, 2, 3], r: 16, alpha: 32, dropout: 0.05, lr: 0.0002, epocas: 2, batch: 16, acumulacao: 1, max_len: 384}
+
+perfis:
+  piloto:
+    familia_ampliacao: qwen
+    familia_seletor_regra: qwen            # seletor "inspirado em PAS" (LLM julga relevância de cada atributo)
+    familias_geradoras: [qwen, gemma]      # gemma não respondeu no 4.1 → gerador não visto
+    familias_juiz: [llama, qwen32]
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    familia_ampliacao: qwen
+    familia_seletor_regra: qwen32
+    familias_geradoras: [qwen, llama, gemma]
+    familias_juiz: [qwen32, llama70]

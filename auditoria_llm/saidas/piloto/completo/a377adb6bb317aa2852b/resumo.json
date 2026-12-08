@@ -1,0 +1,49 @@
+{
+  "lote": "a377adb6bb317aa2852b",
+  "por_etapa": {
+    "1.1": {
+      "itens": 208,
+      "votos": 1128,
+      "status": {
+        "valido": 1122,
+        "falha_json": 6
+      },
+      "decisoes_com_indeterminado": 268
+    },
+    "2.1": {
+      "itens": 600,
+      "votos": 2200,
+      "status": {
+        "falha_json": 6,
+        "valido": 2194
+      },
+      "decisoes_com_indeterminado": 1052
+    },
+    "3.1": {
+      "itens": 181,
+      "votos": 362,
+      "status": {
+        "valido": 348,
+        "falha_json": 14
+      },
+      "decisoes_com_indeterminado": 181
+    },
+    "4.1": {
+      "itens": 30,
+      "votos": 120,
+      "status": {
+        "valido": 118,
+        "falha_json": 2
+      },
+      "decisoes_com_indeterminado": 30
+    },
+    "5.1": {
+      "itens": 20,
+      "votos": 40,
+      "status": {
+        "valido": 40
+      },
+      "decisoes_com_indeterminado": 19
+    }
+  }
+}

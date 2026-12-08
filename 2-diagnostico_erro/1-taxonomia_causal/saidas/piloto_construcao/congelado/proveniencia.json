@@ -1,0 +1,14 @@
+{
+  "origem": "por_construcao",
+  "validacao_humana": "pendente",
+  "descricao": "24 episódios completos e estruturalmente verificados. Desfechos serão medidos nos novos jobs.",
+  "fontes_sha256": {
+    "2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/variantes.jsonl": "efbf2e3a3647aa619a69bafcaf6a45107a93c07017d49993db7f2fd0785773f0",
+    "auditoria_llm/saidas/piloto/rodada_cega_estado_utilidade/2.1/checagem_estrutural.jsonl": "8947635ca0a4e5e074d624bf4e2e55cbd6a7f466f635d4d182f5bc112d958822"
+  },
+  "preparacao_sha256": "1e87a437013135afcb262209f912e053ec6e6bd8f59f8ca0bdbd7f67f9fb4c0c",
+  "linhas": {
+    "variantes.jsonl": 144,
+    "respostas_marcadas.jsonl": 0
+  }
+}

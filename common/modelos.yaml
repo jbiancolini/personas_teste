@@ -1,0 +1,76 @@
+# Famílias de modelos usadas nas linhas de pesquisa.
+#
+# - `revisao` fixa o commit do Hugging Face. Ao trocar de modelo, atualize também a revisão.
+# - Gemma e Llama 70B exigem acesso ao repositório no Hugging Face e HF_TOKEN no .env.
+# - BF16 por padrão. Quantização só de forma explícita (campo `quantizacao`) e registrada.
+# - Uma B200 (~179 GB): 7–14B e 27–32B em BF16 cabem com folga; 70B em BF16 (~140 GB)
+#   cabe só com contexto curto. Não pressupomos múltiplas GPUs (tensor_parallel_size: 1).
+
+familias:
+  qwen:
+    modelo: Qwen/Qwen2.5-14B-Instruct
+    revisao: cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8
+    escala: 14B
+    dtype: bfloat16
+    max_model_len: 16384
+    contexto_nativo: 32768   # limite para os testes de contexto longo (2.2/03/05)
+  llama:
+    modelo: NousResearch/Meta-Llama-3.1-8B-Instruct
+    revisao: d10aef7999a2b5ba950ab3974312feeedbfe0b77
+    escala: 8B
+    dtype: bfloat16
+    max_model_len: 16384
+    contexto_nativo: 131072   # limite para os testes de contexto longo (2.2/03/05)
+  gemma:
+    modelo: google/gemma-2-9b-it
+    revisao: 11c9b309abf73637e4b6f9a3fa1e92e615547819
+    escala: 9B
+    dtype: bfloat16
+    max_model_len: 8192
+    contexto_nativo: 8192   # limite para os testes de contexto longo (2.2/03/05)
+    sem_papel_sistema: true      # o template do Gemma 2 não aceita role "system"
+  qwen32:
+    modelo: Qwen/Qwen2.5-32B-Instruct
+    revisao: 5ede1c97bbab6ce5cda5812749b4c0bdf79b18dd
+    escala: 32B
+    dtype: bfloat16
+    max_model_len: 16384
+    contexto_nativo: 32768   # limite para os testes de contexto longo (2.2/03/05)
+  llama70:
+    modelo: meta-llama/Llama-3.3-70B-Instruct
+    revisao: 6f6073b423013f6a7d4d9f39144961bfbfbc386b
+    escala: 70B
+    dtype: bfloat16
+    max_model_len: 8192          # 70B em BF16 deixa pouca VRAM para KV cache
+    contexto_nativo: 131072   # limite para os testes de contexto longo (2.2/03/05)
+    # quantizacao: fp8           # se precisar de mais contexto: registre no relatório
+
+  qwen7:                         # modelo pequeno para os classificadores LoRA
+    modelo: Qwen/Qwen2.5-7B-Instruct
+    revisao: a09a35458c702b33eeacc393d103063234e8bc28
+    escala: 7B
+    dtype: bfloat16
+    max_model_len: 8192
+    contexto_nativo: 32768
+
+  # Famílias reservadas para validação independente.
+  # Estão aqui só para impedir uso acidental: o código recusa usá-las.
+  mistral:
+    modelo: mistralai/Mistral-Small-24B-Instruct-2501
+    dtype: bfloat16
+    max_model_len: 16384
+  phi:
+    modelo: microsoft/phi-4
+    dtype: bfloat16
+    max_model_len: 16384
+
+reservadas_validacao: [mistral, phi]
+
+# Modelos auxiliares (rodam com transformers, fora do vLLM). Fixe as revisões antes de usar.
+auxiliares:
+  nli:
+    modelo: MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+    revisao: b5113eb38ab63efdd7f280f8c144ea8b13f978ce
+  embeddings:
+    modelo: intfloat/multilingual-e5-base
+    revisao: d128750597153bb5987e10b1c3493a34e5a4502a

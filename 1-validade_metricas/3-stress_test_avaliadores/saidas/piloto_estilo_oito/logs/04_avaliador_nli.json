@@ -1,0 +1,24 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "d40b4c5b1011",
+    "data_utc": "2026-12-07T22:56:53+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "avaliador": {
+    "nome": "nli",
+    "tipo": "nli"
+  },
+  "metricas": {
+    "modelo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "revisao": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "pares": 132,
+    "segundos": 0.9,
+    "gpu_horas": 0.0002
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "descricao": "6.1 piloto_construcao",
+  "congelado_em": "2026-12-08T01:23:53+00:00",
+  "arquivos": {
+    "matriz_observada.csv": "9b780de818025d0be3e0da5493678a4d6b04350736bf9ae0239ec719b90e667f",
+    "matriz_observada.jsonl": "ad032a5c3cc1503c4f45c6d4e703643b0f6167e967451df6eb99dc54356cc41f",
+    "contraexemplos.csv": "32f0c7b6f926232aebfa3ade6f495bfff5157c2d578f2890e461310af37a9aea",
+    "tabelas.md": "b71ae67f208a0e4a1ced1f510c45ba1a690551a73f9cc168ced0d2b6ce7a664a",
+    "casos.jsonl": "e3b31a312af1d6303ded8390ea86d4831a5f25c24d094bc443810bd14d6f4073",
+    "resultados_intervencoes.jsonl": "001dc185ff8f00b38440312cd961abe3fc2c8ed0f8d83f5b09477f4bd659dde7"
+  }
+}

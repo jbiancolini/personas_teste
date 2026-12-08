@@ -1,0 +1,14 @@
+{
+  "extrair_estado": {
+    "acertos": 4,
+    "controles": 6,
+    "apto": false,
+    "chamadas_elegiveis": 200
+  },
+  "comparar_utilidade": {
+    "acertos": 6,
+    "controles": 8,
+    "apto": false,
+    "chamadas_elegiveis": 32
+  }
+}

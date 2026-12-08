@@ -1,0 +1,14 @@
+# sauron submit -f 6-correcao_minima/2-gating_intervencao/job.yaml --dry-run
+name: f6-gating-intervencao
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 80                          # qwen32 como juiz/marcador; llama70 na expansão pede a classe da B200
+memory: 64g
+max_time: 5h                      # piloto; ajuste pelo custo medido
+
+workspace: personas_b200
+script: 6-correcao_minima/2-gating_intervencao/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

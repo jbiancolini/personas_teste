@@ -1,0 +1,12 @@
+name: personas-seguimento-auditoria-gemma
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 15m
+workspace: personas_b200
+script: script_seguimento_auditoria.sh
+env:
+  PERFIL: piloto
+  FASE: auditoria_seguimento
+  JUIZ_SEGUIMENTO: gemma

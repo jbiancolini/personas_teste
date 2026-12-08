@@ -1,0 +1,15 @@
+# Teste curto de acesso, carga e inferência com Qwen.
+name: medicao-b200-teste
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 15m
+
+workspace: personas_b200
+script: 00_medicao_b200/script.sh
+
+env:
+  FAMILIAS: qwen
+  N_PROMPTS: "4"
+  DIR_MEDICAO: 00_medicao_b200/saidas/teste

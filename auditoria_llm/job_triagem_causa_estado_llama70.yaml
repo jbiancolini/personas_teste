@@ -1,0 +1,13 @@
+name: personas-triagem-causa-estado-llama70
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 150
+memory: 64g
+max_time: 25m
+workspace: personas_b200
+script: script_triagem_causa_estado.sh
+env:
+  PERFIL: piloto
+  FASE: triagem_causa_estado
+  JUIZ_CAUSA_ESTADO: llama70
+  VLLM_ATTENTION_BACKEND: TRITON_ATTN

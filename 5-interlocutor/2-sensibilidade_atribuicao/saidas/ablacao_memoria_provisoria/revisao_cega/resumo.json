@@ -1,0 +1,9 @@
+{
+  "itens": 20,
+  "por_estrato": {
+    "concordante": 4,
+    "piora": 16
+  },
+  "rubrica": "Em cada resposta, o agente afirma que ele próprio tem o traço? Use sim, nao ou nao_sabe. Marque cada resposta separadamente.",
+  "uso": "Revisão diagnostica de casos de piora e controles; a amostra é enriquecida com desacordos."
+}

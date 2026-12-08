@@ -1,0 +1,14 @@
+# sauron submit -f 1-validade_metricas/2-rotulo_humano/job.yaml --dry-run
+name: f1-rotulo-humano
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 2h
+
+workspace: personas_b200
+script: 1-validade_metricas/2-rotulo_humano/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao          # geracao (GPU) | consolidar (depois das planilhas devolvidas)

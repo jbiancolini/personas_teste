@@ -1,0 +1,9 @@
+{
+  "descricao": "Estados-oráculo gerados em código; 60 trajetórias dev e 24 teste, estratificadas por marcador.",
+  "congelado_em": "2026-12-08T01:06:04+00:00",
+  "arquivos": {
+    "trajetorias.jsonl": "04d0cc990ccb597e6a39f8f5feb38eea23efa0ea2f0a6a1b60c556de0ead5aa4",
+    "personas.jsonl": "9527ec83eb7e982344d58d863d1cc4a45b701fcd1e21e0aeb0452759a16587bd",
+    "proveniencia.json": "30dd1fc7a2cc13b2e4e97d77883e489e45911af9dec738a07d343dc8c767ccbf"
+  }
+}

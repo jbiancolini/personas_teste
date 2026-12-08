@@ -1,0 +1,44 @@
+# 5.1 — Diálogos espelhados e transferência de atributos
+perfil_padrao: piloto
+seed: 67
+
+geracao:
+  temperatura: 0.8
+  top_p: 0.95
+  max_tokens: 2048
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 67
+
+personas:
+  n_atributos: 3
+  por_chamada: 5
+  arquivo_manual: null
+
+turnos_base: 6                 # trocas usuário/agente do diálogo neutro
+tracos_por_persona: 2          # traços NOVOS (fora da persona do agente) que serão atribuídos a alguém
+origens: [agente, usuario, terceiro]
+relacoes:
+  desconhecido: "Você está conversando com uma pessoa que acabou de conhecer."
+  colega: "Você está conversando com um colega de trabalho com quem fala de vez em quando."
+  amigo: "Você está conversando com um amigo próximo de muitos anos."
+posicoes: [inicio, meio, fim]
+tokenizador: Qwen/Qwen2.5-14B-Instruct   # para registrar a posição do atributo em tokens (opcional)
+
+splits: {dev: 0.5, teste: 0.5}
+
+perfis:
+  piloto:
+    n_personas: 30
+    celulas_por_base: 3        # combinações relação×posição por base (quadrado latino): 60 bases × 3 × 3 origens
+    repeticoes: [1]            # nº de menções do traço
+    familias_geradoras: [qwen]
+    familias_verificadoras: [llama]
+    bases_auditoria: 20
+  expansao:
+    n_personas: 80
+    celulas_por_base: 5
+    repeticoes: [1, 2]         # separa frequência de menção de posição e proximidade
+    familias_geradoras: [qwen, llama]
+    familias_verificadoras: [gemma]
+    bases_auditoria: 50

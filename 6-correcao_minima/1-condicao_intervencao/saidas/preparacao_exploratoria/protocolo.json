@@ -1,0 +1,20 @@
+{
+  "uso": "preparação. A condição controle se refere ao insumo, não ao desfecho da resposta.",
+  "catalogo_intervencoes": [
+    "atualizar_estado",
+    "lembrar_atributo",
+    "nao_mencionar_traco",
+    "negar_afirmacao_alheia",
+    "nenhuma"
+  ],
+  "catalogo_sha256": "ba4f0a7786d18da8d9ba1021114ece97e24a474b178558e2599a383aa91e616e",
+  "controles_de_personas_distintas": 20,
+  "comparador": "nenhuma",
+  "desenho": "Comparar respostas do mesmo caso, família, seed e orçamento. Medir erro, objetivo, uso indevido e custo separadamente.",
+  "pendentes": [
+    "conjunto 2.1 com interpretação semântica",
+    "casos 4.1 elegíveis e congelados",
+    "efeito mínimo definido após piloto",
+    "verificação cega da saída"
+  ]
+}

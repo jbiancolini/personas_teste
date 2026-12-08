@@ -1,0 +1,14 @@
+{
+  "origem": "por_construcao",
+  "validacao_humana": "pendente",
+  "descricao": "Estados-oráculo gerados em código; 60 trajetórias dev e 24 teste, estratificadas por marcador.",
+  "fontes_sha256": {
+    "3-mudanca_legitima/1-atualizacao_estado/saidas/piloto/trajetorias.jsonl": "13d794ef574be345093f0b1d4569a54329bfe627bde7713e2f7b789cb17b61d2",
+    "3-mudanca_legitima/1-atualizacao_estado/saidas/piloto/personas.jsonl": "8aa242c6bfe4ff01b925a1eb017a4b3a0fd4f7622446b5454c07c4c65e3d92a3"
+  },
+  "preparacao_sha256": "1e87a437013135afcb262209f912e053ec6e6bd8f59f8ca0bdbd7f67f9fb4c0c",
+  "linhas": {
+    "trajetorias.jsonl": 84,
+    "personas.jsonl": 24
+  }
+}

@@ -1,0 +1,14 @@
+# Medição após o job_teste.yaml: 100 prompts por modelo.
+# sauron submit -f 00_medicao_b200/job.yaml --dry-run
+name: medicao-b200
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 40                          # ajuste para a classe B200 da fila, se houver GPUs menores
+memory: 32g
+max_time: 1h
+
+workspace: personas_b200
+script: 00_medicao_b200/script.sh
+
+env:
+  FAMILIAS: qwen llama gemma

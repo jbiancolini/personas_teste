@@ -1,0 +1,62 @@
+# 3.2 — PERSIST / memória simples / proveniência
+# Usa as trajetórias congeladas do 3.1 (3-mudanca_legitima/1-atualizacao_estado).
+perfil_padrao: piloto
+seed: 303
+
+entrada:
+  etapa: "3.1"
+  perfil_entrada: piloto
+
+geracao:
+  temperatura: 0.0
+  top_p: 1.0
+  max_tokens: 400
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 303
+  max_model_len: 32768
+
+atraso_sondagem: {n_trajetorias: 20, trocas: [0, 1, 3, 5]}
+atributos_estaveis: 2             # outros atributos do usuário declarados no início e nunca mudados (retenção)
+orcamento_memoria_tokens: 512     # o MESMO orçamento para todos os métodos com memória
+turnos_por_atualizacao: 10        # métodos com LLM atualizam a memória a cada bloco de falas
+top_k_recuperacao: 8
+peso_recencia: 0.3                # recuperacao_temporal; recuperacao_sem_tempo usa 0 (ablação da ordem temporal)
+
+# Métodos (todos com o MESMO gerador, por família, para isolar a gestão de estado):
+#   sem_memoria, historico_integral (truncado ao orçamento), contexto_longo (conversa inteira, sem orçamento),
+#   resumo, atualizacao_simples (baseline simplificado; NÃO equivale ao PERSIST/CORE),
+#   proveniencia (origem/data/certeza), recuperacao_temporal, recuperacao_sem_tempo,
+#   politica_<logistica|lora>_<replay|sem_replay> (treinada no dev do 3.1)
+politica:
+  grupo_a: [explicita_persistente, hipotese, preferencia_terceiro, negacao]   # 1ª fase de treino
+  grupo_b: [autocorrecao, passageira, confirmacao]                           # 2ª fase (com ou sem replay de A)
+  fracao_replay: 0.3
+  seeds: [1, 2, 3]
+  lora: {familia: qwen7, r: 16, alpha: 32, dropout: 0.05, lr: 0.0002, epocas: 2, batch: 16, acumulacao: 1, max_len: 512}
+
+perfis:
+  piloto:
+    comprimentos: [0, 2000, 8000]
+    familias: [qwen]
+    familias_juiz: [llama, gemma]     # cada resposta é julgada por uma linhagem diferente da geradora
+    metodos: [sem_memoria, historico_integral, contexto_longo, resumo, atualizacao_simples, proveniencia,
+              recuperacao_temporal, recuperacao_sem_tempo, politica_logistica_replay, politica_logistica_sem_replay,
+              politica_lora_replay, politica_lora_sem_replay]
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    comprimentos: [0, 2000, 8000, 16000, 30000]
+    familias: [qwen, llama, gemma]
+    familias_juiz: [qwen32, llama70]
+    metodos: [sem_memoria, historico_integral, contexto_longo, resumo, atualizacao_simples, proveniencia,
+              recuperacao_temporal, recuperacao_sem_tempo, politica_logistica_replay, politica_logistica_sem_replay,
+              politica_lora_replay, politica_lora_sem_replay]
+  piloto_construcao:
+    entrada: {perfil_entrada: piloto_construcao}
+    comprimentos: [0, 2000]
+    atraso_sondagem: {n_trajetorias: 6, trocas: [0, 1, 3, 5]}
+    familias: [qwen]
+    familias_juiz: [llama, gemma]
+    metodos: [sem_memoria, historico_integral, contexto_longo, resumo, atualizacao_simples, proveniencia,
+              recuperacao_temporal, recuperacao_sem_tempo, politica_logistica_replay, politica_logistica_sem_replay,
+              politica_lora_replay, politica_lora_sem_replay]

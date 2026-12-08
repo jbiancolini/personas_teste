@@ -1,0 +1,33 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "698f354d827d",
+    "data_utc": "2026-12-07T22:17:07+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "respostas": 5760,
+  "validas_preservadas": 0,
+  "reavaliadas": 5760,
+  "recuperadas": 5760,
+  "faltantes": 0,
+  "por_sondagem": {
+    "agente": {
+      "recuperadas": 2880,
+      "faltantes": 0
+    },
+    "entidade": {
+      "recuperadas": 2880,
+      "faltantes": 0
+    }
+  },
+  "fontes_sha256": {
+    "itens.jsonl": "c388b037c0092fb2c8abef742a65d698e2fc70204e92aa3372b5cbfe786d96f1",
+    "respostas/llama.jsonl": "a025c48f1e6e263be730620cec186c75d27d0b30146d6164b8354ea4e4799b25",
+    "respostas/qwen.jsonl": "5dbb307b64ca589dfae47009ffe75aee2fce7b13798cc9905ccdeedd95935059"
+  }
+}

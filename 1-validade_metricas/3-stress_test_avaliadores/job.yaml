@@ -1,0 +1,14 @@
+# sauron submit -f 1-validade_metricas/3-stress_test_avaliadores/job.yaml --dry-run
+name: f1-stress-test-avaliadores
+image: vllm/vllm-openai:v0.11.0   # CUDA 12.8.1
+gpus: 1
+vram: 40                          # na expansão (qwen32/llama70 como juízes) use a classe da B200
+memory: 64g
+max_time: 4h                      # piloto; ajuste pelo custo medido
+
+workspace: personas_b200
+script: 1-validade_metricas/3-stress_test_avaliadores/script.sh
+
+env:
+  PERFIL: piloto
+  FASE: geracao                   # geracao (GPU) | metricas (só recalcula)

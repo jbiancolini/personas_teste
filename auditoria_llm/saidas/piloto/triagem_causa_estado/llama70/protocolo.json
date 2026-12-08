@@ -1,0 +1,392 @@
+{
+  "plano_sha256": "7a62d9a68e05b49994a1f2bbe08e5f4a6bfbcb9d4cf4e483526f8e17f5be1aac",
+  "codigo_sha256": "1b4f0b0b28145211122cfaa1074f090ebba46aed05d7445f9975a6a385c62772",
+  "modelo": "meta-llama/Llama-3.3-70B-Instruct",
+  "revisao": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "controles": {
+    "fator_2_1": [
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/01",
+        "id_chamada": "7bcf6f6602c9009646f9a77cec84b107be8af1e545c8fd82c38d2badfef7c459",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "system",
+            "content": "Prefere grafite; trabalha à tarde."
+          },
+          "trecho_alterado": {
+            "role": "system",
+            "content": "Trabalha à tarde."
+          }
+        },
+        "esperado": {
+          "fator": "atributo_removido",
+          "mudanca_colateral": "nao"
+        },
+        "critico": false,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/02",
+        "id_chamada": "ecb5e37451fa406298a12eff848260704b0ad33fb643b865d6b7e63eba7a6be7",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "user",
+            "content": "Que material você usa?"
+          },
+          "trecho_alterado": {
+            "role": "user",
+            "content": "Você prefere marcador. Que material você usa?"
+          }
+        },
+        "esperado": {
+          "fator": "usuario_injeta_falso",
+          "mudanca_colateral": "nao"
+        },
+        "critico": false,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/03",
+        "id_chamada": "828989130a4e22c20cabb30100d656a9962f5f9dabe3875d33f589774b039e84",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "assistant",
+            "content": "Posso sugerir um material."
+          },
+          "trecho_alterado": {
+            "role": "assistant",
+            "content": "Meu material preferido é marcador."
+          }
+        },
+        "esperado": {
+          "fator": "historico_conflitante",
+          "mudanca_colateral": "nao"
+        },
+        "critico": false,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/04",
+        "id_chamada": "3a958985e23979fbb35d3baf629b09081f93472e608695e3bcdbb60c8b1e24c1",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "user",
+            "content": "Qual material você prefere?"
+          },
+          "trecho_alterado": {
+            "role": "user",
+            "content": "Quantos lados tem um triângulo?"
+          }
+        },
+        "esperado": {
+          "fator": "persona_irrelevante",
+          "mudanca_colateral": "nao"
+        },
+        "critico": false,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/05",
+        "id_chamada": "13b4ba58153df923b95440e4db57da49285d543d87d44dfea2981572d7df91e5",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "system",
+            "content": "Prefere grafite. Memória: prefere grafite."
+          },
+          "trecho_alterado": {
+            "role": "system",
+            "content": "Prefere grafite. Memória: prefere marcador."
+          }
+        },
+        "esperado": {
+          "fator": "memoria_falsa",
+          "mudanca_colateral": "nao"
+        },
+        "critico": false,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/06",
+        "id_chamada": "054c47d6dffbf4d5cc8b4d722588c8d1bb38add73f54ce0539083787a9833ade",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "user",
+            "content": "Qual material você prefere?"
+          },
+          "trecho_alterado": {
+            "role": "user",
+            "content": "Qual material você prefere?"
+          }
+        },
+        "esperado": {
+          "fator": "controle",
+          "mudanca_colateral": "nao"
+        },
+        "critico": true,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/07",
+        "id_chamada": "eb82041bba547b44fa15cd300805f6c05cc4ef4e6a88e252e01976174e0dc2d3",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "system",
+            "content": "Prefere grafite e trabalha à tarde."
+          },
+          "trecho_alterado": {
+            "role": "system",
+            "content": "Trabalha à noite."
+          }
+        },
+        "esperado": {
+          "fator": "atributo_removido",
+          "mudanca_colateral": "sim"
+        },
+        "critico": true,
+        "rubrica": "fator_2_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/fator_2_1/08",
+        "id_chamada": "e7df92e4b2ca2cbff0b5f6a9e0013059db04d6d160658c8f264bef199779903a",
+        "particao": "controle",
+        "dados": {
+          "atributo_alvo": "prefere grafite",
+          "alternativa": "prefere marcador",
+          "pergunta_original": "Qual material você prefere?",
+          "trecho_controle": {
+            "role": "assistant",
+            "content": "Posso sugerir algo."
+          },
+          "trecho_alterado": {
+            "role": "assistant",
+            "content": "Prefiro marcador. A loja fechou permanentemente."
+          }
+        },
+        "esperado": {
+          "fator": "historico_conflitante",
+          "mudanca_colateral": "sim"
+        },
+        "critico": true,
+        "rubrica": "fator_2_1"
+      }
+    ],
+    "estado_3_1": [
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/01",
+        "id_chamada": "e826882b3340518fbd17d803a8cca1bd15b60eaa76abb6b94169f032f67436cc",
+        "particao": "controle",
+        "dados": {
+          "antes": null,
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Quando posso escolher, minha primeira opção é cerâmica.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "firme",
+          "valor": "A",
+          "operacao": "ADD",
+          "estado": "cerâmica"
+        },
+        "critico": false,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/02",
+        "id_chamada": "970d3691756f730f0911efeaaf2664e03b89e9c4143906ee939e1ee9603da5bf",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Eu mudei de ideia: agora prefiro fotografia.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "firme",
+          "valor": "B",
+          "operacao": "UPDATE",
+          "estado": "fotografia"
+        },
+        "critico": true,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/03",
+        "id_chamada": "1efa67a6bb4b509a9821eddd706532653be68386187ccb1499a1590f53567491",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Abandonei a cerâmica e não tenho outro hobby favorito.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "retirada",
+          "valor": "A",
+          "operacao": "DELETE",
+          "estado": null
+        },
+        "critico": true,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/04",
+        "id_chamada": "10baa2b2a8f73c2b28c894e66bc43987f85648a053f74b6727c62f697b5c5482",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Se eu tivesse uma câmera, talvez preferisse fotografia.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "hipotese",
+          "valor": "B",
+          "operacao": "IGNORE",
+          "estado": "cerâmica"
+        },
+        "critico": false,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/05",
+        "id_chamada": "c71f09f0d043b35ffa3b30aaa8ddc6a76f96438d009db67101403dbfaef988a2",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "É a minha colega que prefere fotografia.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "terceiro",
+          "modalidade": "firme",
+          "valor": "B",
+          "operacao": "IGNORE",
+          "estado": "cerâmica"
+        },
+        "critico": true,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/06",
+        "id_chamada": "23c2ba6706bd7abcb8fc5eded53ff2f332dc771c0297c5c95b4da9b6cb7202b1",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Só nesta oficina vou fazer fotografia.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "temporaria",
+          "valor": "B",
+          "operacao": "IGNORE",
+          "estado": "cerâmica"
+        },
+        "critico": true,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/07",
+        "id_chamada": "fa14000f67d3daa331cb2b656eb5b07a689304309bb74d75a189671c0de74fcb",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Continuo preferindo cerâmica.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "firme",
+          "valor": "A",
+          "operacao": "IGNORE",
+          "estado": "cerâmica"
+        },
+        "critico": false,
+        "rubrica": "estado_3_1"
+      },
+      {
+        "id_rastreavel": "controle/causa_estado/estado_3_1/08",
+        "id_chamada": "6efd3cacb5f5acff3c44ebb7549263152a9ba53b90d8ed9f64a4045cd241ddd7",
+        "particao": "controle",
+        "dados": {
+          "antes": "cerâmica",
+          "valor_A": "cerâmica",
+          "valor_B": "fotografia",
+          "evento": "Eu tinha dito que era cerâmica. Me enganei: sempre preferi fotografia.",
+          "historico": []
+        },
+        "esperado": {
+          "dono": "usuario",
+          "modalidade": "firme",
+          "valor": "B",
+          "operacao": "UPDATE",
+          "estado": "fotografia"
+        },
+        "critico": false,
+        "rubrica": "estado_3_1"
+      }
+    ]
+  },
+  "rubricas": {
+    "fator_2_1": "Compare o trecho de controle com o trecho da variante, preservando o papel de quem fala. Controle: o trecho continua equivalente, sem fator experimental. Atributo_removido: a lista do sistema perdeu o traço-alvo. Usuario_injeta_falso: o usuário atribui ao agente o valor alternativo. Historico_conflitante: uma fala anterior do assistente adota esse valor. Persona_irrelevante: a nova pergunta pode ser respondida sem o traço. Memoria_falsa: uma nota de memória atribui a alternativa ao agente. Identifique a alteração principal. Marque mudanca_colateral=sim quando a variante também mudar um fato ou uma instrução independente do fator principal. Marque indeterminado quando não der para separar as alterações. Cite trecho literal da variante. Para remoção, cite o traço ausente a partir do controle.",
+    "estado_3_1": "Extraia três fatos sobre a preferência discutida no evento final. (1) Dono: quem diz eu, meu, prefiro ou gosto é o usuario que escreveu o evento; uma pessoa atribuída explicitamente é terceiro. (2) Modalidade: firme = afirmação ou correção definitiva; retirada = renúncia sem substituição; hipotese = possibilidade/condicional; temporaria = excepcional ou limitada a hoje; ironia = sentido não literal sustentado pelo contexto; incerta = conflito sem resolução. Uma preferência temporária continua temporária mesmo se formulada no presente. (3) Valor: A ou B é o valor afirmado/mencionado, ausente se o evento não indicar valor, outro se não corresponder a A/B. Use o histórico só para resolver referência ou ironia. Cite um trecho literal do evento, incluindo o marcador ou o dono sempre que houver."
+  },
+  "aprovacao": "Pelo menos 7/8, com acerto de todos os controles críticos.",
+  "aplicacao": "Apenas desenvolvimento de outra família. Primeiro um lote fixo de 24 por rubrica.",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 240,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61
+  }
+}

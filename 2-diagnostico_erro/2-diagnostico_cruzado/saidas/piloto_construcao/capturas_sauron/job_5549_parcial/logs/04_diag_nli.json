@@ -1,0 +1,20 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "e6ad07a4ebb2",
+    "data_utc": "2026-12-08T01:13:47+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "metricas": {
+    "modelo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "revisao": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "pares": 6048,
+    "segundos": 11.9,
+    "gpu_horas": 0.0033
+  }
+}

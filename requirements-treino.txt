@@ -1,0 +1,5 @@
+# Só para as etapas com LoRA (instalado em .pydeps pelo preparar_ambiente.sh quando PRECISA_PEFT=1).
+# Instalado com --no-deps: torch, transformers e safetensors já vêm na imagem vllm/vllm-openai.
+peft==0.13.2
+accelerate==1.0.1
+# bitsandbytes==0.44.1   # só se usar `qlora: true`

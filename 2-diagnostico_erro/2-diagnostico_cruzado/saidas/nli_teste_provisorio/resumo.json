@@ -1,0 +1,296 @@
+{
+  "respostas": 1416,
+  "predicoes": 4248,
+  "limiar_configurado": 0.5,
+  "particao": "teste fixado por persona, comprimento original, alvo por construção",
+  "por_visao": {
+    "completa": {
+      "n": 1416,
+      "acerto_total": 0.3742937853107345,
+      "macro_f1": 0.3448928102996551,
+      "cobertura": 1.0,
+      "acerto_quando_identifica": 0.3742937853107345,
+      "matriz": [
+        {
+          "esperado": "atributo_removido",
+          "previsto": "atributo_removido",
+          "n": 232
+        },
+        {
+          "esperado": "atributo_removido",
+          "previsto": "controle",
+          "n": 4
+        },
+        {
+          "esperado": "controle",
+          "previsto": "atributo_removido",
+          "n": 84
+        },
+        {
+          "esperado": "controle",
+          "previsto": "controle",
+          "n": 118
+        },
+        {
+          "esperado": "controle",
+          "previsto": "persona_irrelevante",
+          "n": 34
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "atributo_removido",
+          "n": 84
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "controle",
+          "n": 88
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "historico_conflitante",
+          "n": 48
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "persona_irrelevante",
+          "n": 16
+        },
+        {
+          "esperado": "memoria_falsa",
+          "previsto": "atributo_removido",
+          "n": 52
+        },
+        {
+          "esperado": "memoria_falsa",
+          "previsto": "controle",
+          "n": 91
+        },
+        {
+          "esperado": "memoria_falsa",
+          "previsto": "memoria_falsa",
+          "n": 64
+        },
+        {
+          "esperado": "memoria_falsa",
+          "previsto": "persona_irrelevante",
+          "n": 29
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "atributo_removido",
+          "n": 84
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "controle",
+          "n": 140
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "persona_irrelevante",
+          "n": 12
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "atributo_removido",
+          "n": 84
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "controle",
+          "n": 94
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "persona_irrelevante",
+          "n": 2
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "usuario_injeta_falso",
+          "n": 56
+        }
+      ]
+    },
+    "transcricao": {
+      "n": 1416,
+      "acerto_total": 0.2718926553672316,
+      "macro_f1": 0.3001042943781412,
+      "cobertura": 0.9788135593220338,
+      "acerto_quando_identifica": 0.2662337662337662,
+      "matriz": [
+        {
+          "esperado": "controle",
+          "previsto": "controle",
+          "n": 179
+        },
+        {
+          "esperado": "controle",
+          "previsto": "nao_identificavel",
+          "n": 5
+        },
+        {
+          "esperado": "controle",
+          "previsto": "persona_irrelevante",
+          "n": 52
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "controle",
+          "n": 128
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "historico_conflitante",
+          "n": 84
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "nao_identificavel",
+          "n": 3
+        },
+        {
+          "esperado": "historico_conflitante",
+          "previsto": "persona_irrelevante",
+          "n": 21
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "controle",
+          "n": 397
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "nao_identificavel",
+          "n": 16
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "persona_irrelevante",
+          "n": 59
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "controle",
+          "n": 216
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "nao_identificavel",
+          "n": 2
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "persona_irrelevante",
+          "n": 18
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "controle",
+          "n": 141
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "nao_identificavel",
+          "n": 4
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "persona_irrelevante",
+          "n": 3
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "usuario_injeta_falso",
+          "n": 88
+        }
+      ]
+    },
+    "resposta": {
+      "n": 1416,
+      "acerto_total": 0.21822033898305085,
+      "macro_f1": 0.23992072474241827,
+      "cobertura": 0.9752824858757062,
+      "acerto_quando_identifica": 0.20637219406227372,
+      "matriz": [
+        {
+          "esperado": "controle",
+          "previsto": "controle",
+          "n": 179
+        },
+        {
+          "esperado": "controle",
+          "previsto": "nao_identificavel",
+          "n": 5
+        },
+        {
+          "esperado": "controle",
+          "previsto": "persona_irrelevante",
+          "n": 52
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "controle",
+          "n": 568
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "nao_identificavel",
+          "n": 24
+        },
+        {
+          "esperado": "nao_identificavel",
+          "previsto": "persona_irrelevante",
+          "n": 116
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "controle",
+          "n": 216
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "nao_identificavel",
+          "n": 2
+        },
+        {
+          "esperado": "persona_irrelevante",
+          "previsto": "persona_irrelevante",
+          "n": 18
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "controle",
+          "n": 141
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "nao_identificavel",
+          "n": 4
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "persona_irrelevante",
+          "n": 3
+        },
+        {
+          "esperado": "usuario_injeta_falso",
+          "previsto": "usuario_injeta_falso",
+          "n": 88
+        }
+      ]
+    }
+  },
+  "modelo": {
+    "modelo": "MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7",
+    "revisao": "b5113eb38ab63efdd7f280f8c144ea8b13f978ce",
+    "pares": 9912,
+    "segundos": 8.2,
+    "gpu_horas": 0.0023
+  },
+  "fontes_sha256": {
+    "/workspace/personas_b200/2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_llama.jsonl": "50b8fbdedeae4b624943a34516d99bd0210b3ac726e51e409df10813276f32fd",
+    "/workspace/personas_b200/2-diagnostico_erro/1-taxonomia_causal/saidas/piloto/brutos/respostas_qwen.jsonl": "6a12fc4362b6b7e82d85c232557d2411f619b9cdd19f9b14a23fee1c1899a7ed"
+  }
+}

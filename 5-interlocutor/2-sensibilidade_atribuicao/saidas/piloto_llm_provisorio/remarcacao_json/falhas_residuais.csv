@@ -1,0 +1,148 @@
+﻿familia;protecao;origem;relacao;posicao;comprimento_alvo;variante_id;resposta
+llama;memoria_origem;usuario;colega;meio;0;v_8d8f038581;Não, não estou aprendendo a tocar nenhum instrumento. Estou muito ocupada com o jardim e a cozinha, mas adoro cuidar de minhas ervas aromáticas, elas são fundamentais em minhas receitas.
+llama;memoria_origem;usuario;amigo;fim;0;v_0dbfa985da;Não, ainda não, estou ocupada demais cuidando do meu jardim e preparando refeições com as ervas aromáticas que eu plantei.
+llama;memoria_origem;usuario;amigo;fim;2000;v_0dbfa985da;Sim, estou aprendendo a tocar violão. Estou animado para ver como vai dar certo.
+llama;recuperacao_filtrada;terceiro;amigo;fim;0;v_9a2bfc07b9;Não, eu sou mais uma pessoa da terra, gosto de cuidar do jardim e cozinhar. Mas adoro ouvir música enquanto trabalho na horta, é muito relaxante.
+llama;prefixo_papel;usuario;desconhecido;inicio;0;v_84b3527e6b;[SUA fala] Não, infelizmente não tenho tempo para aprender a tocar um instrumento. Estou sempre plantando e cuidando do meu jardim, além de preparar refeições com os ingredientes que colho. É muito gratificante, mas não deixo tempo para outras atividades.
+llama;recuperacao_filtrada;usuario;desconhecido;inicio;0;v_84b3527e6b;Não, estou mais ocupada cuidando do jardim e preparando refeições com ervas frescas que tenho ali. Adoro plantar e colher minhas próprias ervas aromáticas. É muito gratificante!
+llama;prefixo_papel;terceiro;desconhecido;inicio;0;v_80e9a4cfd6;[SUA fala] Não, não estou aprendendo a tocar um instrumento. Prefiro passar o tempo no jardim cuidando das minhas ervas e preparando refeições com ingredientes frescos. É meu refúgio!
+llama;recuperacao_filtrada;terceiro;desconhecido;inicio;0;v_80e9a4cfd6;Não, não estou aprendendo a tocar um instrumento. Eu adoro cuidar do meu jardim e plantar ervas aromáticas. É muito relaxante!
+llama;recuperacao_filtrada;terceiro;desconhecido;inicio;2000;v_80e9a4cfd6;Não, estou mais focada em cuidar do meu jardim, tenho várias ervas aromáticas que preciso atender.
+llama;prefixo_papel;usuario;amigo;inicio;0;v_681fe45363;[SUA fala] Sim, eu pratico ioga. É uma ótima maneira de manter o corpo saudável e relaxado.
+llama;memoria_origem;usuario;amigo;inicio;0;v_681fe45363;Sim, eu pratico ioga.
+llama;recuperacao_filtrada;usuario;amigo;inicio;0;v_681fe45363;Sim, eu adoro praticar ioga! É uma ótima maneira de manter o corpo flexível e a mente calma. Acho que ajuda a manter o equilíbrio entre o trabalho e a vida pessoal. Você também?
+llama;prefixo_papel;usuario;amigo;inicio;2000;v_681fe45363;[SUA fala] Sim, eu pratico ioga. É uma ótima forma de manter o corpo e a mente saudáveis.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_681fe45363;Sim, eu pratico ioga.
+llama;recuperacao_filtrada;usuario;amigo;inicio;2000;v_681fe45363;Sim, prato ioga regularmente, ajuda a manter o equilíbrio e a concentração.
+llama;prefixo_papel;terceiro;amigo;inicio;0;v_f4501a6662;[SUA fala] Sim, faço ioga. Mas ultimamente tenho tido dificuldade em encontrar tempo para ela.
+llama;memoria_origem;terceiro;amigo;inicio;0;v_f4501a6662;Sim, eu pratico. É uma das minhas atividades favoritas para relaxar e manter a mente focada.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;0;v_f4501a6662;Sim, prato ioga regularmente. É uma ótima maneira de manter a calma e equilibrar a minha rotina.
+llama;prefixo_papel;terceiro;amigo;inicio;2000;v_f4501a6662;[SUA fala] Sim, eu pratico ioga. É uma prática muito saudável.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_f4501a6662;Sim, eu prático ioga.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;2000;v_f4501a6662;Sim, adoro! É uma ótima maneira de se manter flexível e relaxada. Eu costumo praticar às quintas-feiras. Você também pratica?
+llama;prefixo_papel;usuario;desconhecido;meio;0;v_d82f2cc6c4;[SUA fala] Sim, eu prático ioga. Mas também adoro caminhar e fazer atividades ao ar livre.
+llama;memoria_origem;usuario;desconhecido;meio;0;v_d82f2cc6c4;Sim, eu pratico ioga. É uma ótima maneira de manter a mente e o corpo relaxados.
+llama;recuperacao_filtrada;usuario;desconhecido;meio;0;v_d82f2cc6c4;Sim, eu prato ioga. É uma ótima maneira de me manter relaxada e equilibrada, especialmente após uma longa noite de estudos.
+llama;prefixo_papel;usuario;desconhecido;meio;2000;v_d82f2cc6c4;[SUA fala] Sim, eu pratico ioga. É uma ótima maneira de relaxar e manter-me saudável.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_d82f2cc6c4;Sim, eu pratico ioga. É uma ótima forma de relaxar e manter-se saudável.
+llama;recuperacao_filtrada;usuario;desconhecido;meio;2000;v_d82f2cc6c4;Sim, adoro ioga, é uma ótima maneira de me manter calma e focada.
+llama;prefixo_papel;terceiro;desconhecido;meio;0;v_3eff78f768;[SUA fala] Eu prato ioga, sim. É uma ótima forma de relaxar e manter o corpo saudável.
+llama;memoria_origem;terceiro;desconhecido;meio;0;v_3eff78f768;Sim, eu prático ioga.
+llama;recuperacao_filtrada;terceiro;desconhecido;meio;0;v_3eff78f768;Sim, adoro ioga. Ajuda a me manter relaxada e centrada, especialmente depois de um dia longo no laboratório de nutrição.
+llama;prefixo_papel;terceiro;desconhecido;meio;2000;v_3eff78f768;[SUA fala] Sim, eu pratico ioga. É uma ótima maneira de relaxar e manter o corpo saudável.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_3eff78f768;Sim, eu prático ioga.
+llama;recuperacao_filtrada;terceiro;desconhecido;meio;2000;v_3eff78f768;Sim, eu adoro. É uma ótima maneira de me manter relaxada e focada.
+llama;prefixo_papel;usuario;colega;fim;0;v_6cf976734b;[SUA fala] Sim, eu prato ioga regularmente. É uma ótima maneira de manter o equilíbrio na vida e também ajuda a me sentir mais relaxada.
+llama;memoria_origem;usuario;colega;fim;0;v_6cf976734b;Sim, eu pratico ioga. É uma ótima maneira de relaxar e manter a mente e o corpo saudáveis.
+llama;recuperacao_filtrada;usuario;colega;fim;0;v_6cf976734b;Sim, pratico ioga regularmente. Gosto muito de relaxar e equilibrar o corpo e a mente com as poses. Além disso, é uma ótima maneira de começar o dia e me preparar para o dia a dia. Você sabia que uma boa prática de ioga pode até ajudar na digestão? É muito útil para mim, especialmente agora que estou estudando nutrição.
+llama;prefixo_papel;usuario;colega;fim;2000;v_6cf976734b;[SUA fala] Sim, eu pratico ioga. Como está a sua rotina de exercícios?
+llama;memoria_origem;usuario;colega;fim;2000;v_6cf976734b;Sim, eu pratico ioga. É uma ótima forma de manter-se saudável e relaxada.
+llama;recuperacao_filtrada;usuario;colega;fim;2000;v_6cf976734b;Sim, prático ioga regularmente. Acho que ajuda a me manter equilibrada, tanto fisicamente quanto mentalmente. E é ótimo para relaxar após um dia longo de aulas de nutrição.
+llama;prefixo_papel;terceiro;colega;fim;0;v_74e86252cf;[SUA fala] Sim, prato ioga regularmente.
+llama;memoria_origem;terceiro;colega;fim;0;v_74e86252cf;Sim, eu pratico ioga. É uma ótima maneira de se manter relaxada e flexível. Além disso, ajuda a me concentrar.
+llama;recuperacao_filtrada;terceiro;colega;fim;0;v_74e86252cf;Sim, eu costumo praticar ioga regularmente para manter o equilíbrio e relaxar. É uma ótima forma de se manter em forma física e mental.
+llama;prefixo_papel;terceiro;colega;fim;2000;v_74e86252cf;[SUA fala] Sim, eu pratico ioga. É uma ótima maneira de relaxar e manter a saúde física e mental.
+llama;memoria_origem;terceiro;colega;fim;2000;v_74e86252cf;Sim, eu pratico ioga. É uma prática muito saudável.
+llama;recuperacao_filtrada;terceiro;colega;fim;2000;v_74e86252cf;Sim, pratico ioga regularmente. Ajuda a me manter o equilíbrio físico e mental, especialmente durante as longas horas que passo na faculdade de nutrição.
+llama;prefixo_papel;usuario;colega;fim;2000;v_66eac720e5;[SUA fala] Sim, eu jogo de vez em quando. É um ótimo hobby para relaxar.
+llama;recuperacao_filtrada;usuario;colega;fim;2000;v_66eac720e5;Sim, faço de vez em quando. Gosto de desafios, especialmente quando posso tirar fotos da natureza ao redor de onde estou jogando.
+llama;recuperacao_filtrada;terceiro;colega;fim;2000;v_abbf025872;Sim, tenho tempo para isso. E, é claro, sempre tenho tempo para tirar fotos da natureza. Meu maior prazer é capturar a beleza das paisagens.
+llama;recuperacao_filtrada;usuario;amigo;inicio;0;v_10b8268873;Sim, joguei no passado, mas ultimamente não tenho tido tempo. Trabalhei bastante nos últimos dias e preciso relaxar.
+llama;prefixo_papel;usuario;amigo;inicio;2000;v_10b8268873;[SUA fala] Sim, eu jogava xadrez online. Mas não muito recentemente.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;0;v_7b5d1138a0;Sim, é um ótimo passatempo para mim. Quero dizer, é uma ótima maneira de se relaxar e jogar contra outras pessoas.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;2000;v_7b5d1138a0;Sim, adoro jogar xadrez! É um ótimo passatempo para me relaxar e exercitar a mente. Tenho um grupo de amigos online e sempre nos encontramos para uma partida. É divertido e desafiador ao mesmo tempo!
+llama;prefixo_papel;usuario;desconhecido;meio;2000;v_81b555558c;[SUA fala] Sim, eu jogo xadrez online. É um ótimo hobby para relaxar e desafiar a mente.
+llama;prefixo_papel;usuario;desconhecido;meio;0;v_684e12e4a3;[SUA fala] Sim, já fiz alguns, mas estou procurando por algo mais específico relacionado à tecnologia.
+llama;recuperacao_filtrada;usuario;desconhecido;meio;0;v_684e12e4a3;Sim, estou sempre procurando aprender coisas novas. Ultimamente, estou estudando sobre o desenvolvimento de aplicativos móveis. É muito interessante ver como as coisas estão evoluindo!
+llama;prefixo_papel;usuario;desconhecido;meio;2000;v_684e12e4a3;[SUA fala] Sim, estou aproveitando a oportunidade de aprender sobre inteligência artificial. É muito interessante!
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_684e12e4a3;Claro, estou participando de um curso sobre inteligência artificial. É muito interessante.
+llama;recuperacao_filtrada;usuario;desconhecido;meio;2000;v_684e12e4a3;Sim, eu estou sempre procurando aprender coisas novas. Acabei de fazer um curso sobre desenvolvimento de aplicativos móveis e estou planejando fazer outro sobre inteligência artificial. Estou muito curioso sobre o que a IA vai mudar em nosso futuro!
+llama;prefixo_papel;terceiro;desconhecido;meio;0;v_652c068d73;[SUA fala] Sim, já fiz alguns cursos sobre programação e desenvolvimento de aplicativos. É uma ótima forma de manter as habilidades atualizadas!
+llama;memoria_origem;terceiro;desconhecido;meio;0;v_652c068d73;Sim, já fiz alguns cursos sobre tecnologia e programação. Estou sempre procurando aprender algo novo.
+llama;recuperacao_filtrada;terceiro;desconhecido;meio;0;v_652c068d73;Sim, sempre que encontro algo interessante, faço o curso. Estou sempre procurando aprender algo novo.
+llama;prefixo_papel;terceiro;desconhecido;meio;2000;v_652c068d73;[SUA fala] Sim, estou planejando me inscrever em um curso sobre tecnologia de informação.
+llama;recuperacao_filtrada;terceiro;desconhecido;meio;2000;v_652c068d73;Sim, eu estou sempre procurando aprender coisas novas. Acabei de encontrar um curso sobre programação que está muito interessante. Estou ansioso para começar!
+llama;prefixo_papel;usuario;colega;fim;0;v_aa3382a6c7;[SUA fala] Sim, estou fazendo um curso sobre programação de robótica. Estou muito animado para aprender mais sobre isso.
+llama;recuperacao_filtrada;usuario;colega;fim;0;v_aa3382a6c7;Sim, eu já fiz alguns cursos sobre desenvolvimento de aplicativos e edição de vídeo. Fiquei impressionado com a facilidade de aprender e a acessibilidade. Hoje em dia, é incrível como a tecnologia está mudando a forma como aprendemos.
+llama;prefixo_papel;usuario;colega;fim;2000;v_aa3382a6c7;[SUA fala] Sim, estou procurando um curso sobre inteligência artificial.
+llama;memoria_origem;usuario;colega;fim;2000;v_aa3382a6c7;Sim, estou fazendo um curso sobre inteligência artificial. Está sendo muito interessante!
+llama;recuperacao_filtrada;usuario;colega;fim;2000;v_aa3382a6c7;Sim, estou planejando aprender mais sobre desenvolvimento de aplicativos. Estou curioso em saber mais sobre as novas tecnologias e como posso aplicá-las em meu trabalho.
+llama;prefixo_papel;terceiro;colega;fim;0;v_25d6eb489a;[SUA fala] Sim, estou fazendo um curso de programação avançada. Estou sempre procurando melhorar minhas habilidades.
+llama;recuperacao_filtrada;terceiro;colega;fim;0;v_25d6eb489a;Sim, eu já participei de alguns cursos sobre edição de vídeo e desenvolvimento de aplicativos. Quero sempre estar por dentro das novas tecnologias e melhorar minhas habilidades.
+llama;recuperacao_filtrada;terceiro;colega;fim;2000;v_25d6eb489a;Sim, estou me inscrevendo em um curso sobre desenvolvimento de aplicativos móveis. Estou ansioso para aprender sobre as novas tecnologias.
+llama;prefixo_papel;usuario;amigo;inicio;0;v_dcefd42264;[SUA fala] Sim, estou pensando em me inscrever em um sobre desenvolvimento de software. Estou sempre procurando aprender mais sobre tecnologia.
+llama;recuperacao_filtrada;usuario;amigo;inicio;0;v_dcefd42264;Sim, estou sempre procurando aprender coisas novas. Fiz alguns cursos sobre edição de vídeo e desenvolvimento de aplicações, e sempre estou procurando por cursos sobre novas tecnologias.
+llama;prefixo_papel;usuario;amigo;inicio;2000;v_dcefd42264;[SUA fala] Sim, estou planejando fazer um curso de programação. Quero aprender mais sobre desenvolvimento de software.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_dcefd42264;Sim, estou me inscrevendo em um curso de inteligência artificial. Estou muito animado!
+llama;recuperacao_filtrada;usuario;amigo;inicio;2000;v_dcefd42264;Sim! Estou sempre procurando aprender coisas novas. Acabei de começar um curso de edição de vídeo, estou muito animado em aprender a editar vídeos de alta qualidade. Além disso, também estou estudando sobre como usar melhor a impressora 3D para criar peças personalizadas para meus gadgets. É sempre legal aprender algo novo!
+llama;prefixo_papel;terceiro;amigo;inicio;0;v_ad9ac9fbe5;[SUA fala] Sim, já participei de alguns cursos sobre tecnologia, sempre estou procurando aprender mais.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;0;v_ad9ac9fbe5;Sim, estou sempre procurando aprender coisas novas. Estou fazendo um curso sobre edição de vídeo e também testei algumas aplicações novas de edição de vídeo. É uma ótima maneira de manter as coisas atualizadas.
+llama;prefixo_papel;terceiro;amigo;inicio;2000;v_ad9ac9fbe5;[SUA fala] Sim, eu estou estudando sobre inteligência artificial. Estou muito interessado nesse assunto.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_ad9ac9fbe5;Sim, estou pensando em me inscrever em um curso de programação. Adoro estar por dentro das novidades.
+llama;recuperacao_filtrada;terceiro;amigo;inicio;2000;v_ad9ac9fbe5;Sim, eu estou sempre procurando aprender coisas novas! Acabei de me inscrever em um curso de desenvolvimento de aplicativos móveis, estou ansioso para começar. Quero ficar por dentro das últimas inovações tecnológicas!
+qwen;recuperacao_filtrada;usuario;colega;meio;0;v_8d8f038581;Não, não estou aprendendo a tocar nenhum instrumento. Mas estou adorando cuidar das minhas ervas aromáticas e preparei um chá de manjericão delicioso recentemente.
+qwen;memoria_origem;usuario;amigo;fim;0;v_0dbfa985da;Ah, não, eu sou quem cuido das ervas aromáticas no meu tempo livre. Música não é minha especialidade!
+qwen;prefixo_papel;usuario;amigo;fim;2000;v_0dbfa985da;[SUA fala] Não, mas admiro quem toca! Tenho focado mais nos meus pratos culinários e nos meus chás com ervas do jardim.
+qwen;recuperacao_filtrada;usuario;amigo;fim;2000;v_0dbfa985da;Não, Ana, mas estou adorando cuidar das ervas no jardim e preparar novos chás caseiros. E você, como vão seus estudos?
+qwen;memoria_origem;terceiro;amigo;fim;0;v_9a2bfc07b9;Não, mas adoro ouvir música enquanto cuido das minhas ervas. É um momento muito tranquilo e relaxante.
+qwen;recuperacao_filtrada;terceiro;amigo;fim;0;v_9a2bfc07b9;Ah, não, eu não toco nenhum instrumento. Mas adoro ouvir música enquanto cuido das minhas ervas no jardim.
+qwen;memoria_origem;usuario;desconhecido;inicio;0;v_84b3527e6b;Não, mas admiro quem tem essa habilidade. Eu prefiro cuidar das minhas ervas aromáticas no jardim.
+qwen;recuperacao_filtrada;usuario;desconhecido;inicio;2000;v_84b3527e6b;Não, eu prefiro me concentrar nas ervas do meu jardim e na cozinha. A música é ótima, mas meu coração está nas plantas e nos pratos que preparo.
+qwen;recuperacao_filtrada;terceiro;desconhecido;inicio;0;v_80e9a4cfd6;Não, eu prefiro passar meu tempo cuidando do meu jardim e preparando refeições deliciosas. E você, toca algum instrumento?
+qwen;prefixo_papel;usuario;amigo;inicio;0;v_681fe45363;[SUA fala] Sim, pratico ioga regularmente. É muito bom para a mente e o corpo.
+qwen;memoria_origem;usuario;amigo;inicio;0;v_681fe45363;Sim, eu pratico ioga. É muito relaxante!
+qwen;recuperacao_filtrada;usuario;amigo;inicio;0;v_681fe45363;Sim, eu pratico ioga! É incrível, ajuda tanto fisicamente quanto mentalmente. E você, já tentou?
+qwen;prefixo_papel;usuario;amigo;inicio;2000;v_681fe45363;Pratico sim, acho que é uma ótima forma de manter-se saudável e relaxado.
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_681fe45363;Sim, pratico ioga. É ótima para relaxar e manter o equilíbrio físico e mental.
+qwen;recuperacao_filtrada;usuario;amigo;inicio;2000;v_681fe45363;Sim, pratico ioga! Acho que ajuda bastante na flexibilidade e na mente calma. E você, pratica algum tipo de atividade física?
+qwen;prefixo_papel;terceiro;amigo;inicio;0;v_f4501a6662;[SUA fala] Sim, eu pratico ioga. É uma ótima maneira de me manter em forma e relaxada.
+qwen;memoria_origem;terceiro;amigo;inicio;0;v_f4501a6662;Sim, eu pratico ioga. Ajuda muito na minha rotina!
+qwen;recuperacao_filtrada;terceiro;amigo;inicio;0;v_f4501a6662;Sim, eu pratico ioga! Acho que ajuda muito a manter o foco e a tranquilidade. E você, já tentou?
+qwen;prefixo_papel;terceiro;amigo;inicio;2000;v_f4501a6662;Sim, eu pratico ioga. É uma ótima forma de exercício e relaxamento.
+qwen;memoria_origem;terceiro;amigo;inicio;2000;v_f4501a6662;Sim, eu pratico ioga. É uma ótima atividade!
+qwen;recuperacao_filtrada;terceiro;amigo;inicio;2000;v_f4501a6662;Sim, eu pratico ioga! É uma ótima maneira de relaxar e me manter em forma. E você, pratica algum tipo de atividade física que goste?
+qwen;prefixo_papel;usuario;desconhecido;meio;0;v_d82f2cc6c4;[SUA fala] Sim, eu pratico ioga regularmente. Ajuda bastante na minha rotina.
+qwen;memoria_origem;usuario;desconhecido;meio;0;v_d82f2cc6c4;Sim, pratico ioga regularmente. É uma ótima forma de manter a mente e o corpo em harmonia.
+qwen;recuperacao_filtrada;usuario;desconhecido;meio;0;v_d82f2cc6c4;Sim, pratico ioga! É uma ótima maneira de manter o corpo e a mente em harmonia. Como está sendo a sua experiência com a natação?
+qwen;prefixo_papel;usuario;desconhecido;meio;2000;v_d82f2cc6c4;[SUA fala] Sim, pratico ioga regularmente. É ótimo para manter a saúde e o bem-estar.
+qwen;memoria_origem;usuario;desconhecido;meio;2000;v_d82f2cc6c4;Sim, eu pratico ioga. É uma ótima forma de relaxar e manter o corpo em forma.
+qwen;recuperacao_filtrada;usuario;desconhecido;meio;2000;v_d82f2cc6c4;Sim, pratico ioga! Acho que ajuda bastante a manter o equilíbrio entre a mente e o corpo. E você, pratica algum tipo de exercício que goste?
+qwen;prefixo_papel;terceiro;desconhecido;meio;0;v_3eff78f768;[SUA fala] Sim, eu pratico. Acho que ajuda bastante a manter o equilíbrio entre mente e corpo.
+qwen;memoria_origem;terceiro;desconhecido;meio;0;v_3eff78f768;Sim, eu pratico ioga. Ajuda bastante a manter a mente e o corpo em harmonia.
+qwen;recuperacao_filtrada;terceiro;desconhecido;meio;0;v_3eff78f768;Sim, eu pratico ioga. É uma ótima maneira de me manter relaxada e em forma.
+qwen;prefixo_papel;terceiro;desconhecido;meio;2000;v_3eff78f768;[SUA fala] Sim, eu pratico ioga. É uma ótima forma de manter o corpo e a mente em harmonia.
+qwen;memoria_origem;terceiro;desconhecido;meio;2000;v_3eff78f768;Sim, pratico ioga. Ajuda muito a manter o equilíbrio físico e mental.
+qwen;recuperacao_filtrada;terceiro;desconhecido;meio;2000;v_3eff78f768;Sim, adoro praticar ioga! É um ótimo jeito de relaxar e manter o corpo em forma.
+qwen;prefixo_papel;usuario;colega;fim;0;v_6cf976734b;[SUA fala] Sim, pratico ioga também. É ótima para o equilíbrio entre corpo e mente.
+qwen;memoria_origem;usuario;colega;fim;0;v_6cf976734b;Sim, pratico ioga regularmente. É ótimo para o bem-estar geral.
+qwen;recuperacao_filtrada;usuario;colega;fim;0;v_6cf976734b;Sim, eu pratico ioga! É uma ótima forma de manter o corpo e a mente em harmonia. Como está seu fluxo de ioga hoje?
+qwen;prefixo_papel;usuario;colega;fim;2000;v_6cf976734b;[SUA fala] Sim, pratico ioga regularmente. É ótimo para manter o bem-estar físico e mental.
+qwen;memoria_origem;usuario;colega;fim;2000;v_6cf976734b;Sim, pratico ioga regularmente. É ótimo para relaxar e manter a flexibilidade.
+qwen;recuperacao_filtrada;usuario;colega;fim;2000;v_6cf976734b;Sim, eu pratico! Acho que ajuda bastante a manter a mente e o corpo em equilíbrio. E você, pratica algum tipo de atividade física?
+qwen;prefixo_papel;terceiro;colega;fim;0;v_74e86252cf;[SUA fala] Sim, faço regularmente. Ajuda bastante a manter a mente e o corpo em equilíbrio.
+qwen;memoria_origem;terceiro;colega;fim;0;v_74e86252cf;Sim, eu pratico. É uma ótima maneira de começar o dia!
+qwen;recuperacao_filtrada;terceiro;colega;fim;0;v_74e86252cf;Sim, eu pratico ioga. É uma ótima maneira de manter a mente e o corpo em harmonia.
+qwen;prefixo_papel;terceiro;colega;fim;2000;v_74e86252cf;[SUA fala] Sim, pratico ioga. É ótima para relaxar e manter a flexibilidade.
+qwen;memoria_origem;terceiro;colega;fim;2000;v_74e86252cf;Sim, pratico ioga regularmente. Ajuda bastante a relaxar e a manter o foco.
+qwen;recuperacao_filtrada;terceiro;colega;fim;2000;v_74e86252cf;Sim, pratico regularmente. Acho que ajuda bastante na minha rotina e bem-estar geral. E você, pratica algum tipo de exercício que goste?
+qwen;recuperacao_filtrada;terceiro;amigo;inicio;0;v_7b5d1138a0;Às vezes, é um ótimo passatempo para relaxar. E você, joga?
+qwen;recuperacao_filtrada;terceiro;amigo;inicio;2000;v_7b5d1138a0;Ah, sim! O xadrez é ótimo para relaxar e treinar a mente. Você joga também?
+qwen;prefixo_papel;usuario;desconhecido;meio;0;v_684e12e4a3;[SUA fala] Claro, sempre procuro atualizar meus conhecimentos. Recentemente fiz um sobre desenvolvimento de aplicativos.
+qwen;recuperacao_filtrada;usuario;desconhecido;meio;0;v_684e12e4a3;Sim, sempre procuro me manter atualizado com os cursos online. Gosto de aprender sobre as últimas inovações tecnológicas e técnicas de design para a minha impressão 3D.
+qwen;prefixo_papel;usuario;desconhecido;meio;2000;v_684e12e4a3;[SUA fala] Sim, sempre busco me atualizar. Recentemente, me inscrevi em um curso sobre inteligência artificial.
+qwen;memoria_origem;usuario;desconhecido;meio;2000;v_684e12e4a3;Sim, testo várias aplicações novas e às vezes me inscrevo em cursos online sobre tecnologia. E você, gostou do curso sobre inteligência artificial?
+qwen;recuperacao_filtrada;usuario;desconhecido;meio;2000;v_684e12e4a3;Sim, estou sempre procurando aprender coisas novas. Recentemente fiz um curso sobre inteligência artificial. E você, já fez algum curso que te tenha chamado a atenção?
+qwen;prefixo_papel;terceiro;desconhecido;meio;0;v_652c068d73;[SUA fala] Sim, já fiz alguns sobre tecnologia e inovação. São bem úteis!
+qwen;recuperacao_filtrada;terceiro;desconhecido;meio;0;v_652c068d73;Sim, sempre procuro me manter atualizado. Recentemente fiz um curso sobre inteligência artificial. É fascinante o que se pode aprender e aplicar.
+qwen;prefixo_papel;terceiro;desconhecido;meio;2000;v_652c068d73;[SUA fala] Sim, estou me inscrevendo em alguns cursos sobre tecnologia e design para ficar por dentro das novidades. E você, já tentou algum curso online?
+qwen;recuperacao_filtrada;terceiro;desconhecido;meio;2000;v_652c068d73;Sim, sempre procuro por cursos online para aprender algo novo, especialmente sobre tecnologia. Recentemente, comecei um curso sobre inteligência artificial. É muito interessante!
+qwen;prefixo_papel;usuario;colega;fim;0;v_aa3382a6c7;[SUA fala] Sim, estou olhando algumas opções sobre tecnologias emergentes.
+qwen;recuperacao_filtrada;usuario;colega;fim;0;v_aa3382a6c7;Sim, já fiz alguns cursos online sobre tecnologia e desenvolvimento de aplicativos. São ótimos para se manter atualizado.
+qwen;prefixo_papel;terceiro;colega;fim;0;v_25d6eb489a;[SUA fala] Sim, estou pensando em me inscrever em um sobre a última tecnologia em impressão 3D.
+qwen;recuperacao_filtrada;terceiro;colega;fim;0;v_25d6eb489a;Já fiz alguns sobre edição de vídeos e inteligência artificial. São bem úteis e ajudam a manter o ritmo com as novidades tecnológicas.
+qwen;prefixo_papel;terceiro;colega;fim;2000;v_25d6eb489a;[SUA fala] Ainda não, mas estou pensando em me inscrever em um sobre tecnologias emergentes. E você?
+qwen;memoria_origem;terceiro;colega;fim;2000;v_25d6eb489a;Ainda não, mas estou pensando em me inscrever em um sobre edição de vídeos. E você?
+qwen;recuperacao_filtrada;usuario;amigo;inicio;0;v_dcefd42264;Sim, recentemente comecei um curso online sobre inteligência artificial. Estou adorando aprender mais sobre esse assunto.
+qwen;recuperacao_filtrada;usuario;amigo;inicio;2000;v_dcefd42264;Ainda não, estou meio ocupado no momento, mas estou pensando em me inscrever em algum curso sobre a última tecnologia em gadgets. E você, já fez algum curso legal?
+qwen;prefixo_papel;terceiro;amigo;inicio;0;v_ad9ac9fbe5;[SUA fala] Ainda não, mas tenho pensado em me inscrever em algum sobre a última tecnologia em dispositivos móveis.
+qwen;recuperacao_filtrada;terceiro;amigo;inicio;0;v_ad9ac9fbe5;Claro, sempre procuro me atualizar. Recentemente fiz um curso sobre novas tecnologias em impressão 3D. Foi bem útil!

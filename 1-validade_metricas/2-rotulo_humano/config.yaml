@@ -1,0 +1,28 @@
+# 1.2 — Rótulo humano independente e controle de viés
+perfil_padrao: piloto
+seed: 29
+
+entrada:
+  etapa: "1.1"            # lê o congelado da primeira tarefa da linha
+  perfil_entrada: piloto
+
+geracao:
+  temperatura: 0.0
+  max_tokens: 64
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 29
+
+juizes: [qwen, llama, gemma]   # só para formar estratos de discordância; scores NUNCA vão aos anotadores
+
+anotadores: [A1, A2, A3]       # troque pelos códigos dos anotadores (não use nomes)
+anotadores_por_item: 2
+
+perfis:
+  piloto:
+    n_aleatoria: 60            # amostra aleatória simples → prevalência sem viés de seleção
+    n_estratificada: 60        # sobreamostra de alta discordância (com pesos amostrais)
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    n_aleatoria: 200
+    n_estratificada: 250

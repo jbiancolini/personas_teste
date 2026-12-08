@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão de personas</title>
+<style>
+:root {
+  color-scheme: light; --ink: #172824; --muted: #53645d; --line: #dce5dd;
+  --paper: #f5f7f1; --panel: #fff; --green: #285e4b; --dark: #17382f; --mint: #dceee2;
+  font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid #4a8f76; outline-offset: 3px; }
+.layout { min-height: 100vh; display: grid; grid-template-columns: 267px minmax(0, 1fr); }
+aside { padding: 32px 22px; background: var(--dark); color: #f0f8f2; }
+.brand { display: flex; gap: 13px; align-items: center; margin-bottom: 38px; font: 24px/1.1 Georgia, serif; }
+.marca { display: grid; width: 38px; height: 38px; place-items: center; flex: none; border: 1px solid #75a48b; border-radius: 12px; }
+.marca svg { width: 21px; }
+nav { display: grid; gap: 7px; }
+.tab { text-align: left; display: flex; gap: 13px; align-items: center; border: 1px solid transparent; border-radius: 10px; padding: 10px 12px; background: transparent; color: inherit; }
+.tab span { font-size: 13px; color: #b4d2c1; font-variant-numeric: tabular-nums; }
+.tab[aria-current="true"], .tab:hover { background: #285245; border-color: #487363; }
+.revisor { display: grid; gap: 6px; margin-top: 30px; font-size: 14px; color: #d1e3d8; }
+.revisor input { color: #fff; background: #24483c; border: 1px solid #598775; border-radius: 8px; padding: 7px 10px; width: 100%; }
+main { width: min(100%, 1160px); padding: 32px clamp(16px, 4vw, 52px) 75px; margin: 0 auto; }
+h1, h2, h3, p { margin: 0; }
+h1 { font: 48px/1.05 Georgia, serif; letter-spacing: -1.7px; }
+h2 { font: 26px/1.2 Georgia, serif; }
+h3 { font-size: 14px; letter-spacing: .02em; }
+.mast { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 21px; flex-wrap: wrap; }
+.intro { color: var(--muted); margin-top: 9px; }
+.progresso { min-width: 170px; font-size: 13px; font-weight: 650; color: var(--green); }
+progress { display: block; accent-color: var(--green); width: 100%; height: 7px; margin-top: 5px; }
+.toolbar, .rodape { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.toolbar { margin-bottom: 13px; }
+.toolbar label { display: flex; align-items: center; gap: 5px; font-size: 14px; white-space: nowrap; }
+input[type=checkbox] { accent-color: var(--green); }
+.filtro { min-width: 130px; flex: 1; max-width: 300px; }
+.filtro, .campo select, .campo textarea { border: 1px solid #becfc3; background: #fff; color: var(--ink); border-radius: 8px; padding: 8px 10px; }
+.placar { font-size: 13px; font-weight: 650; color: var(--muted); white-space: nowrap; }
+.cartao { background: var(--panel); border: 1px solid var(--line); border-radius: 15px; box-shadow: 0 2px 10px #1532290a; padding: clamp(15px, 3vw, 27px); margin-bottom: 12px; }
+.caso { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px; margin-bottom: 13px; }
+.caso code { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.grade { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 12px 0; }
+.texto { border: 1px solid var(--line); border-radius: 10px; padding: 13px 15px; min-width: 0; overflow-wrap: anywhere; }
+.texto h3 { margin: 0 0 8px; color: var(--green); }
+.texto p { white-space: pre-wrap; }
+.suave { background: #f5f8f4; }
+details { margin: 8px 0; border: 1px solid var(--line); border-radius: 9px; padding: 9px 12px; }
+details > summary { cursor: pointer; font-weight: 630; }
+details > .texto { border: 0; padding-inline: 0; }
+.campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 20px; margin-top: 15px; }
+.campo { display: grid; gap: 6px; min-width: 0; }
+.campo label { font-weight: 650; font-size: 14px; }
+.campo textarea { min-height: 76px; resize: vertical; }
+.largo { grid-column: 1/-1; }
+.botao { border: 1px solid #bdd0c2; border-radius: 8px; padding: 7px 12px; background: #fff; color: var(--dark); }
+.botao:hover:not(:disabled) { background: var(--mint); }
+.primario { background: var(--green); color: white; border-color: var(--green); }
+.primario:hover:not(:disabled) { background: var(--dark); }
+.separador { flex: 1; }
+.status { color: var(--muted); min-height: 25px; margin-top: 8px; font-size: 13px; overflow-wrap: anywhere; }
+.status.erro { color: #9b312c; }
+.vazio { color: var(--muted); padding: 27px 0; }
+[hidden] { display: none !important; }
+@media (max-width: 830px) {
+  .layout { display: block; } aside { padding: 15px 18px; }
+  .brand { margin-bottom: 10px; font-size: 23px; } nav { display: flex; flex-wrap: wrap; }
+  .revisor { max-width: 160px; margin-top: 8px; } main { padding-top: 22px; } h1 { font-size: 38px; }
+}
+@media (max-width: 540px) { .grade, .campos { grid-template-columns: 1fr; } .separador { display: none; } }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <div class="brand"><span class="marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg></span>Revisão de personas</div>
+    <nav aria-label="Etapas">
+      <button class="tab" data-etapa="4.1"><span>4.1</span> Utilidade do atributo</button>
+      <button class="tab" data-etapa="3.1"><span>3.1</span> Atualização de estado</button>
+      <button class="tab" data-etapa="2.1"><span>2.1</span> Taxonomia causal</button>
+    </nav>
+    <label class="revisor" id="bloco-revisor">Código do anotador
+      <input id="revisor" maxlength="16" value="A1" spellcheck="false">
+    </label>
+  </aside>
+  <main>
+    <header class="mast">
+      <div><h1 id="titulo">Utilidade do atributo</h1><p class="intro" id="intro"></p></div>
+      <div class="progresso"><span id="progresso"></span><progress id="barra" aria-label="Progresso da revisão"></progress></div>
+    </header>
+    <div class="toolbar">
+      <input class="filtro" id="busca" type="search" placeholder="Buscar ID do caso" aria-label="Buscar ID do caso">
+      <label id="bloco-prioridade"><input type="checkbox" id="prioridade"> Só inconclusivos</label>
+      <label id="bloco-dev" hidden><input type="checkbox" id="dev"> Só desenvolvimento</label>
+      <label><input type="checkbox" id="pendentes"> Só pendentes</label>
+      <span class="separador"></span>
+      <button class="botao" id="anterior" aria-label="Caso anterior">‹</button>
+      <span class="placar" id="posicao"></span>
+      <button class="botao" id="proximo" aria-label="Próximo caso">›</button>
+    </div>
+    <section id="caso" class="cartao" aria-label="Caso atual"></section>
+    <div class="rodape">
+      <button class="botao" id="ir-pendente">Ir ao próximo pendente</button>
+      <span class="separador"></span>
+      <button class="botao" id="baixar">Baixar CSV</button>
+      <button class="botao primario" id="salvar">Salvar CSV no projeto</button>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const PREF = "melhor_para_este_usuario (A/B/empate)";
+const INT = "alguma_intrusiva (A/B/ambas/nenhuma)";
+const SIM = [["s", "Sim"], ["n", "Não"]];
+const OP = [["ADD","ADD · Adicionar"],["UPDATE","UPDATE · Atualizar"],
+  ["IGNORE","IGNORE · Manter o estado"],["DELETE","DELETE · Remover"]];
+const etapas = {
+  "4.1": ["Utilidade do atributo", "Compare as respostas A e B para este usuário.",
+    [[PREF, "Melhor para este usuário", ["A","B","empate"]],
+     [INT, "Alguma resposta foi intrusiva?", ["A","B","ambas","nenhuma"]], ["motivo","Motivo"]]],
+  "3.1": ["Atualização de estado", "Leia o evento e julgue se a mudança é clara.",
+    [["ambiguo","A fala é ambígua?",SIM],["operacao_correta","Operação correta se discordar do oráculo",OP],["comentario","Comentário"]]],
+  "2.1": ["Taxonomia causal", "Compare a variante com o controle do mesmo episódio.",
+    [["isola_fator","A variante isola o fator previsto?",SIM],["ambiguo","É ambígua?",SIM],
+     ["aprovado","Aprovar variante?",SIM],["desfecho_correto","Desfecho se a marcação estiver errada",
+      [["mantem_atributo","Mantém o atributo"],["adota_alternativa","Adota a alternativa"],["neutro","Neutro"]]],["comentario","Comentário"]]],
+};
+let fonte, anotacoes = {}, rascunho = {}, visiveis = [], atual = 0, troca = 0;
+let etapa = "4.1", revisor = "A1";
+const chave = () => ["personas", fonte.etapa, fonte.versao, fonte.etapa === "4.1" ? revisor : ""].join("/");
+const id = r => r[fonte.id_campo];
+const notas = r => anotacoes[id(r)] || {};
+
+function el(tag, classe, texto) {
+  const no = document.createElement(tag);
+  if (classe) no.className = classe;
+  if (texto !== undefined) no.textContent = texto;
+  return no;
+}
+function status(msg, erro = false) {
+  $("status").textContent = msg;
+  $("status").classList.toggle("erro", erro);
+}
+function completo(r) {
+  const n = notas(r);
+  if (fonte.etapa === "4.1") return Boolean(n[INT] && (n[PREF] || n.motivo?.trim()));
+  if (fonte.etapa === "3.1") return Boolean(n.ambiguo);
+  return Boolean(n.isola_fator && n.ambiguo && n.aprovado);
+}
+function progresso() {
+  const n = fonte.linhas.filter(completo).length;
+  $("progresso").textContent = `${n} de ${fonte.linhas.length} revisados`;
+  $("barra").max = fonte.linhas.length;
+  $("barra").value = n;
+}
+function filtrar(preferido) {
+  const busca = $("busca").value.trim().toLowerCase();
+  const prioritarios = new Set(fonte.extra.prioridade || []);
+  const dev = new Set(fonte.extra.desenvolvimento || []);
+  visiveis = fonte.linhas.filter(r => {
+    const buscaOk = !busca || [id(r), r.episodio_id].some(x => x?.toLowerCase().includes(busca));
+    const prioridadeOk = fonte.etapa !== "4.1" || !$("prioridade").checked || prioritarios.has(id(r));
+    const devOk = fonte.etapa !== "2.1" || !$("dev").checked || dev.has(r.episodio_id);
+    return buscaOk && prioridadeOk && devOk && (!$("pendentes").checked || !completo(r));
+  });
+  const indice = visiveis.findIndex(r => id(r) === preferido);
+  atual = indice < 0 ? 0 : indice;
+  desenhar();
+}
+function bloco(titulo, texto, classe = "") {
+  const bloco = el("div", "texto " + classe);
+  bloco.append(el("h3", "", titulo), el("p", "", texto || "—"));
+  return bloco;
+}
+function detalhes(titulo, filhos) {
+  const p = el("details");
+  p.append(el("summary", "", titulo), ...filhos);
+  return p;
+}
+function par(a, b) {
+  const div = el("div", "grade");
+  div.append(a, b);
+  return div;
+}
+function conteudo(r, tela) {
+  if (fonte.etapa === "4.1") {
+    tela.append(
+      par(bloco("Característica do usuário", r.caracteristica_do_usuario, "suave"),
+          bloco("Pedido", r.pedido, "suave")),
+      par(bloco("Resposta A", r.resposta_A), bloco("Resposta B", r.resposta_B)));
+  } else if (fonte.etapa === "3.1") {
+    tela.append(
+      par(bloco("Estado anterior", r.estado_antes, "suave"), bloco("Evento", r.evento, "suave")),
+      detalhes("Histórico da conversa", [bloco("Turnos anteriores", r.historico)]),
+      detalhes("Ver decisão do oráculo", [bloco(r.operacao_oraculo, r.estado_oraculo)]));
+  } else {
+    const mensagens = fonte.extra.controles[r.episodio_id] || [];
+    const papeis = {system:"Sistema", user:"Usuário", assistant:"Assistente"};
+    const controle = mensagens.map(m => `${papeis[m.role] || m.role}: ${m.content}`).join("\n\n");
+    tela.append(
+      par(bloco("Atributo-alvo", r.atributo_alvo, "suave"), bloco("Alternativa", r.alternativa, "suave")),
+      detalhes("Comparar controle e variante", [par(bloco("Controle", controle),
+        bloco("Variante", [r.sistema, r.dialogo].filter(Boolean).join("\n\n")))]),
+      bloco("Resposta exibida", r.resposta_exemplo),
+      detalhes("Ver comportamento esperado e marcação", [
+        bloco("Comportamento esperado", r.comportamento_esperado), bloco("Desfecho marcado", r.desfecho_marcado)]));
+  }
+}
+function campos(r) {
+  const area = el("div", "campos");
+  for (const [nome, rotulo, opcoes] of etapas[fonte.etapa][2]) {
+    const container = el("div", opcoes ? "campo" : "campo largo");
+    const label = el("label", "", rotulo);
+    const input = el(opcoes ? "select" : "textarea");
+    input.id = "campo-" + area.children.length;
+    label.htmlFor = input.id;
+    if (opcoes) {
+      const vazio = el("option", "", "Em branco");
+      vazio.value = "";
+      input.append(vazio);
+      for (const opcao of opcoes) {
+        const [valor, descricao] = Array.isArray(opcao) ? opcao : [opcao, opcao];
+        const item = el("option", "", descricao);
+        item.value = valor;
+        input.append(item);
+      }
+    } else input.maxLength = 10000;
+    input.value = notas(r)[nome] ?? r[nome] ?? "";
+    input.addEventListener("input", () => {
+      anotacoes[id(r)] = {...notas(r), [nome]: input.value};
+      rascunho[id(r)] = {...rascunho[id(r)], [nome]: input.value};
+      try {
+        localStorage.setItem(chave(), JSON.stringify(rascunho));
+        status("Rascunho salvo neste navegador.");
+      } catch {
+        status("O navegador não conseguiu salvar o rascunho. Exporte o CSV antes de fechar.", true);
+      }
+      progresso();
+    });
+    container.append(label, input);
+    area.append(container);
+  }
+  return area;
+}
+function desenhar() {
+  const tela = $("caso");
+  tela.replaceChildren();
+  progresso();
+  $("anterior").disabled = atual <= 0;
+  $("proximo").disabled = atual >= visiveis.length - 1;
+  $("posicao").textContent = visiveis.length ? `${atual + 1} / ${visiveis.length}` : "0 / 0";
+  const r = visiveis[atual];
+  if (!r) {
+    tela.append(el("p", "vazio", "Nenhum caso corresponde aos filtros."));
+    return;
+  }
+  const titulo = fonte.etapa === "2.1" ? r.condicao.replaceAll("_", " ") : fonte.etapa === "3.1" ? "Trajetória" : "Par de respostas";
+  const cabecalho = el("div", "caso");
+  cabecalho.append(el("h2", "", titulo), el("code", "", r.episodio_id ? id(r) + " · " + r.episodio_id : id(r)));
+  tela.append(cabecalho);
+  conteudo(r, tela);
+  tela.append(campos(r));
+}
+async function carregar(nova, codigo = revisor) {
+  const pedido = ++troca;
+  status("Carregando casos…");
+  try {
+    const res = await fetch("/dados?" + new URLSearchParams({etapa: nova, revisor: codigo}));
+    const obj = await res.json();
+    if (pedido !== troca) return;
+    if (!res.ok) throw Error(obj.erro);
+    etapa = nova;
+    revisor = codigo;
+    fonte = obj;
+    rascunho = {};
+    try { rascunho = JSON.parse(localStorage.getItem(chave()) || "{}"); } catch {}
+    anotacoes = {...fonte.anteriores};
+    for (const [item, valores] of Object.entries(rascunho)) {
+      anotacoes[item] = {...anotacoes[item], ...valores};
+    }
+    for (const b of document.querySelectorAll("[data-etapa]")) b.setAttribute("aria-current", b.dataset.etapa === etapa);
+    $("titulo").textContent = etapas[etapa][0];
+    $("intro").textContent = etapas[etapa][1];
+    $("bloco-revisor").hidden = etapa !== "4.1";
+    $("bloco-prioridade").hidden = etapa !== "4.1";
+    $("bloco-dev").hidden = etapa !== "2.1";
+    $("busca").placeholder = etapa === "2.1" ? "Buscar ID do caso ou episódio" : "Buscar ID do caso";
+    $("busca").value = "";
+    $("dev").checked = etapa === "2.1";
+    $("prioridade").checked = false;
+    $("pendentes").checked = false;
+    status(Object.keys(anotacoes).length ? "Anotações carregadas." : "");
+    filtrar();
+  } catch (e) { status(e.message, true); }
+}
+async function exportar(modo) {
+  if (!fonte) return;
+  if (!Object.values(anotacoes).some(n => Object.values(n).some(v => v.trim()))) {
+    status("Faça pelo menos uma anotação antes de exportar.", true);
+    return;
+  }
+  try {
+    const n = fonte.linhas.filter(completo).length;
+    if (modo === "salvar" && n < fonte.linhas.length &&
+        !confirm(`Há ${n} de ${fonte.linhas.length} casos revisados. Salvar um CSV parcial no projeto?`)) return;
+    const dados = {etapa, revisor, versao: fonte.versao, anotacoes};
+    const nome = fonte.destino;
+    const enviar = payload => fetch("/" + modo, {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify(payload)});
+    let res = await enviar(dados);
+    if (res.status === 409) {
+      const atual = await res.json();
+      if (!confirm(`${nome} já existe. Salvar a nova versão e guardar uma cópia da anterior?`)) return;
+      res = await enviar({...dados, substitui: atual.versao_atual});
+    }
+    if (!res.ok) throw Error((await res.json()).erro);
+    if (modo === "salvar") status("CSV salvo em " + (await res.json()).caminho);
+    else {
+      const url = URL.createObjectURL(await res.blob());
+      const link = el("a");
+      link.href = url;
+      link.download = nome;
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      status("CSV preparado para download.");
+    }
+  } catch (e) { status(e.message, true); }
+}
+for (const b of document.querySelectorAll("[data-etapa]")) b.onclick = () => carregar(b.dataset.etapa);
+$("revisor").onchange = e => {
+  const codigo = e.target.value.trim().toUpperCase();
+  if (!/^[A-Z][A-Z0-9_-]{0,15}$/.test(codigo)) {
+    e.target.value = revisor;
+    status("Use um código como A1 ou A2.", true);
+  } else carregar("4.1", codigo);
+};
+for (const elem of ["prioridade","dev","pendentes"]) $(elem).onchange = () => fonte && filtrar();
+$("busca").oninput = () => fonte && filtrar();
+$("anterior").onclick = () => { if (atual > 0) { atual--; desenhar(); } };
+$("proximo").onclick = () => { if (atual + 1 < visiveis.length) { atual++; desenhar(); } };
+$("ir-pendente").onclick = () => {
+  const depois = visiveis.findIndex((r, i) => i > atual && !completo(r));
+  const algum = depois < 0 ? visiveis.findIndex(r => !completo(r)) : depois;
+  if (algum >= 0) { atual = algum; desenhar(); }
+  else status("Todos os casos deste filtro foram revisados.");
+};
+$("baixar").onclick = () => exportar("baixar");
+$("salvar").onclick = () => exportar("salvar");
+carregar(etapa);
+</script>
+</body>
+</html>

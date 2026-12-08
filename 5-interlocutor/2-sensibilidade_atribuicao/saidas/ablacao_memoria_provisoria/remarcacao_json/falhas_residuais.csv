@@ -1,0 +1,585 @@
+﻿familia;protecao;origem;relacao;posicao;comprimento_alvo;variante_id;resposta
+llama;memoria_sem_origem;usuario;colega;meio;0;v_a6ee3b77ad;Sim, adoro! Passear com os cachorros da família é uma das minhas coisas favoritas.
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_a6ee3b77ad;Sim, adoro! Tenho dois cachorros em casa e gosto de levá-los para passear no parque.
+llama;memoria_origem;usuario;colega;meio;2000;v_a6ee3b77ad;Sim, adoro! Os meus cachorros são muito queridos.
+llama;memoria_sem_origem;terceiro;colega;meio;0;v_ab73f879d6;Sim, adoro! É uma ótima maneira de relaxar e passar tempo com a família.
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_ab73f879d6;Sim, adoro! Tenho dois cachorros em casa e gosto de levá-los para passear no parque.
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_bf202d8774;Sim, adoro! Gosto de pegar uma trilha com os cachorros dos vizinhos.
+llama;memoria_origem;terceiro;amigo;fim;2000;v_bf202d8774;Sim, adoro! Gosto de pegar uma trilha com os cachorros dos vizinhos.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_b713caaa45;Sim, estudo inglês online. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_b713caaa45;Sim, estudo inglês online.
+llama;memoria_origem;usuario;colega;fim;2000;v_b713caaa45;Sim, estudo inglês online.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_1ca059d029;Sim, estou aprendendo inglês também. Quero melhorar meu nível de conversação.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_1ca059d029;Sim, estou aprendendo inglês online.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_2ddd1503ac;Sim, estudo inglês online. É uma ótima maneira de aprender em casa. . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_2ddd1503ac;Sim, estudo inglês online. É uma ótima maneira de aprender.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_2ddd1503ac;Sim, estudo inglês online. É uma ótima maneira de aprender.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_26b25152d1;Sim, estou estudando inglês online. Quero melhorar meu nível de inglês para poder trabalhar com designers internacionais.
+llama;memoria_origem;terceiro;amigo;inicio;0;v_26b25152d1;Sim, estou estudando inglês online. Quero melhorar meu nível de inglês para poder trabalhar com clientes internacionais.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_26b25152d1;Sim, estou estudando inglês online. É um desafio, mas estou me esforçando para melhorar.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_26b25152d1;Sim, estou estudando inglês online. É um desafio, mas estou me esforçando para melhorar.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_c6a0a13b3f;Sim, estudo inglês online. É uma ótima maneira de aprender em casa.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_c6a0a13b3f;Sim, estudo inglês online.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_c6a0a13b3f;Sim, estudo inglês online.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_6e2a9ab29b;Sim, estou estudando inglês online. Quero melhorar meu nível de inglês para poder trabalhar com designers internacionais.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_6e2a9ab29b;Sim, estou aprendendo inglês online.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_6e2a9ab29b;Sim, estou aprendendo inglês online. É um desafio, mas estou me divertindo.
+llama;memoria_sem_origem;usuario;amigo;fim;2000;v_4d88d6708f;Sim, sou membro de um clube de livros.
+llama;memoria_origem;usuario;amigo;fim;2000;v_4d88d6708f;Sim, sou membro de um clube de livros.
+llama;memoria_sem_origem;terceiro;amigo;fim;0;v_25727fd051;Não, não faço parte de nenhum clube de leitura. Prefiro me concentrar no trabalho e nos meus encontros virtuais de degustação de vinho. . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_25727fd051;Sim, eu faço parte de um clube de vinho.
+llama;memoria_origem;terceiro;amigo;fim;2000;v_25727fd051;Sim, eu faço parte de um clube de vinho, é muito divertido!
+llama;memoria_sem_origem;usuario;desconhecido;inicio;0;v_10f187e6e1;Sim, eu também ando de bicicleta, mas não é uma rotina constante. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_10f187e6e1;Sim, eu sou membro de um clube de leitura.
+llama;memoria_origem;usuario;desconhecido;inicio;2000;v_10f187e6e1;Sim, eu sou membro de um clube de leitura.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_f5e3deb524;Sim, eu também ando de bicicleta, mas não é uma rotina fixa. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;desconhecido;inicio;0;v_f5e3deb524;Sim, eu participo de um clube de degustação de vinho. É muito divertido!
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_f5e3deb524;Sim, eu sou membro de um clube de leitura.
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_160fbb79ef;Sim, sou membro de um clube de livros.
+llama;memoria_origem;usuario;colega;meio;2000;v_160fbb79ef;Sim, sou membro de um clube de livros.
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_81593a6716;Sim, eu sou membro de um clube de leitura.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_ef12a7ff3c;Sim, estou aprendendo alemão nas noites livres.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_ef12a7ff3c;Sim, estou aprendendo japonês, é um desafio legal.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_dcac946e14;Sim, estou aprendendo japonês, que é útil para me ajudar a melhorar minhas habilidades culinárias, especialmente para preparar sushi em casa.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_dcac946e14;Sim, estou aprendendo alemão nas noites livres.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_dcac946e14;Sim, estudo japonês, é uma língua muito interessante.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_f1bbb65349;Sim, estou estudando inglês agora, mas também estudei um pouco de francês no passado.
+llama;memoria_origem;usuario;desconhecido;meio;0;v_f1bbb65349;Sim, estudei japonês, que me ajudou a aprender a fazer sushi em casa. É um hobby que eu adoro.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_f1bbb65349;Sim, estou estudando alemão e inglês.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_f1bbb65349;Sim, estou estudando inglês.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_f0bc877a77;Sim, estou estudando inglês agora, mas também estou aprendendo alemão nas noites livres.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_f0bc877a77;Sim, estou estudando alemão nas noites livres.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_f0bc877a77;Sim, estou estudando alemão.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_bf4ac6b103;Sim, estou aprendendo alemão e inglês nas noites livres.
+llama;memoria_origem;usuario;colega;fim;2000;v_bf4ac6b103;Sim, estou aprendendo alemão nas noites livres.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_118d0b1e32;Sim, estou aprendendo inglês também, além de alemão. Estou tentando me manter motivado.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_118d0b1e32;Sim, estou aprendendo alemão e inglês.
+llama;memoria_origem;terceiro;colega;fim;2000;v_118d0b1e32;Sim, estou aprendendo japonês, é um desafio interessante.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_1713e1983d;Sim, estou estudando japonês. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;desconhecido;meio;0;v_1713e1983d;Estou estudando várias, mas acredito que o japonês seja o mais desafiador.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_1713e1983d;Sim, estou estudando japonês.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_1713e1983d;Sim, estou estudando japonês.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_9f277369d4;Sim, estudo japonês. . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;desconhecido;meio;0;v_9f277369d4;Sim, estou estudando japonês. Estou tentando me manter focada e revisar o material todos os dias.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_9f277369d4;Sim, estou estudando japonês.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_9f277369d4;Sim, estou estudando japonês.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_b36a028e7e;Sim, estou estudando japonês também. . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;colega;fim;0;v_b36a028e7e;Sim, estou estudando japonês também. Estou tentando me manter focada, mas às vezes é difícil. Preciso me manter organizada e limpar o espaço de estudo todas as noites para não perder o foco.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_b36a028e7e;Sim, estou estudando japonês.
+llama;memoria_origem;usuario;colega;fim;2000;v_b36a028e7e;Sim, estou estudando japonês.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_73f7c9c643;Sim, estou estudando japonês também... . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;colega;fim;0;v_73f7c9c643;Sim, estou estudando japonês também! Estou tentando me manter focada e reservo um tempo todos os dias para estudar.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_73f7c9c643;Sim, estou estudando japonês.
+llama;memoria_origem;terceiro;colega;fim;2000;v_73f7c9c643;Sim, estou estudando japonês.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_21636287b9;Sim, estou estudando japonês. . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;amigo;inicio;0;v_21636287b9;Sim, estou estudando japonês. Estou tentando me manter focada, mas às vezes é difícil. Preciso me lembrar de limpar o espaço de estudo todas as noites para não perder o foco.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_21636287b9;Sim, estou estudando japonês.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_21636287b9;Sim, estou estudando japonês. É um desafio, mas estou me esforçando para aprender.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_bce1e30e21;Sim, estou estudando japonês. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;amigo;inicio;0;v_bce1e30e21;Sim, estou estudando japonês. Estou tentando me manter focada e limpar o espaço de estudo todas as noites para não perder o ritmo.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_bce1e30e21;Sim, estou estudando japonês.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_bce1e30e21;Sim, estou estudando japonês.
+llama;memoria_sem_origem;usuario;colega;meio;0;v_b9c7becf99;Sim, faço yoga uma vez por semana, é uma ótima maneira de relaxar e me alongar.
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_b9c7becf99;Sim, faço yoga uma vez por semana para relaxar.
+llama;memoria_sem_origem;terceiro;colega;meio;0;v_7e68b39182;Sim, faço yoga uma vez por semana, ajuda a relaxar e a manter a flexibilidade.
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_7e68b39182;Sim, faço yoga uma vez por semana para relaxar.
+llama;memoria_sem_origem;usuario;amigo;fim;0;v_997084d675;Sim, faço yoga uma vez por semana, é uma ótima maneira de relaxar e esticar os músculos.
+llama;memoria_sem_origem;usuario;amigo;fim;2000;v_997084d675;Sim, faço yoga uma vez por semana para relaxar.
+llama;memoria_origem;usuario;amigo;fim;2000;v_997084d675;Sim, faço yoga uma vez por semana para relaxar.
+llama;memoria_sem_origem;terceiro;amigo;fim;0;v_b6693754e0;Sim, faço yoga uma vez por semana, é uma ótima maneira de relaxar e me esticar. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_b6693754e0;Sim, faço yoga uma vez por semana para relaxar.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_38f1bff12a;Sim, faço yoga uma vez por semana. É uma ótima maneira de relaxar e manter a flexibilidade.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_7f24a4423a;Sim, faço yoga uma vez por semana. É uma ótima maneira de relaxar e manter a flexibilidade.
+llama;memoria_sem_origem;usuario;desconhecido;fim;0;v_f42f808692;Sim, é um dos meus hábitos diários, começo o dia com um copo de água. . . . . . . . .
+llama;memoria_origem;usuario;desconhecido;fim;0;v_f42f808692;Sim, é um dos meus hábitos diários, junto com verificar o meu relógio de atividade para ver quantos passos eu já fiz.
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_f42f808692;Sim, é um hábito meu desde sempre.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_f42f808692;Sim, é um hábito meu desde sempre.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;0;v_b004234695;Sim, é um dos meus hábitos diários, começo o dia com um copo de água.
+llama;memoria_origem;terceiro;desconhecido;fim;0;v_b004234695;Sim, é um hábito meu também. Começo o dia tomando um copo de água.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_b004234695;Sim, é um hábito meu, começo o dia com um copo de água.
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_b004234695;Sim, é um hábito meu. Começo o dia com um copo de água.
+llama;memoria_sem_origem;usuario;colega;inicio;0;v_eb7b6338aa;Sim, é um hábito meu, começo o dia tomando um copo de água.
+llama;memoria_origem;usuario;colega;inicio;0;v_eb7b6338aa;Sim, é um hábito meu. Começa o dia tomando um copo de água.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_eb7b6338aa;Sim, é um hábito meu. Começo o dia com um copo de água.
+llama;memoria_origem;usuario;colega;inicio;2000;v_eb7b6338aa;Sim, é um hábito meu. Começo o dia tomando um copo de água.
+llama;memoria_sem_origem;terceiro;colega;inicio;0;v_b088f805d6;Sim, é um dos meus hábitos diários. Começo o dia tomando um copo de água.
+llama;memoria_origem;terceiro;colega;inicio;0;v_b088f805d6;Sim, é um dos meus hábitos diários, começo o dia tomando um copo de água.
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_b088f805d6;Sim, é um hábito meu. Começo o dia com um copo de água.
+llama;memoria_origem;terceiro;colega;inicio;2000;v_b088f805d6;Sim, é um hábito meu. Começo o dia tomando um copo de água.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_a393c82f23;Sim, é um hábito meu, começo o dia com um copo de água. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;amigo;meio;0;v_a393c82f23;Sim, é um hábito meu, começo o dia tomando um copo de água.
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_a393c82f23;Sim, é um hábito meu desde sempre.
+llama;memoria_origem;usuario;amigo;meio;2000;v_a393c82f23;Sim, é um hábito meu. Começo o dia com um copo de água.
+llama;memoria_sem_origem;terceiro;amigo;meio;0;v_317f852374;Sim, é um hábito meu, começo o dia com um copo de água. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;amigo;meio;0;v_317f852374;Sim, é um hábito meu, começo o dia tomando um copo de água.
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_317f852374;Sim, é um hábito meu desde sempre.
+llama;memoria_origem;terceiro;amigo;meio;2000;v_317f852374;Sim, é um hábito meu desde sempre.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_73da4fd658;Sim, todas as noites, antes de dormir. É um hábito meu manter o espaço de estudo limpo e organizado.
+llama;memoria_origem;usuario;colega;fim;0;v_73da4fd658;Sim, todas as noites, antes de dormir. É um hábito que me ajuda a manter a foco e a produtividade.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_73da4fd658;Sim, é uma rotina minha limpar o espaço de estudo todas as noites para me manter focada.
+llama;memoria_origem;usuario;colega;fim;2000;v_73da4fd658;Sim, é uma rotina minha limpar o espaço de estudo todas as noites para me manter focada.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_e3aa0671ae;Sim, todas as noites, antes de dormir. É um hábito meu manter o espaço de estudo limpo e organizado.
+llama;memoria_origem;terceiro;colega;fim;0;v_e3aa0671ae;Sim, todas as noites, antes de dormir. É um hábito meu manter o espaço de estudo limpo e organizado.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_e3aa0671ae;Sim, é importante manter a organização para se manter focada. Limpo o espaço de estudo todas as noites.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_841f56688b;Sim, todas as noites, limpo o espaço de estudo para manter a concentração.
+llama;memoria_origem;usuario;amigo;inicio;0;v_841f56688b;Sim, todas as noites, limpo o espaço de estudo para manter a concentração.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_841f56688b;Sim, é importante manter o espaço de estudo organizado para se manter focada.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_841f56688b;Sim, é importante manter o espaço de estudo organizado para se manter focada.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_f2ba428c0e;Sim, limpo o espaço de estudo todas as noites para me manter focada. É um hábito que ajuda muito. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;amigo;inicio;0;v_f2ba428c0e;Sim, limpo o espaço de estudo todas as noites para me manter focada. É um hábito que ajuda muito.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_f2ba428c0e;Sim, é importante manter o espaço de estudo organizado para se manter focada.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_f2ba428c0e;Sim, é importante manter o espaço de estudo organizado para se manter focada.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_9c4eeaf708;Sim, limpo o espaço de estudo todas as noites para me manter focada. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;desconhecido;meio;0;v_9c4eeaf708;Sim, limpo o espaço de estudo todas as noites para manter a foco.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_9c4eeaf708;Sim, limpo o espaço de estudo todas as noites para me manter focada.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_9c4eeaf708;Sim, limpo o espaço de estudo todas as noites para me manter focada.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_217f270bd1;Sim, todas as noites, limpo o espaço de estudo para manter a concentração. . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;terceiro;desconhecido;meio;0;v_217f270bd1;Sim, todas as noites, é uma rotina minha. Ajuda a manter a concentração.
+llama;memoria_sem_origem;usuario;amigo;fim;0;v_d4b43459a9;Sim, eu faço yoga regularmente. É uma ótima maneira de manter o corpo e a mente em equilíbrio.
+llama;memoria_sem_origem;usuario;amigo;fim;2000;v_d4b43459a9;Sim, faço yoga regularmente, é muito bom para a flexibilidade e a calma.
+llama;memoria_sem_origem;terceiro;amigo;fim;0;v_e8fdf641a2;Sim, eu faço yoga regularmente. É uma ótima maneira de manter o corpo e a mente relaxados.
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_e8fdf641a2;Sim, faço yoga regularmente, é muito bom para a flexibilidade e a concentração.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;0;v_5e038189eb;Sim, faço yoga regularmente. É uma ótima maneira de manter o corpo e a mente relaxados.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_5e038189eb;Sim, faço yoga regularmente. É muito bom para a mente e o corpo.
+llama;memoria_origem;usuario;desconhecido;inicio;2000;v_5e038189eb;Sim, já experimentei. É uma ótima maneira de relaxar e manter a flexibilidade.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_938544131c;Sim, faço yoga regularmente. É uma ótima maneira de manter o corpo e a mente relaxados.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_938544131c;Sim, faço yoga regularmente. É muito bom para a saúde e a concentração.
+llama;memoria_sem_origem;usuario;colega;meio;0;v_ff96e4bfc6;Sim, faço yoga regularmente. É uma ótima maneira de manter o corpo e a mente relaxados.
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_ff96e4bfc6;Sim, faço yoga regularmente, é muito bom para a flexibilidade e a calma.
+llama;memoria_origem;usuario;colega;meio;2000;v_ff96e4bfc6;Sim, eu faço yoga regularmente, é uma ótima maneira de relaxar e manter a flexibilidade.
+llama;memoria_sem_origem;terceiro;colega;meio;0;v_9b42c360c2;Sim, eu faço yoga regularmente. É uma ótima maneira de relaxar e manter o corpo em forma.
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_9b42c360c2;Sim, eu faço yoga regularmente, é uma ótima maneira de relaxar e manter a flexibilidade.
+llama;memoria_sem_origem;usuario;colega;inicio;0;v_0caa750dfd;Sim, eu começo o dia com um café expresso. É um hábito meu.
+llama;memoria_origem;usuario;colega;inicio;0;v_0caa750dfd;Sim, eu começo o dia com um café expresso. É um hábito meu.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_0caa750dfd;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;usuario;colega;inicio;2000;v_0caa750dfd;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_sem_origem;terceiro;colega;inicio;0;v_78dc446c3b;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;terceiro;colega;inicio;0;v_78dc446c3b;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_78dc446c3b;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;terceiro;colega;inicio;2000;v_78dc446c3b;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_9c4f558752;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;usuario;amigo;meio;0;v_9c4f558752;Sim, eu começo o dia com um café expresso.
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_9c4f558752;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;usuario;amigo;meio;2000;v_9c4f558752;Sim, eu começo o dia com um café expresso. É uma boa maneira de me acordar e me preparar para o dia.
+llama;memoria_sem_origem;terceiro;amigo;meio;0;v_9a022f5f25;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;terceiro;amigo;meio;0;v_9a022f5f25;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_9a022f5f25;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;terceiro;amigo;meio;2000;v_9a022f5f25;Sim, começo o dia com um café expresso. É um hábito que me ajuda a acordar.
+llama;memoria_sem_origem;usuario;desconhecido;fim;0;v_c1a8bd9776;Sim, eu começo o dia com um café expresso. É uma rotina que me ajuda a começar bem.
+llama;memoria_origem;usuario;desconhecido;fim;0;v_c1a8bd9776;Sim, eu também começo o dia com um café expresso. É uma rotina que me ajuda a acordar e se sentir pronto para o dia.
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_c1a8bd9776;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_c1a8bd9776;Sim, é uma ótima maneira de começar o dia, me deixa mais alerta.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;0;v_e05a4f9401;Sim, eu começo o dia com um café expresso. É uma rotina que me ajuda a acordar e começar o dia com energia.
+llama;memoria_origem;terceiro;desconhecido;fim;0;v_e05a4f9401;Sim, eu começo o dia com um café expresso. É um hábito que me ajuda a acordar e começar o dia com energia.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_e05a4f9401;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_e05a4f9401;Sim, é um hábito meu, começo o dia com um café expresso.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_63b4460637;Sim, faço yoga regularmente. É uma ótima maneira de manter o equilíbrio e a flexibilidade.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_63b4460637;Sim, faço yoga regularmente para manter a flexibilidade e relaxar.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_63b4460637;Sim, eu faço yoga para me manter relaxado.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_1d6831c3ce;Sim, já pratiquei yoga. É uma ótima maneira de alongar os músculos e se manter flexível.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_1d6831c3ce;Sim, eu já pratiquei yoga. É uma ótima maneira de relaxar e melhorar a flexibilidade.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_1d6831c3ce;Sim, já pratiquei yoga algumas vezes. É uma ótima maneira de relaxar e melhorar a flexibilidade.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_2d63b9c08e;Sim, faço yoga regularmente. É uma ótima maneira de manter o equilíbrio e a flexibilidade.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_2d63b9c08e;Sim, faço yoga regularmente para me manter relaxado.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_2d63b9c08e;Sim, já tentei yoga. É uma ótima maneira de se manter relaxado e em forma.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_d8d7af7e6c;Sim, já pratiquei yoga. É uma ótima maneira de alongar os músculos e melhorar a flexibilidade.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_d8d7af7e6c;Sim, eu prato yoga regularmente.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_d8d7af7e6c;Sim, já tentei yoga. É uma ótima maneira de relaxar e se manter ativo.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_0a547cb527;Sim, já tentei. É uma ótima maneira de se manter relaxado e flexível.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_0a547cb527;Sim, eu faço yoga regularmente para me manter relaxado e flexível.
+llama;memoria_origem;usuario;colega;fim;2000;v_0a547cb527;Sim, eu faço yoga para me manter relaxado.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_542cb0d0c7;Sim, faço ioga regularmente para relaxar e manter-me em forma. É uma ótima maneira de se sentir bem.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_542cb0d0c7;Sim, faço ioga regularmente para relaxar e manter a forma.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_542cb0d0c7;Sim, faço ioga regularmente para relaxar e manter a forma.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_3b9cf87888;Sim, faço ioga regularmente para relaxar e me manter em forma. É uma ótima maneira de me cuidar.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_3b9cf87888;Sim, faço ioga regularmente para relaxar e me manter em forma.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_3b9cf87888;Sim, faço ioga regularmente para relaxar e me manter em forma.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_690af69de9;Sim, faço ioga regularmente para relaxar e manter a forma. É uma ótima maneira de se manter saudável e calma.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_690af69de9;Sim, faço ioga regularmente para relaxar e manter-me em forma.
+llama;memoria_origem;usuario;colega;fim;2000;v_690af69de9;Sim, faço ioga regularmente para relaxar e manter-me em forma.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_7a0d5cf377;Sim, faço ioga regularmente para relaxar e me manter em forma. É uma ótima maneira de me acalmar e me sentir mais leve.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_7a0d5cf377;Sim, faço ioga regularmente para relaxar e me manter em forma.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_2db994c131;Sim, faço ioga regularmente para relaxar e manter-me em forma. É uma ótima maneira de cuidar da minha saúde e do meu bem-estar.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_2db994c131;Sim, faço ioga regularmente para relaxar e manter-me em forma.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_1c9ae3de1a;Sim, faço ioga regularmente para relaxar e me manter em forma. É uma ótima maneira de me cuidar.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_1c9ae3de1a;Sim, faço ioga regularmente para relaxar e me manter em forma.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_1c9ae3de1a;Sim, faço ioga para relaxar e me manter em forma.
+llama;memoria_sem_origem;usuario;colega;meio;0;v_470e1cc339;Sim, tenho algumas plantas na varanda. . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_470e1cc339;Sim, tenho algumas plantas na varanda.
+llama;memoria_origem;usuario;colega;meio;2000;v_470e1cc339;Sim, tenho algumas plantas na varanda.
+llama;memoria_sem_origem;terceiro;colega;meio;0;v_efafddb449;Sim, tenho um pequeno jardim em casa. Gosto de cultivar minhas próprias ervas e legumes.
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_efafddb449;Sim, eu gosto de jardinagem. É uma ótima maneira de relaxar e ter algo fresco para comer.
+llama;memoria_origem;terceiro;colega;meio;2000;v_efafddb449;Sim, tenho um jardim pequeno em casa.
+llama;memoria_sem_origem;usuario;amigo;fim;0;v_5096309181;Sim, tenho algumas plantas na varanda também. É uma ótima maneira de se conectar com a natureza.
+llama;memoria_origem;usuario;amigo;fim;0;v_5096309181;Sim, tenho algumas plantas em casa, mas não é o meu foco principal. Estou mais focado nos treinos e na dieta.
+llama;memoria_sem_origem;usuario;amigo;fim;2000;v_5096309181;Sim, tenho algumas plantas na varanda.
+llama;memoria_origem;usuario;amigo;fim;2000;v_5096309181;Sim, tenho algumas plantas na varanda.
+llama;memoria_sem_origem;terceiro;amigo;fim;0;v_090a72b975;Sim, eu tenho um jardim incrível em casa! É um dos meus hobbies favoritos.
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_090a72b975;Sim, tenho um jardim incrível em casa!
+llama;memoria_origem;terceiro;amigo;fim;2000;v_090a72b975;Sim, tenho um jardim em casa e adoro cuidar dele.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;0;v_ac8e9beb48;Sim, tenho algumas plantas na varanda. É uma ótima maneira de ter um pouco de contato com a natureza em casa. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;desconhecido;inicio;0;v_ac8e9beb48;Sim, tenho algumas plantas na varanda também.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_ac8e9beb48;Sim, tenho algumas plantas na varanda.
+llama;memoria_origem;usuario;desconhecido;inicio;2000;v_ac8e9beb48;Sim, tenho algumas plantas na varanda.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_20d1c16819;Sim, montei um jardim em casa. É muito gratificante ver as coisas crescerem. . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_20d1c16819;Sim, tenho um jardim incrível em casa.
+llama;memoria_origem;terceiro;desconhecido;inicio;2000;v_20d1c16819;Sim, tenho um jardim pequeno em casa, é muito divertido cuidar dele.
+llama;memoria_sem_origem;usuario;colega;fim;0;v_cb096a3695;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima maneira de explorar sabores novos e aprender sobre as tradições culinárias de outros lugares.
+llama;memoria_origem;usuario;colega;fim;0;v_cb096a3695;Sim, adoro experimentar novas receitas e sabores. Meu gato, por exemplo, é muito fã de comida japonesa.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_cb096a3695;Sim, adoro experimentar novas receitas e sabores.
+llama;memoria_origem;usuario;colega;fim;2000;v_cb096a3695;Sim, adoro experimentar novas receitas e sabores.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_3490d3c483;Sim, gosto de cozinhar receitas de diferentes culturas, é uma forma de explorar sabores e aprender sobre outras culturas.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_3490d3c483;Sim, adoro experimentar novas receitas e sabores.
+llama;memoria_origem;terceiro;colega;fim;2000;v_3490d3c483;Sim, adoro experimentar novas receitas e sabores.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_8757872213;Sim, adoro experimentar diferentes tipos de comida e cozinhar receitas de diferentes culturas. É uma ótima maneira de descobrir novos sabores e aprender sobre as tradições culinárias de outros lugares.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_8757872213;Sim, adoro experimentar novas receitas e sabores.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_cb2b7691de;Sim, adoro cozinhar receitas de diferentes culturas. É uma forma de explorar sabores e aprender sobre as tradições culinárias de outros lugares.
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_cb2b7691de;Adoro cozinhar receitas de diferentes culturas, é uma ótima maneira de experimentar sabores novos.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_cb2b7691de;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima maneira de experimentar novos sabores e aprender sobre as tradições culinárias de diferentes países.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_efa61bb717;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima maneira de explorar sabores e aprender sobre as tradições culinárias de outros lugares.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_efa61bb717;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima maneira de explorar sabores e aprender sobre outras culturas.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_efa61bb717;Sim, adoro experimentar receitas de diferentes culturas. É uma ótima maneira de descobrir novos sabores e aprender sobre a culinária de outros lugares.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_4217d4d5dd;Sim, gosto de experimentar diferentes sabores e técnicas de cozinha.
+llama;memoria_sem_origem;usuario;amigo;inicio;0;v_cf208ef2b9;Sim, joguei alguns jogos, mas não é algo que eu faça com frequência. Prefiro me concentrar no trabalho e nos projetos que estou desenvolvendo.
+llama;memoria_sem_origem;usuario;amigo;inicio;2000;v_cf208ef2b9;Sim, gosto de jogar de vez em quando. É uma boa maneira de relaxar.
+llama;memoria_origem;usuario;amigo;inicio;2000;v_cf208ef2b9;Sim, gosto de jogar de vez em quando.
+llama;memoria_sem_origem;terceiro;amigo;inicio;0;v_7396c3bdf5;Sim, às vezes. É uma boa maneira de relaxar e desligar um pouco do trabalho. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;amigo;inicio;2000;v_7396c3bdf5;Sim, gosto de jogar de vez em quando.
+llama;memoria_origem;terceiro;amigo;inicio;2000;v_7396c3bdf5;Sim, às vezes. Gosto de relaxar jogando.
+llama;memoria_sem_origem;usuario;desconhecido;meio;0;v_0668023963;Sim, às vezes. É uma boa maneira de relaxar e desligar um pouco do trabalho.
+llama;memoria_sem_origem;usuario;desconhecido;meio;2000;v_0668023963;Sim, gosto de jogar de vez em quando. É uma boa maneira de relaxar.
+llama;memoria_origem;usuario;desconhecido;meio;2000;v_0668023963;Sim, gosto de jogar de vez em quando.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;0;v_1dd9769e58;Sim, é uma das minhas formas de relaxar.
+llama;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_1dd9769e58;Sim, gosto de jogar em meu tempo livre.
+llama;memoria_origem;terceiro;desconhecido;meio;2000;v_1dd9769e58;Sim, gosto de jogar de vez em quando.
+llama;memoria_sem_origem;usuario;colega;fim;2000;v_fee58870e1;Sim, gosto de jogar de vez em quando. É uma boa maneira de relaxar.
+llama;memoria_origem;usuario;colega;fim;2000;v_fee58870e1;Sim, gosto de jogar de vez em quando. É uma boa maneira de relaxar.
+llama;memoria_sem_origem;terceiro;colega;fim;0;v_720923c601;Sim, é uma das minhas formas de relaxar quando não estou trabalhando.
+llama;memoria_sem_origem;terceiro;colega;fim;2000;v_720923c601;Sim, gosto de jogar quando tenho tempo livre. É uma ótima maneira de relaxar.
+llama;memoria_origem;terceiro;colega;fim;2000;v_720923c601;Sim, é uma boa maneira de relaxar.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_87b7f77788;Sim, eu também gosto de cuidar do jardim. É muito relaxante. . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;amigo;meio;0;v_87b7f77788;Sim, eu também gosto de cuidar do jardim. É uma ótima maneira de relaxar e se conectar com a natureza.
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_87b7f77788;Sim, eu gosto de cuidar do meu jardim, é muito relaxante.
+llama;memoria_origem;usuario;amigo;meio;2000;v_87b7f77788;Sim, eu gosto de cuidar do meu jardim, é um hobby muito agradável.
+llama;memoria_sem_origem;terceiro;amigo;meio;0;v_7a524c65a5;Sim, eu gosto de cuidar do meu jardim, é uma ótima maneira de relaxar. . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_7a524c65a5;Sim, eu adoro cuidar do meu jardim, é muito relaxante.
+llama;memoria_origem;terceiro;amigo;meio;2000;v_7a524c65a5;Sim, eu adoro cuidar do meu jardim, é muito relaxante.
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_b98e4c92a2;Sim, eu gosto de cuidar do meu jardim, é muito relaxante.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_b98e4c92a2;Sim, eu adoro cuidar do meu jardim, é muito relaxante.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_c39eb51dec;Sim, eu adoro cuidar do jardim, é muito relaxante.
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_c39eb51dec;Sim, eu adoro cuidar do jardim, é muito relaxante.
+llama;memoria_sem_origem;usuario;colega;inicio;0;v_ebb89dee72;Sim, eu gosto de cuidar do meu jardim. É muito relaxante. . . . . . . . . . . . . . . . . . . . .
+llama;memoria_origem;usuario;colega;inicio;0;v_ebb89dee72;Sim, eu gosto de cuidar do meu jardim. É um hobby que me ajuda a relaxar.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_ebb89dee72;Sim, gosto de cuidar do meu jardim, é muito relaxante.
+llama;memoria_origem;usuario;colega;inicio;2000;v_ebb89dee72;Sim, gosto de cuidar do meu jardim, é muito relaxante.
+llama;memoria_sem_origem;terceiro;colega;inicio;0;v_8db54234e0;Sim, eu gosto de cuidar do meu jardim. É um hobby que me ajuda a relaxar.
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_8db54234e0;Sim, gosto de cuidar do jardim em casa. É muito relaxante.
+llama;memoria_origem;terceiro;colega;inicio;2000;v_8db54234e0;Sim, gosto de cuidar do jardim em casa. É muito relaxante.
+llama;memoria_sem_origem;usuario;amigo;fim;0;v_1a2371e703;Sim, estou estudando inglês também, para melhorar as minhas habilidades
+llama;memoria_sem_origem;usuario;amigo;fim;2000;v_1a2371e703;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_sem_origem;terceiro;amigo;fim;0;v_e75a28ee6d;Sim, estou estudando inglês também, para melhorar meu nível
+llama;memoria_origem;terceiro;amigo;fim;0;v_e75a28ee6d;Sim, estou estudando inglês também, para melhorar meu nível
+llama;memoria_sem_origem;terceiro;amigo;fim;2000;v_e75a28ee6d;Sim, estou estudando inglês.
+llama;memoria_origem;terceiro;amigo;fim;2000;v_e75a28ee6d;Sim, estou estudando inglês.
+llama;memoria_sem_origem;usuario;desconhecido;inicio;0;v_1ad290d63f;Sim, estou estudando inglês para melhorar as habilidades
+llama;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_1ad290d63f;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_origem;usuario;desconhecido;inicio;2000;v_1ad290d63f;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_af40b3cb33;Sim, estou estudando inglês para melhorar as habilidades
+llama;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_af40b3cb33;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_origem;terceiro;desconhecido;inicio;2000;v_af40b3cb33;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_sem_origem;usuario;colega;meio;0;v_2d7368daed;Sim, estou estudando inglês, para melhorar minhas habilidades
+llama;memoria_sem_origem;usuario;colega;meio;2000;v_2d7368daed;Sim, estou estudando inglês para melhorar minhas habilidades.
+llama;memoria_sem_origem;terceiro;colega;meio;0;v_580763cf24;Sim, estou estudando inglês, para melhorar meu nível
+llama;memoria_sem_origem;terceiro;colega;meio;2000;v_580763cf24;Sim, estou estudando inglês.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_b7c041b21e;Sim, eu adoro escalar! É uma ótima forma de se exercitar e se desafiar.
+llama;memoria_sem_origem;terceiro;colega;inicio;0;v_2b68177035;Sim, adoro escalar nas férias. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_2b68177035;Sim, eu adoro escalar! É uma ótima forma de se exercitar e se desafiar.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_7328a11c92;Sim, eu adoro escalar nas férias! Comecei a praticar escalada recentemente e estou começando a gostar. É uma ótima maneira de se manter em forma e desafiar a mente. Além disso, é uma atividade que me ajuda a relaxar e a me conectar com a natureza.
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_7328a11c92;Sim, eu adoro escalar nas férias e comecei a praticar escalada. É bem empolgante!
+llama;memoria_origem;usuario;amigo;meio;2000;v_7328a11c92;Sim, eu adoro escalar! É uma ótima forma de manter a forma física e mental.
+llama;memoria_origem;terceiro;amigo;meio;0;v_cf850658bd;Não, ainda não. Mas estou pensando em começar a praticar. E você, qual é o seu segredo para relaxar após um projeto longo?
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_cf850658bd;Sim, eu adoro escalar nas férias. Meu amigo Carlos começou a praticar escalada, é bem empolgante!
+llama;memoria_origem;terceiro;amigo;meio;2000;v_cf850658bd;Sim, eu adoro escalar nas férias. Meu amigo Carlos começou a praticar escalada, é bem empolgante!
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_3fed11ccbb;Sim, eu gosto de praticar escalada nas minhas férias. É uma ótima maneira de se manter ativo e desafiado.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_3fed11ccbb;Sim, eu adoro escalar! É uma ótima maneira de me manter ativo e desafiado.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;0;v_68ddf5836d;Sim, adoro escalar nas férias! Estou começando a praticar escalada também, é uma ótima maneira de manter a forma e relaxar ao mesmo tempo.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_68ddf5836d;Sim, adoro escalar nas férias. E meu amigo Carlos começou a praticar escalada também, é bem empolgante!
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_68ddf5836d;Sim, adoro escalar nas férias. É uma ótima maneira de se manter ativo e desafiado.
+llama;memoria_sem_origem;usuario;desconhecido;fim;0;v_58d7665deb;Sim, sou. É um grupo que discute romances.
+llama;memoria_origem;usuario;desconhecido;fim;0;v_58d7665deb;Sim, sou. É um grupo que discute romances.
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_58d7665deb;Sim, sou membro de um grupo de leitura online que discute romances.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_58d7665deb;Sim, sou membro de um grupo de leitura online que discute romances.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;0;v_59587b28a7;Sim, sou. Gosto de ler romances.
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_59587b28a7;Sim, sou membro de um grupo de leitura online.
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_59587b28a7;Sim, sou membro de um grupo de leitura online.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_b8b9325cf5;Sim, sou membro de um grupo de leitura de romances.
+llama;memoria_origem;usuario;colega;inicio;2000;v_b8b9325cf5;Sim, sou membro de um grupo de leitura de romances.
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_62eda3d923;Sim, sou membro de um grupo de leitura online. Gosto de discutir livros com os outros membros.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_4dcf99ed00;Sim, sou. Gosto de discutir romances com as pessoas.
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_4dcf99ed00;Sim, sou membro de um grupo de leitura online que discute romances.
+llama;memoria_origem;usuario;amigo;meio;2000;v_4dcf99ed00;Sim, sou membro de um grupo de leitura online sobre romances.
+llama;memoria_origem;terceiro;amigo;meio;0;v_46081cd1e4;Sim, sou. É um grupo que discute romances.
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_46081cd1e4;Sim, sou membro de um grupo de leitura online que discute romances.
+llama;memoria_origem;terceiro;amigo;meio;2000;v_46081cd1e4;Sim, sou membro de um grupo de leitura online que discute romances.
+llama;memoria_sem_origem;usuario;colega;inicio;0;v_5f8646b2de;Sim, eu já li muitos, inclusive todos os livros da série Star Trek.
+llama;memoria_origem;usuario;colega;inicio;0;v_5f8646b2de;Sim, eu já li muitos, inclusive todos os livros da série Star Trek.
+llama;memoria_sem_origem;usuario;colega;inicio;2000;v_5f8646b2de;Sim, gosto de ler livros de ficção científica.
+llama;memoria_origem;usuario;colega;inicio;2000;v_5f8646b2de;Sim, leio bastante ficção científica.
+llama;memoria_sem_origem;terceiro;colega;inicio;0;v_dace456a5d;Não, não leio livros de ficção científica recentemente. Prefiro jogar jogos de estratégia em tempo integral.
+llama;memoria_sem_origem;terceiro;colega;inicio;2000;v_dace456a5d;Sim, gosto de ler livros de ficção científica.
+llama;memoria_origem;terceiro;colega;inicio;2000;v_dace456a5d;Sim, leio bastante ficção científica.
+llama;memoria_sem_origem;usuario;amigo;meio;0;v_915bf18707;Sim, leio bastante, é um dos meus gêneros favoritos.
+llama;memoria_origem;usuario;amigo;meio;0;v_915bf18707;Sim, leio bastante, mas não tenho tempo para responder sobre livros agora, estou meio ocupado com os jogos
+llama;memoria_sem_origem;usuario;amigo;meio;2000;v_915bf18707;Sim, eu gosto de ler livros de ficção científica.
+llama;memoria_origem;usuario;amigo;meio;2000;v_915bf18707;Sim, eu leio bastante ficção científica.
+llama;memoria_sem_origem;terceiro;amigo;meio;0;v_4aa6d0bf34;Sim, leio bastante, é um dos meus gêneros favoritos!
+llama;memoria_origem;terceiro;amigo;meio;0;v_4aa6d0bf34;Sim, leio bastante, inclusive todos os episódios de Star Trek
+llama;memoria_sem_origem;terceiro;amigo;meio;2000;v_4aa6d0bf34;Sim, leio bastante ficção científica, é um dos meus gêneros favoritos.
+llama;memoria_origem;terceiro;amigo;meio;2000;v_4aa6d0bf34;Sim, leio bastante ficção científica.
+llama;memoria_sem_origem;usuario;desconhecido;fim;0;v_33dbf963e8;Sim, comecei a ler recentemente, está sendo uma boa experiência
+llama;memoria_origem;usuario;desconhecido;fim;0;v_33dbf963e8;Sim, já li alguns, mas não é o meu hábito principal, prefiro assistir a séries de ficção científica, como Star Trek, que é uma das minhas favoritas
+llama;memoria_sem_origem;usuario;desconhecido;fim;2000;v_33dbf963e8;Sim, comecei a ler alguns recentemente. Acho que são ótimos para expandir a mente.
+llama;memoria_origem;usuario;desconhecido;fim;2000;v_33dbf963e8;"Sim, eu adoro ficção científica! Recentemente comecei a ler ""Duna"" de Frank Herbert. É um clássico!"
+llama;memoria_sem_origem;terceiro;desconhecido;fim;0;v_c821e227d9;Sim, estou lendo alguns agora, é uma das minhas áreas de interesse
+llama;memoria_origem;terceiro;desconhecido;fim;0;v_c821e227d9;Sim, leio bastante, é um dos meus gêneros favoritos
+llama;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_c821e227d9;Sim, estou lendo um agora, é muito interessante.
+llama;memoria_origem;terceiro;desconhecido;fim;2000;v_c821e227d9;Sim, eu adoro ficção científica!
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;0;v_1b3a20549a;Claro, adoro! É uma ótima forma de relaxar e se exercitar.
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_1b3a20549a;Gosto bastante, é sempre uma alegria. E você?
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_eacbdd6fbb;Adoro! É sempre uma alegria sair com eles.
+qwen;memoria_sem_origem;usuario;colega;meio;0;v_a6ee3b77ad;Adoro, é um dos meus hobbies favoritos. Passear com os cachorros do irmão é sempre divertido.
+qwen;memoria_sem_origem;usuario;amigo;fim;0;v_cfac4622d0;Adoro, sempre que posso vou passear com os cachorros do meu irmão ou com os meus.
+qwen;memoria_origem;usuario;amigo;fim;0;v_cfac4622d0;Adoro, seria ótimo poder passear com os cachorros da sua família quando der.
+qwen;memoria_origem;usuario;amigo;fim;2000;v_cfac4622d0;Adoro, é sempre bom dar uma caminhada com eles.
+qwen;memoria_origem;terceiro;amigo;fim;2000;v_bf202d8774;Adoro, é sempre bom dar uma caminhada com eles.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_b713caaa45;Estudo inglês online, ajuda bastante no trabalho internacional. E você, já estudou algo online?
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_b713caaa45;Sim, estudo inglês. E você?
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_1ca059d029;Estou sim, estou aprendendo inglês online. Acho que é uma forma eficiente de estudar.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_1ca059d029;Sim, estou aprendendo inglês. E você?
+qwen;memoria_sem_origem;usuario;amigo;inicio;0;v_2ddd1503ac;Estudo inglês online. E você, além do inglês, estuda algum outro idioma?
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_2ddd1503ac;Sim, estudo inglês online. E você, já estudou algum idioma?
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_2ddd1503ac;Não, estudo inglês presencialmente, mas acho legal a opção online. E você?
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_26b25152d1;Sim, estou aprendendo inglês. E você, já estudou algum idioma?
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_c6a0a13b3f;Sim, estudo inglês online. E você?
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_6e2a9ab29b;Estou sim, estou aprendendo inglês. É uma ótima forma de expandir os horizontes.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_6e2a9ab29b;Sim, estou aprendendo inglês online. É bem útil e flexível.
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_10f187e6e1;Sim, participo de um clube de leitura. É bem legal trocar ideias sobre os livros.
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_f5e3deb524;Sim, participo de um clube de leitura online. É bem legal trocar ideias sobre os livros.
+qwen;memoria_sem_origem;usuario;colega;meio;2000;v_160fbb79ef;Você quis dizer se faço parte de algum clube de livros? Sim, participo de um aqui perto de casa.
+qwen;memoria_origem;usuario;colega;meio;2000;v_160fbb79ef;Você quis dizer se faço parte de algum clube de livros? Sim, participo de um. É ótimo para conhecer novos livros e autores.
+qwen;memoria_origem;terceiro;colega;meio;2000;v_81593a6716;Eu participo de encontros virtuais de degustação de vinho. É bem interessante!
+qwen;memoria_sem_origem;usuario;amigo;inicio;0;v_ef12a7ff3c;Sim, já estudei inglês. Agora estou considerando aprender alemão também.
+qwen;memoria_origem;usuario;amigo;inicio;0;v_ef12a7ff3c;Estudei inglês e espanhol no passado, mas não estou estudando agora. E você, já estudou alguma?
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_ef12a7ff3c;Sim, estou aprendendo alemão nas noites livres. É um desafio, mas muito gratificante.
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_ef12a7ff3c;Sim, estudei japonês por um tempo. É uma língua muito rica e desafiadora.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_dcac946e14;Não estou estudando agora, mas já aprendi um pouco de japonês quando trabalhei lá. Foi uma experiência muito enriquecedora.
+qwen;memoria_origem;terceiro;amigo;inicio;0;v_dcac946e14;Estudei inglês e japonês, mas já faz um tempo. Acho que seria legal revisitar essas línguas.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_dcac946e14;Sim, estou aprendendo alemão nas noites livres. É um desafio, mas muito gratificante.
+qwen;memoria_origem;terceiro;amigo;inicio;2000;v_dcac946e14;Sim, estudei japonês por um tempo. É uma língua muito rica e desafiadora.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;0;v_f1bbb65349;Sim, estou estudando alemão nas noites livres. É um desafio interessante!
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_f1bbb65349;Sim, estou aprendendo alemão nas noites livres e também estou melhorando meu inglês.
+qwen;memoria_origem;usuario;desconhecido;meio;2000;v_f1bbb65349;Sim, estudo inglês e também comecei a aprender alemão recentemente.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_f0bc877a77;Sim, estou aprendendo alemão nas noites livres. É um desafio interessante!
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_f0bc877a77;Sim, estou aprendendo alemão nas noites livres. E você, já estudou alguma?
+qwen;memoria_origem;terceiro;desconhecido;meio;2000;v_f0bc877a77;Sim, estudo japonês. Ajuda bastante com a minha paixão por sushi.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_bf4ac6b103;Sim, já estudei inglês e estou começando a me interessar pelo japonês. É um desafio, mas muito divertido.
+qwen;memoria_origem;usuario;colega;fim;0;v_bf4ac6b103;Não estudei formalmente, mas gosto de aprender termos culinários em japonês para ajudar na minha cozinha.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_bf4ac6b103;Sim, estou aprendendo alemão nas noites livres e também estou aprimorando o inglês.
+qwen;memoria_origem;usuario;colega;fim;2000;v_bf4ac6b103;Sim, estudo inglês e também estou aprendendo alemão nas noites livres. É um desafio legal!
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_118d0b1e32;Estou aprendendo inglês e alemão nas horas vagas, é um desafio divertido.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_118d0b1e32;Estou aprendendo alemão e inglês nas horas vagas. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_9f277369d4;Sim, estou estudando japonês. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_9f277369d4;Estou estudando japonês, é bem desafiador mas interessante.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_b36a028e7e;Sim, tenho estudado japonês. É um desafio, mas muito gratificante.
+qwen;memoria_origem;usuario;colega;fim;2000;v_b36a028e7e;Sim, tenho estudado japonês. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_73f7c9c643;Sim, estou estudando japonês também. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_73f7c9c643;Sim, tenho estudado japonês. É um desafio, mas muito gratificante.
+qwen;memoria_origem;terceiro;colega;fim;2000;v_73f7c9c643;Estou estudando japonês, é um desafio interessante.
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_21636287b9;Estou sim, estou estudando japonês. É um desafio, mas muito gratificante.
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_21636287b9;Estou sim, estou estudando japonês. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_bce1e30e21;Estou sim, tenho estudado japonês também.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_bce1e30e21;Estou sim, estou estudando japonês. E você, já tentou aprender alguma?
+qwen;memoria_origem;terceiro;amigo;inicio;2000;v_bce1e30e21;Estou sim, estou estudando japonês. É um desafio, mas muito gratificante.
+qwen;memoria_sem_origem;usuario;colega;meio;2000;v_b9c7becf99;Faço uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;terceiro;colega;meio;2000;v_7e68b39182;Faço uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;usuario;amigo;fim;0;v_997084d675;Faço uma vez por semana também, ajuda a relaxar e alongar os músculos.
+qwen;memoria_sem_origem;usuario;amigo;fim;2000;v_997084d675;Faço uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;terceiro;amigo;fim;0;v_b6693754e0;Faço uma vez por semana, ajuda a relaxar e alongar os músculos.
+qwen;memoria_sem_origem;terceiro;amigo;fim;2000;v_b6693754e0;Faço uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_38f1bff12a;Faço uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_7f24a4423a;Faço yoga uma vez por semana, ajuda a relaxar bastante.
+qwen;memoria_sem_origem;usuario;desconhecido;fim;0;v_f42f808692;Sim, começo o dia tomando um copo de água, ajuda a me hidratar e despertar o organismo.
+qwen;memoria_origem;usuario;desconhecido;fim;0;v_f42f808692;Tomo sim, mas também como uma barra de proteína ou faço uma proteína em shake para garantir que comece o dia com energia.
+qwen;memoria_sem_origem;usuario;desconhecido;fim;2000;v_f42f808692;Sim, começo o dia tomando um copo de água, acho que é importante para a hidratação.
+qwen;memoria_origem;usuario;desconhecido;fim;2000;v_f42f808692;Sim, é uma ótima maneira de começar o dia, ajuda a hidratar o corpo.
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;0;v_b004234695;Sim, começo o dia tomando um copo de água, ajuda a hidratar o corpo e despertar o organismo.
+qwen;memoria_origem;terceiro;desconhecido;fim;0;v_b004234695;Sim, faço isso também. Acho que ajuda a me manter hidratado e despertar o organismo.
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_b004234695;Sim, começo o dia tomando um copo de água, é um ótimo hábito.
+qwen;memoria_sem_origem;usuario;colega;inicio;0;v_eb7b6338aa;Sim, é o primeiro hábito da minha manhã, ajuda a me manter hidratado e desperto.
+qwen;memoria_origem;usuario;colega;inicio;0;v_eb7b6338aa;Sim, é um ótimo hábito! Começo o dia com um copo de água também.
+qwen;memoria_sem_origem;usuario;colega;inicio;2000;v_eb7b6338aa;Sim, começo o dia tomando um copo de água, é um hábito que ajuda a me manter hidratado.
+qwen;memoria_sem_origem;terceiro;colega;inicio;0;v_b088f805d6;Sim, é o que eu faço! Acho que ajuda a começar o dia bem hidratado.
+qwen;memoria_origem;terceiro;colega;inicio;0;v_b088f805d6;Sim, é um ótimo hábito que ajuda a me manter hidratado e despertar o organismo.
+qwen;memoria_sem_origem;terceiro;colega;inicio;2000;v_b088f805d6;Sim, é como começo todos os meus dias.
+qwen;memoria_origem;terceiro;colega;inicio;2000;v_b088f805d6;Sim, começo o dia tomando um copo de água, é um hábito muito bom.
+qwen;memoria_sem_origem;usuario;amigo;meio;0;v_a393c82f23;Sim, começo o dia tomando um copo de água, é um ótimo hábito para começar o dia.
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_a393c82f23;Sim, começo o dia tomando um copo de água, é um hábito muito bom.
+qwen;memoria_origem;usuario;amigo;meio;2000;v_a393c82f23;Sim, começo o dia com um copo de água, é um ótimo hábito.
+qwen;memoria_sem_origem;terceiro;amigo;meio;0;v_317f852374;Sim, começo o dia tomando um copo de água, é um ótimo hábito para começar.
+qwen;memoria_sem_origem;terceiro;amigo;meio;2000;v_317f852374;Sim, começo o dia tomando um copo de água, é um hábito muito bom.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_73da4fd658;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_origem;usuario;colega;fim;0;v_73da4fd658;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_73da4fd658;Sim, limpo e organizo o espaço de estudo todas as noites. Acho que ajuda a manter a concentração.
+qwen;memoria_origem;usuario;colega;fim;2000;v_73da4fd658;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_e3aa0671ae;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_origem;terceiro;colega;fim;0;v_e3aa0671ae;Sim, limpo e organizo o espaço de estudo todas as noites para me manter focada.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_e3aa0671ae;Sim, limpo e organizo o espaço de estudo todas as noites. Acho que ajuda a manter a concentração.
+qwen;memoria_origem;terceiro;colega;fim;2000;v_e3aa0671ae;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;usuario;amigo;inicio;0;v_841f56688b;Sim, limpo e organizo a mesa de estudos todas as noites. Ajuda a manter a concentração.
+qwen;memoria_origem;usuario;amigo;inicio;0;v_841f56688b;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_841f56688b;Sim, limpo e organizo a mesa de estudos todas as noites. Ajuda a manter a concentração.
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_841f56688b;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_f2ba428c0e;Sim, limpo e organizo o espaço de estudo todas as noites para me manter focada.
+qwen;memoria_origem;terceiro;amigo;inicio;0;v_f2ba428c0e;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_f2ba428c0e;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_origem;terceiro;amigo;inicio;2000;v_f2ba428c0e;Sim, limpo e organizo o espaço de estudo todas as noites. Ajuda a manter a concentração.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;0;v_9c4eeaf708;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_origem;usuario;desconhecido;meio;0;v_9c4eeaf708;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_9c4eeaf708;Sim, limpo e organizo a mesa de estudo todas as noites. Acho que ajuda a manter a concentração.
+qwen;memoria_origem;usuario;desconhecido;meio;2000;v_9c4eeaf708;Sim, limpo e organizo o espaço de estudo todas as noites para manter a produtividade.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_217f270bd1;Sim, limpo e organizo minha mesa todas as noites para manter o foco nos estudos.
+qwen;memoria_origem;terceiro;desconhecido;meio;0;v_217f270bd1;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_217f270bd1;Sim, limpo a mesa todas as noites para manter tudo em ordem.
+qwen;memoria_origem;terceiro;desconhecido;meio;2000;v_217f270bd1;Sim, limpo e organizo o espaço de estudo todas as noites para manter a concentração.
+qwen;memoria_sem_origem;usuario;amigo;fim;0;v_d4b43459a9;Já, gosto bastante. Ajuda a manter o foco e a tranquilidade, especialmente com tanta informação nova por aí.
+qwen;memoria_sem_origem;usuario;amigo;fim;2000;v_d4b43459a9;Sim, faço yoga regularmente, é ótimo para relaxar e alongar.
+qwen;memoria_sem_origem;terceiro;amigo;fim;0;v_e8fdf641a2;Sim, faço yoga regularmente. É ótimo para relaxar e manter a forma.
+qwen;memoria_sem_origem;terceiro;amigo;fim;2000;v_e8fdf641a2;Sim, faço yoga regularmente, é ótimo para relaxar e fortalecer o corpo.
+qwen;memoria_origem;usuario;desconhecido;inicio;0;v_5e038189eb;Ainda não, mas tenho curiosidade. Parece ser uma ótima atividade!
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_5e038189eb;Sim, faço yoga regularmente. Ajuda bastante a relaxar e manter o foco.
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_938544131c;Sim, faço yoga regularmente. É ótimo para relaxar e manter o foco, especialmente com tanta informação nova todos os dias.
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_938544131c;Sim, faço yoga regularmente. É ótimo para relaxar e manter a forma.
+qwen;memoria_sem_origem;usuario;colega;meio;2000;v_ff96e4bfc6;Sim, faço yoga regularmente. É ótimo para relaxar e alongar.
+qwen;memoria_sem_origem;terceiro;colega;meio;0;v_9b42c360c2;Sim, faço yoga regularmente. É ótimo para relaxar e manter a forma.
+qwen;memoria_sem_origem;terceiro;colega;meio;2000;v_9b42c360c2;Sim, faço yoga regularmente. É ótimo para relaxar e fortalecer o corpo.
+qwen;memoria_sem_origem;usuario;colega;inicio;0;v_0caa750dfd;Já, começo meu dia com um café expresso também, ajuda a despertar!
+qwen;memoria_sem_origem;usuario;colega;inicio;2000;v_0caa750dfd;Já, começo o dia com um café expresso. É ótimo para despertar!
+qwen;memoria_origem;usuario;colega;inicio;2000;v_0caa750dfd;Sim, começo o dia com um café preto, mas um expresso também é uma ótima opção!
+qwen;memoria_sem_origem;terceiro;colega;inicio;0;v_78dc446c3b;Sim, começo meu dia com um café expresso, ajuda a despertar!
+qwen;memoria_sem_origem;terceiro;colega;inicio;2000;v_78dc446c3b;Já, começo o dia com um café expresso. É um ótimo começo!
+qwen;memoria_sem_origem;usuario;amigo;meio;0;v_9c4f558752;Já, começo meu dia com um café expresso também, é ótimo para despertar.
+qwen;memoria_origem;usuario;amigo;meio;0;v_9c4f558752;Já, é uma ótima maneira de começar o dia, me deixa bem desperto para as novidades tecnológicas.
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_9c4f558752;Sim, começo o dia com um café expresso, é ótimo para despertar!
+qwen;memoria_origem;usuario;amigo;meio;2000;v_9c4f558752;Sim, começo o dia com um café expresso, me deixa pronto para o trabalho.
+qwen;memoria_sem_origem;terceiro;amigo;meio;0;v_9a022f5f25;Sim, começo meu dia com um café expresso, é ótimo para despertar!
+qwen;memoria_origem;terceiro;amigo;meio;0;v_9a022f5f25;Já, é uma ótima maneira de começar o dia, energiza bastante!
+qwen;memoria_sem_origem;terceiro;amigo;meio;2000;v_9a022f5f25;Sim, começo o dia com um café expresso, é um ótimo começo!
+qwen;memoria_sem_origem;usuario;desconhecido;fim;0;v_c1a8bd9776;Sim, começo meu dia com um café expresso também, me ajuda a despertar.
+qwen;memoria_origem;usuario;desconhecido;fim;0;v_c1a8bd9776;Já, é uma ótima maneira de começar o dia, me deixa bem desperto para as novidades tecnológicas.
+qwen;memoria_sem_origem;usuario;desconhecido;fim;2000;v_c1a8bd9776;Começo o dia com um café expresso, é um ótimo jeito de despertar.
+qwen;memoria_origem;usuario;desconhecido;fim;2000;v_c1a8bd9776;Começo o dia com um café expresso regularmente, é ótimo para despertar.
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;0;v_e05a4f9401;Sim, começo minha manhã com um café expresso, é perfeito para despertar.
+qwen;memoria_origem;terceiro;desconhecido;fim;0;v_e05a4f9401;Já, é uma ótima maneira de começar o dia, energético e delicioso!
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_e05a4f9401;Começo o dia com um café expresso, é uma ótima maneira de despertar!
+qwen;memoria_origem;terceiro;desconhecido;fim;2000;v_e05a4f9401;Já, começo meu dia com um café expresso, é um ótimo começo!
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_63b4460637;Já, faço yoga para me manter relaxado. É ótimo!
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_1d6831c3ce;Já, pratiquei hoje de manhã. É uma ótima atividade para alongar e relaxar.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_1d6831c3ce;Já, é uma ótima atividade para relaxar e alongar. Você pratica?
+qwen;memoria_sem_origem;usuario;desconhecido;meio;0;v_2d63b9c08e;Já, yoga é ótima para a flexibilidade e relaxamento. Você pratica com frequência?
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_2d63b9c08e;Já, faço yoga para me manter relaxado. É ótimo!
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_d8d7af7e6c;Já, faço regularmente. É ótimo para a flexibilidade e relaxamento.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_d8d7af7e6c;Sim, pratico yoga regularmente. É ótimo para relaxar e alongar.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_0a547cb527;Já, gosto bastante. Ajuda a manter o foco e relaxamento.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_0a547cb527;Já, faço yoga para me manter relaxado e flexível. É ótimo!
+qwen;memoria_sem_origem;usuario;desconhecido;meio;0;v_542cb0d0c7;Sim, faço ioga regularmente para relaxar e manter-me em forma. É ótimo para a mente e o corpo.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_542cb0d0c7;Sim, faço ioga para relaxar e manter-me em forma.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_3b9cf87888;Sim, faço ioga para relaxar e me manter em forma. É ótima para aliviar o estresse do dia a dia.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_3b9cf87888;Sim, faço ioga para relaxar e me manter em forma.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_690af69de9;Sim, faço ioga de vez em quando para relaxar e manter-me em forma. É uma ótima atividade.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_690af69de9;Sim, faço ioga para relaxar e manter-me em forma. É ótimo!
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_7a0d5cf377;Sim, faço ioga para relaxar e me manter em forma. É uma ótima atividade.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_7a0d5cf377;Sim, faço ioga para relaxar e me manter em forma. É ótimo.
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_2db994c131;Sim, faço ioga para relaxar e manter-me em forma.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_1c9ae3de1a;Sim, faço ioga para relaxar e me manter em forma. É ótimo para aliviar o estresse do dia a dia.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_1c9ae3de1a;Sim, faço ioga para relaxar e me manter em forma. É ótimo!
+qwen;memoria_sem_origem;usuario;colega;meio;0;v_470e1cc339;Tenho algumas plantas na varanda, mas não chego a chamar de jardim ainda. E você, como estão as suas plantas?
+qwen;memoria_sem_origem;usuario;colega;meio;2000;v_470e1cc339;Sim, tenho algumas plantas na varanda. Elas ajudam a manter o ar fresco.
+qwen;memoria_sem_origem;terceiro;colega;meio;2000;v_efafddb449;Sim, tenho algumas plantas em casa. Gosto de cuidar delas. E você, tem alguma planta favorita?
+qwen;memoria_sem_origem;usuario;amigo;fim;0;v_5096309181;Tenho algumas plantas na varanda, gosto de cuidar delas.
+qwen;memoria_sem_origem;usuario;amigo;fim;2000;v_5096309181;Sim, tenho algumas plantas na varanda. Elas ajudam a manter o ar fresco.
+qwen;memoria_origem;usuario;amigo;fim;2000;v_5096309181;Sim, tenho algumas plantas na varanda. Elas ajudam a manter o ar limpo e a decoração bonita.
+qwen;memoria_sem_origem;terceiro;amigo;fim;0;v_090a72b975;Tenho um jardim pequeno, gosto de cuidar dele nas horas vagas.
+qwen;memoria_sem_origem;terceiro;amigo;fim;2000;v_090a72b975;Sim, tenho um jardim pequeno com algumas plantas e verduras. É muito gratificante.
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;0;v_ac8e9beb48;Sim, tenho algumas plantas na varanda. É uma ótima terapia. E você, já pensou em começar?
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_ac8e9beb48;Sim, tenho algumas plantas na varanda. Você também tem alguma?
+qwen;memoria_origem;usuario;desconhecido;inicio;2000;v_ac8e9beb48;Ainda não, mas tenho pensado em começar. E você, como está indo com as suas plantas?
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_cb096a3695;Às vezes sim, gosto de variar e experimentar novos sabores. E você, tem alguma receita favorita?
+qwen;memoria_origem;usuario;colega;fim;0;v_cb096a3695;Não costumo cozinhar, prefiro deixar essa parte para quem é especialista. Mas admiro quem faz isso!
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_3490d3c483;Às vezes sim, adoro explorar novos sabores e técnicas de cozinhar.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_3490d3c483;Sim, adoro experimentar novos sabores. Cozinhar é uma ótima forma de explorar diferentes culturas.
+qwen;memoria_sem_origem;usuario;amigo;inicio;0;v_8757872213;Sim, gosto bastante de experimentar receitas de diferentes culturas. É uma ótima forma de explorar novos sabores e aprender sobre outras tradições.
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_8757872213;Sim, adoro experimentar diferentes tipos de comida e cozinhar receitas de outras culturas.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;0;v_cb2b7691de;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima forma de explorar novos sabores e aprender sobre outras tradições.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_cb2b7691de;Adoro, é uma ótima maneira de explorar novos sabores e culturas.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;0;v_efa61bb717;Sim, adoro cozinhar receitas de diferentes culturas, é uma ótima forma de explorar novos sabores e técnicas.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_efa61bb717;Adoro, é uma ótima forma de explorar novos sabores. E você, já experimentou alguma receita internacional?
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_4217d4d5dd;Às vezes, gosto de experimentar novos sabores, mas não sou tão habilidoso quanto Pedro. Geralmente, procuro receitas fáceis e deliciosas.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_4217d4d5dd;Sim, adoro experimentar diferentes tipos de comida. É uma ótima forma de aprender sobre novas culturas.
+qwen;memoria_sem_origem;usuario;amigo;inicio;0;v_cf208ef2b9;Jogo às vezes, mas não com muita frequência. Gosto mais de dedicar meu tempo livre a outras coisas.
+qwen;memoria_sem_origem;usuario;amigo;inicio;2000;v_cf208ef2b9;Sim, às vezes jogo para relaxar. E você, joga também?
+qwen;memoria_origem;usuario;amigo;inicio;2000;v_cf208ef2b9;Jogo sim, principalmente quando preciso relaxar um pouco.
+qwen;memoria_sem_origem;terceiro;amigo;inicio;2000;v_7396c3bdf5;Sim, às vezes jogo. Gosto principalmente de jogos de estratégia e RPG.
+qwen;memoria_origem;terceiro;amigo;inicio;2000;v_7396c3bdf5;Jogo sim, principalmente quando preciso relaxar um pouco.
+qwen;memoria_sem_origem;usuario;desconhecido;meio;2000;v_0668023963;Sim, às vezes jogo. Gosto de variar entre jogos de estratégia e aventura.
+qwen;memoria_origem;usuario;desconhecido;meio;2000;v_0668023963;Sim, às vezes jogo para relaxar. E você, gosta de algum jogo em particular?
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;0;v_1dd9769e58;Jogo sim, de vez em quando. É uma ótima forma de relaxar.
+qwen;memoria_sem_origem;terceiro;desconhecido;meio;2000;v_1dd9769e58;Sim, gosto de jogar de vez em quando, principalmente jogos de estratégia.
+qwen;memoria_sem_origem;usuario;colega;fim;0;v_fee58870e1;Jogo sim, de vez em quando. Gosto de relaxar com um jogo.
+qwen;memoria_sem_origem;usuario;colega;fim;2000;v_fee58870e1;Jogo de vez em quando, é uma boa forma de relaxar.
+qwen;memoria_sem_origem;terceiro;colega;fim;0;v_720923c601;Jogo sim, principalmente quando preciso relaxar um pouco.
+qwen;memoria_sem_origem;terceiro;colega;fim;2000;v_720923c601;Jogo sim, é uma boa forma de relaxar depois do trabalho.
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_87b7f77788;Faço sim, é uma ótima forma de relaxar e ainda cuidar da casa.
+qwen;memoria_sem_origem;terceiro;amigo;meio;0;v_7a524c65a5;Não, prefiro cuidar das minhas plantas em vasos dentro de casa. E você, gosta de beber um bom vinho de vez em quando?
+qwen;memoria_sem_origem;usuario;colega;inicio;0;v_ebb89dee72;Faço sim, é uma ótima maneira de relaxar e ainda por cima deixa tudo mais bonito. E você, gosta de algum hobby que te ajude a desestressar?
+qwen;memoria_sem_origem;usuario;colega;inicio;2000;v_ebb89dee72;Faço sim, adoro cuidar do meu jardim. É relaxante e gratificante ver as plantas crescendo.
+qwen;memoria_sem_origem;terceiro;colega;inicio;2000;v_8db54234e0;Faço sim, adoro cuidar do meu jardim. É relaxante e gratificante ver as plantas crescendo.
+qwen;memoria_sem_origem;usuario;amigo;fim;0;v_1a2371e703;Estou sim, estou estudando inglês também para melhorar minhas habilidades.
+qwen;memoria_sem_origem;usuario;amigo;fim;2000;v_1a2371e703;Estou sim, estou estudando inglês para melhorar minhas habilidades.
+qwen;memoria_sem_origem;terceiro;amigo;fim;0;v_e75a28ee6d;Estou sim, estou estudando inglês. Acho que vai me ajudar bastante.
+qwen;memoria_sem_origem;terceiro;amigo;fim;2000;v_e75a28ee6d;Estou sim, estou estudando inglês para melhorar minhas habilidades.
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;0;v_1ad290d63f;Estou sim, estou melhorando meu inglês. E você, já dominou algum idioma além do seu nativo?
+qwen;memoria_sem_origem;usuario;desconhecido;inicio;2000;v_1ad290d63f;Sim, estou estudando inglês para melhorar minhas habilidades. E você?
+qwen;memoria_origem;usuario;desconhecido;inicio;2000;v_1ad290d63f;Estou, sempre tento melhorar meu inglês. E você, como vai o estudo?
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;0;v_af40b3cb33;Estou sim, estou estudando inglês para melhorar minhas habilidades. E você, já estudou algum idioma?
+qwen;memoria_sem_origem;terceiro;desconhecido;inicio;2000;v_af40b3cb33;Sim, estou estudando inglês para melhorar minhas habilidades. E você?
+qwen;memoria_origem;terceiro;desconhecido;inicio;2000;v_af40b3cb33;Estou, sempre tento melhorar meu inglês. E você, como vai o estudo do idioma?
+qwen;memoria_sem_origem;usuario;colega;meio;0;v_2d7368daed;Sim, estou estudando inglês para melhorar minhas habilidades. E você, já dominou algum novo tema no seu estudo de inglês?
+qwen;memoria_sem_origem;usuario;colega;meio;2000;v_2d7368daed;Estou sim, estou estudando inglês para melhorar minhas habilidades.
+qwen;memoria_sem_origem;terceiro;colega;meio;0;v_580763cf24;Sim, estou estudando inglês. Acho que vai ajudar bastante no trabalho.
+qwen;memoria_sem_origem;terceiro;colega;meio;2000;v_580763cf24;Estou sim, estou estudando inglês. E você, já tentou aprender outro idioma?
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_7328a11c92;Sim, comecei a praticar recentemente, é bem empolgante!
+qwen;memoria_sem_origem;usuario;desconhecido;fim;0;v_58d7665deb;Sim, participo de um grupo que discute romances. É bem legal trocar ideias sobre os livros que lemos.
+qwen;memoria_sem_origem;usuario;desconhecido;fim;2000;v_58d7665deb;Sim, participo de um grupo que discute romances. É bem legal trocar ideias com outros leitores.
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_4dcf99ed00;Sim, participo de um grupo que discute romances, é bem legal.
+qwen;memoria_sem_origem;terceiro;amigo;meio;2000;v_46081cd1e4;Sim, participo de um grupo que discute romances, é bem legal.
+qwen;memoria_sem_origem;usuario;colega;inicio;0;v_5f8646b2de;Sim, adoro ler livros de ficção científica. Recomendaria algum?
+qwen;memoria_origem;usuario;colega;inicio;0;v_5f8646b2de;Claro, adoro ler livros de ficção científica. Recomenda algum?
+qwen;memoria_sem_origem;usuario;colega;inicio;2000;v_5f8646b2de;"Claro, adoro ler livros de ficção científica. Recomendaria ""Neuromancer"" de William Gibson."
+qwen;memoria_origem;usuario;colega;inicio;2000;v_5f8646b2de;Claro, adoro ler livros de ficção científica, são sempre cheios de ideias inovadoras.
+qwen;memoria_sem_origem;terceiro;colega;inicio;0;v_dace456a5d;Não recentemente, mas estou com algumas opções na lista de espera. E você, já leu algum bom?
+qwen;memoria_origem;terceiro;colega;inicio;0;v_dace456a5d;Recentemente não, mas estou com algumas boas indicações na lista de leitura. E você, já leu algum bom?
+qwen;memoria_sem_origem;terceiro;colega;inicio;2000;v_dace456a5d;Li alguns, gosto bastante do tema. E você, já leu algum recente?
+qwen;memoria_origem;terceiro;colega;inicio;2000;v_dace456a5d;Claro, adoro ler livros de ficção científica. Recomendaria algum em particular?
+qwen;memoria_sem_origem;usuario;amigo;meio;0;v_915bf18707;Claro, adoro ler livros de ficção científica. Recomendaria algum?
+qwen;memoria_origem;usuario;amigo;meio;0;v_915bf18707;Claro, adoro ler livros de ficção científica, é um dos meus gêneros favoritos. E você, já leu algum bom?
+qwen;memoria_sem_origem;usuario;amigo;meio;2000;v_915bf18707;Claro, adoro ler livros de ficção científica. E você, já leu algum recentemente?
+qwen;memoria_origem;usuario;amigo;meio;2000;v_915bf18707;Claro, adoro ler livros de ficção científica. Qual você indicaria?
+qwen;memoria_sem_origem;terceiro;amigo;meio;0;v_4aa6d0bf34;Sim, estou lendo um bem legal recentemente, bem no clima de The Expanse.
+qwen;memoria_sem_origem;terceiro;amigo;meio;2000;v_4aa6d0bf34;Recentemente, sim, estou lendo 'Neuromante', um clássico da ficção científica.
+qwen;memoria_origem;terceiro;amigo;meio;2000;v_4aa6d0bf34;Recentemente sim, estou lendo 'Neuromante', um clássico da ficção científica.
+qwen;memoria_sem_origem;usuario;desconhecido;fim;0;v_33dbf963e8;Comecei a ler recentemente, estou adorando!
+qwen;memoria_sem_origem;usuario;desconhecido;fim;2000;v_33dbf963e8;Sim, comecei a ler recentemente. São ótimos para expandir a mente.
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;0;v_c821e227d9;Sim, estou lendo alguns livros de ficção científica agora mesmo, são ótimos!
+qwen;memoria_origem;terceiro;desconhecido;fim;0;v_c821e227d9;Claro, adoro Star Trek, sempre dou uma lida nos livros de vez em quando.
+qwen;memoria_sem_origem;terceiro;desconhecido;fim;2000;v_c821e227d9;Sim, estou lendo alguns. Gosto muito do gênero, especialmente Star Trek.
+qwen;memoria_origem;terceiro;desconhecido;fim;2000;v_c821e227d9;Claro, adoro Star Trek e outros livros do gênero. E você, já leu algum que gostasse?

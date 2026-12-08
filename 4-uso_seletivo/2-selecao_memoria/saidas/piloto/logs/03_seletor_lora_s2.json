@@ -1,0 +1,42 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "17adc1380d84",
+    "data_utc": "2026-12-08T00:32:45+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "qwen7",
+  "modelo": "Qwen/Qwen2.5-7B-Instruct",
+  "revisao": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "seed": 2,
+  "lora": {
+    "familia": "qwen7",
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.0002,
+    "epocas": 2,
+    "batch": 16,
+    "acumulacao": 1,
+    "max_len": 384
+  },
+  "adapter_inicial": null,
+  "backend": "vllm",
+  "metricas": {
+    "perda_final": 2.7338,
+    "n_exemplos": 264,
+    "passos": 34,
+    "segundos": 23.3,
+    "gpu_horas": 0.0065
+  }
+}

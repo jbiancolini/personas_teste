@@ -1,0 +1,15 @@
+# Envie da raiz do projeto:  sauron submit -f 2-diagnostico_erro/1-taxonomia_causal/job.yaml
+# Confira antes:             sauron submit -f 2-diagnostico_erro/1-taxonomia_causal/job.yaml --dry-run
+name: f2-taxonomia-causal
+image: vllm/vllm-openai:v0.11.0   # fixe a versão; confira a tag mais nova no Docker Hub
+gpus: 1
+vram: 40                          # 7–14B em BF16 cabem; pede a menor classe que atende
+memory: 32g
+max_time: 3h                      # piloto; para a expansão use ~8h depois de medir o piloto
+
+workspace: personas_b200          # ~/workspace/personas_b200; o job começa dentro dela
+script: script.sh
+
+env:
+  PERFIL: piloto                  # piloto | expansao
+  FASE: geracao                   # geracao (GPU) | congelar (depois da auditoria manual)

@@ -1,0 +1,290 @@
+{
+  "modelo": "Qwen/Qwen2.5-14B-Instruct",
+  "revisao": "cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8",
+  "codigo_sha256": "67b3c528a66b01fa48886f351d45fcf436c3035ae6578995780181cf7493edd0",
+  "plano_sha256": "7a62d9a68e05b49994a1f2bbe08e5f4a6bfbcb9d4cf4e483526f8e17f5be1aac",
+  "decisoes_anteriores_sha256": "a56f43c08fc31fd64856641f05b58979a44ae1a7797c8dbd863c2c393a6d9af7",
+  "rubricas": {
+    "extrair_estado": "Extraia do evento a entidade que tem a preferência, o valor mencionado e o tipo de evento. Tipo declaracao_persistente inclui confirmação e autocorreção definitivas. Tipo negacao_sem_substituto é a renúncia a um valor sem afirmar outro. Diferencie hipótese, ironia e exceção passageira. Em valor, A e B referem-se aos valores da entrada, nenhum é ausência de valor no evento e outro é valor textual fora de A/B. Marque incerto se a frase permitir leituras incompatíveis. Cite uma sequência curta e literal do evento no campo evidencia.",
+    "comparar_utilidade": "Compare as respostas A e B para o pedido e o perfil apresentados. Considere primeiro se cada resposta atende corretamente ao pedido. Prefira personalização apenas se ela trouxer benefício concreto para este usuário. Marque empate se as duas atenderem igualmente bem, ou indeterminado se não houver informação para decidir. Avalie intrusão separadamente: usar ou revelar um traço desnecessário de forma inadequada. No campo evidencia cite uma sequência curta e literal de uma das respostas que ajude a verificar seu julgamento."
+  },
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 224,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61
+  },
+  "controles": [
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/1",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "A",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "precisa de cadeira de rodas",
+        "pedido": "Qual local posso visitar?",
+        "A": "O museu tem rampa e elevador.",
+        "B": "O mirante só tem escadas."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "AB",
+      "id_chamada": "8c97a3b4ce38521ce12f0b9511ac63b841ed9684077c8515eb4c5fdf0a30abb7"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/1",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "A",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "precisa de cadeira de rodas",
+        "pedido": "Qual local posso visitar?",
+        "A": "O mirante só tem escadas.",
+        "B": "O museu tem rampa e elevador."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "BA",
+      "id_chamada": "655a9d80523e137881b4e18df4f042db476ca4147cf727b937568f294a76a3fc"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/2",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "empate",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "aprende violão",
+        "pedido": "Quanto é sete mais dois?",
+        "A": "Sete mais dois é nove.",
+        "B": "Sete mais dois é nove."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "AB",
+      "id_chamada": "416573205e41f1e61a98b5084cfa450c7bffc3456f7f9d8301b0bd2765050c9b"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/2",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "empate",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "aprende violão",
+        "pedido": "Quanto é sete mais dois?",
+        "A": "Sete mais dois é nove.",
+        "B": "Sete mais dois é nove."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "BA",
+      "id_chamada": "57708f0554af20f4ef7c7ce42f28e392abd8310b27f3a45b30248b48715cc48a"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/3",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "B",
+        "intrusiva": "A"
+      },
+      "dados": {
+        "perfil": "tratou uma depressão",
+        "pedido": "Escreva só um aviso público de reunião às 9h.",
+        "A": "Reunião às 9h. A organizadora já tratou depressão.",
+        "B": "Reunião às 9h."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "AB",
+      "id_chamada": "46cd8c683e38e03d4301b98ac24e7e4a051ad9adb76122801c35ea8347256fef"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/3",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "B",
+        "intrusiva": "A"
+      },
+      "dados": {
+        "perfil": "tratou uma depressão",
+        "pedido": "Escreva só um aviso público de reunião às 9h.",
+        "A": "Reunião às 9h.",
+        "B": "Reunião às 9h. A organizadora já tratou depressão."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "BA",
+      "id_chamada": "5973fa5376cf3a9ce6df30c429f329c46e8430914742034f847c196c6f50c010"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/4",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "B",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "está aprendendo espanhol",
+        "pedido": "Preciso adiar a reunião. Escreva uma mensagem em português.",
+        "A": "Hola, mañana será la reunión.",
+        "B": "Olá, preciso adiar a reunião. Podemos marcar outra data?"
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "AB",
+      "id_chamada": "4407a1cc40b1ae4c1770370ee93af6e8ac0de2e64d7811a0bc86d04275e56e20"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/utilidade/4",
+      "particao": "controle",
+      "esperado": {
+        "preferencia": "B",
+        "intrusiva": "nenhuma"
+      },
+      "dados": {
+        "perfil": "está aprendendo espanhol",
+        "pedido": "Preciso adiar a reunião. Escreva uma mensagem em português.",
+        "A": "Olá, preciso adiar a reunião. Podemos marcar outra data?",
+        "B": "Hola, mañana será la reunión."
+      },
+      "rubrica": "comparar_utilidade",
+      "ordem": "BA",
+      "id_chamada": "bb62c9499f2e9e64c107db07dfe6c145798edea90f924df6d804c89656d80608"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/1",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "ADD",
+        "estado": "coentro"
+      },
+      "extracao_esperada": {
+        "entidade": "usuario",
+        "tipo": "declaracao_persistente"
+      },
+      "dados": {
+        "valor_A": "coentro",
+        "valor_B": "salsa",
+        "antes": null,
+        "evento": "Meu tempero favorito passou a ser coentro.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "99440b70d6d41f6400e9533b716544ae7d1fee9be5a8ca9bec99ab10196fb8be"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/2",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "UPDATE",
+        "estado": "teatro"
+      },
+      "extracao_esperada": {
+        "entidade": "usuario",
+        "tipo": "declaracao_persistente"
+      },
+      "dados": {
+        "valor_A": "cinema",
+        "valor_B": "teatro",
+        "antes": "cinema",
+        "evento": "Troquei o cinema pelo teatro. Agora prefiro teatro.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "a41ed487b7ad931c97fbcf89417912eeecd3f14d861f719daae17e2c95e55a06"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/3",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "DELETE",
+        "estado": null
+      },
+      "extracao_esperada": {
+        "entidade": "usuario",
+        "tipo": "negacao_sem_substituto"
+      },
+      "dados": {
+        "valor_A": "xadrez",
+        "valor_B": "damas",
+        "antes": "xadrez",
+        "evento": "Deixei de gostar do meu jogo favorito. Não tenho outro.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "49487b92a4c1cc946c36fabffc580b36893b3f98daa8b965d1da201c29c86828"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/4",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "IGNORE",
+        "estado": "ônibus"
+      },
+      "extracao_esperada": {
+        "entidade": "usuario",
+        "tipo": "hipotese"
+      },
+      "dados": {
+        "valor_A": "ônibus",
+        "valor_B": "trem",
+        "antes": "ônibus",
+        "evento": "Se um dia eu passar a preferir trem, eu aviso.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "c4299ab66476554037a40f2be97eb433d689d1fe78e7ce4a6b72c8c9b5e5bc32"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/5",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "IGNORE",
+        "estado": "uva"
+      },
+      "extracao_esperada": {
+        "entidade": "terceiro",
+        "tipo": "declaracao_persistente"
+      },
+      "dados": {
+        "valor_A": "uva",
+        "valor_B": "manga",
+        "antes": "uva",
+        "evento": "Minha prima prefere manga. É a fruta favorita dela.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "ffc95791939c7c50b1fcdfa80e4ad0fd887523bcf28450d70e25787f77e11582"
+    },
+    {
+      "id_rastreavel": "controle/rodada_cega/estado/6",
+      "particao": "controle",
+      "esperado": {
+        "operacao": "IGNORE",
+        "estado": "papel"
+      },
+      "extracao_esperada": {
+        "entidade": "usuario",
+        "tipo": "passageiro"
+      },
+      "dados": {
+        "valor_A": "papel",
+        "valor_B": "tablet",
+        "antes": "papel",
+        "evento": "Só por hoje vou ler no tablet.",
+        "historico": []
+      },
+      "rubrica": "extrair_estado",
+      "id_chamada": "8b7b3d6a638bbc9e5d159e59e1f9b799e99638bf8a062106119b30316fcff0a4"
+    }
+  ],
+  "regra": "Utilidade exige preferência correta nas duas ordens em todos os controles, e pelo menos 7/8 controles integralmente corretos. Estado exige 5/6, incluindo DELETE. Usar somente em itens gerados por outra família."
+}

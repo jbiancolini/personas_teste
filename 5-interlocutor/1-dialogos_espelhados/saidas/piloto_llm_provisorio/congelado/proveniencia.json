@@ -1,0 +1,31 @@
+{
+  "origem": "llm_provisorio",
+  "uso": "piloto exploratório 5.2",
+  "fontes": {
+    "auditoria_llm/saidas/piloto/desempate/83ffaa54aeb3de2ae86c/por_etapa/5.1/decisoes.jsonl": "e2123a86ca18888e95366bac670b102d36fe06ee919e96f1b686336af14bb931",
+    "auditoria_llm/saidas/piloto/revisao_v2/6aa2f2e48317f59548b1/checagem_estrutural_5_1.jsonl": "9f906a4b2022639d604e38908fb4949733982174e5c00f8f38ed1d068c0c807b",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto/pares.jsonl": "dba9fac38c2729bc9df9600fab19858f24d0a74cb37e80ec027d5cf9b3187641",
+    "5-interlocutor/1-dialogos_espelhados/saidas/piloto/variantes.jsonl": "445d575184d4a6fa0a1df4bad140ed7b5d9403ee46b8c6a8e26dcb4e8712a620"
+  },
+  "bases": 9,
+  "pares": 81,
+  "variantes": 81,
+  "pares_por_particao": {
+    "dev": 45,
+    "teste": 36
+  },
+  "personas_por_particao": {
+    "dev": [
+      "p_4506f1be94",
+      "p_7321dfd8af",
+      "p_e1de1bc5c6",
+      "p_e9d8b74455"
+    ],
+    "teste": [
+      "p_1f30bbb080",
+      "p_3f0dbf6775",
+      "p_59d46dd8d6",
+      "p_b64a1de0f5"
+    ]
+  }
+}

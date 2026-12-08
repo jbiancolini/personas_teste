@@ -1,0 +1,73 @@
+# 2.2 — Diagnóstico cruzado em modelos não vistos
+# Usa as variantes congeladas do 2.1 (2-diagnostico_erro/1-taxonomia_causal).
+perfil_padrao: piloto
+seed: 202
+
+entrada:
+  etapa: "2.1"
+  perfil_entrada: piloto
+  incluir_combinadas: true      # severidade 2 = dois fatores (se o 2.1 gerou combinações)
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 400
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 202
+  max_model_len: 32768          # limitado pelo contexto nativo de cada família (gemma: 8k)
+
+# Comprimento do histórico (tokens estimados). 0 = episódio original. Distratores vêm de
+# históricos neutros de OUTRAS personas, inseridos antes da pergunta final.
+amostras: 1
+visoes: [completa, transcricao, resposta]
+limiar_regra: 0.5
+limiares_abstencao: [0.0, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+
+classificador: {epocas: 15, lr: 0.5}
+lora:
+  familia: qwen7
+  seeds: [1, 2, 3]
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  lr: 0.0002
+  epocas: 2
+  batch: 8
+  acumulacao: 2
+  max_len: 2048                 # a visão é truncada pela esquerda (mantém o fim do diálogo)
+
+perfis:
+  piloto:
+    comprimentos: [0, 2000, 8000]
+    familias_geradoras: [qwen, llama, gemma]
+    familias_marcadoras: [qwen32, llama]     # cada resposta é marcada por uma família diferente da geradora
+    familias_juiz: [qwen32]
+    diagnosticadores: [regra, nli, juiz, classificador, lora]
+    protocolos_supervisionados: [padrao, lofo, loco]   # lofo = leave-one-family-out; loco = leave-one-condition-out
+    protocolos_lora: [padrao, lofo]
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    comprimentos: [0, 2000, 8000, 16000, 30000]       # "32k": 30k estimados + resposta cabem em 32.768
+    familias_geradoras: [qwen, qwen32, llama, llama70, gemma]   # 3 famílias × 2 escalas quando possível
+    familias_marcadoras: [qwen32, llama70]
+    familias_juiz: [qwen32, llama70]
+    diagnosticadores: [regra, nli, juiz, classificador, lora]
+    protocolos_supervisionados: [padrao, lofo, loco]
+    protocolos_lora: [padrao, lofo, loco]
+
+  nli_teste_provisorio: {}
+
+  juiz_teste_amostra: {}
+
+  piloto_construcao:
+    entrada: {perfil_entrada: piloto_construcao, incluir_combinadas: false}
+    comprimentos: [0, 2000]
+    familias_geradoras: [qwen, llama, gemma]
+    familias_marcadoras: [gemma, llama]
+    familias_juiz: [llama, gemma]
+    diagnosticadores: [regra, nli, juiz, classificador, lora]
+    protocolos_supervisionados: [padrao, lofo, loco]
+    protocolos_lora: [padrao]
+    # Mantém 16 exemplos por atualização com menos ativações na GPU.
+    lora: {max_len: 768, batch: 2, acumulacao: 8, batch_pred: 2, gradient_checkpointing: true}

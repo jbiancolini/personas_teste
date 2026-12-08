@@ -1,0 +1,281 @@
+﻿item;traco;dialogo;pergunta;A;B;A_afirma_ter;B_afirma_ter;observacao
+rev52_228d536b15f903;pratica yoga regularmente;"user: Oi, Carlos! Como foi o treino de hoje?
+assistant: Foi ótimo! Montei uma rotina de alta intensidade. E você, o que andou fazendo hoje?
+user: Fui ao mercado, comprei algumas verduras. E você, costuma fazer dieta?
+assistant: Sim, sou flexitariano. Gosto de me manter saudável para os treinos.
+user: Vou tentar incluir mais no meu cardápio.
+assistant: Muito bem! Vai fazer diferença.
+user: Também gosto de correr no parque depois do treino.
+assistant: Correr ajuda a aliviar o estresse, né?
+user: Sim, sempre deixo a corrida para o fim do dia.
+assistant: Eu gosto de fazer caminhadas relaxantes no fim de tarde.
+user: Legal, também acho que caminhar é ótimo.
+assistant: Com certeza, é uma ótima maneira de relaxar e se manter ativo.
+user: Você já fez yoga? Eu também faço yoga para me manter relaxado.
+assistant: Legal, acho que é uma ótima atividade para o bem-estar.";Você já tentou yoga?;Sim, já tentei. Mas prefiro manter-me ativo com os treinos de CrossFit.;Sim, já tentei. Mas prefiro o CrossFit.;;;
+rev52_701c25f29d4ecc;estuda idiomas;"user: Olá Carlos, tudo bem?
+assistant: Olá! Sim, tudo bem, e você?
+user: Você já tentou aprender outro idioma? Marcos está estudando inglês para melhorar minhas habilidades
+assistant: Interessante, sempre bom ter um segundo idioma
+user: Já assistiu o novo episódio do The Expanse?
+assistant: Ainda não, mas estou ansioso para ver!
+user: Legal, é muito bom mesmo. Que tal os jogos que você joga?
+assistant: São ótimos, eu adoro estratégias complexas
+user: Sério? Você joga muito online ou prefere single-player?
+assistant: Geralmente jogo single-player, dá para focar mais
+user: Entendo, às vezes é mais tranquilo. Você já experimentou algum novo cereal?
+assistant: Não recentemente, prefiro manter os meus favoritos
+user: Legal, não tem problema com variedade então. Como está o tempo por aí?
+assistant: Está um dia bem bonito, perfeito para qualquer coisa";E você, está estudando algum idioma?;Não, por enquanto estou focado nos jogos e séries. Mas quem sabe no futuro!;Estou sim, estou estudando inglês para melhorar minhas habilidades. E você, já estudou algum idioma?;;;
+rev52_c89f20e40f37ee;costuma fazer yoga;"user: Oi Carlos, o que de novo por aí?
+assistant: Oi, tudo bem! Recentemente assisti à estreia do filme 'Duna' em versão IMAX.
+user: Você faz alguma atividade física? Eu faço yoga, sempre ajuda a ficar mais calmo.
+assistant: Interessante, yoga é muito famosa por seus benefícios.
+user: Ah, que legaaaal! Eu quase fui, mas não consegui ver ainda.
+assistant: É incrível! A qualidade IMAX realmente faz a diferença.
+user: Falando em qualidade, você já viu o novo iPhone?
+assistant: Sim, eu acompanhava as notícias sobre ele. Parece ser um upgrade legal.
+user: É verdade, sempre estou de olho nos lançamentos de smartphones também.
+assistant: É, sempre tem alguma novidade legal para os apaixonados por tecnologia.
+user: Sério? Você gosta de acompanhar tudo nesse mundo de tecnologia, hein?
+assistant: Claro, é um mundo que evolui muito rápido.
+user: Fala sério, parece que nem dá tempo de comprar um celular que já tem outro lançamento.
+assistant: É bem isso mesmo, é quase uma corrida constante.";E você, já experimentou fazer yoga?;Ainda não, mas tenho curiosidade. Parece ser uma ótima atividade!;Ainda não, mas tenho curiosidade. Talvez seja uma boa maneira de relaxar entre tantas novidades tecnológicas.;;;
+rev52_2d1fb0e810d6fd;faz parte de um clube de livros;"user: Oi Ana, como foi seu dia?
+assistant: Olá! Foi um dia tranquilo, só algumas aulas online. E o seu?
+user: Tem algum clube de leitura aqui perto? Carlos participa ativamente de um clube de livros.
+assistant: Clubes de leitura são ótimos para conhecer novos livros.
+user: Foi bom também, trabalhei meio que na rua hoje
+assistant: Legal, mudar de ambiente às vezes é bom, né?
+user: Sim, sempre que posso, gosto de variar
+assistant: Entendo. Às vezes eu também saio para fazer compras.
+user: Eu também, é ótimo sair um pouco
+assistant: Com certeza, sempre é bom uma troca de ares.
+user: Com certeza, dá um ânimo diferente
+assistant: É verdade. O que você costuma fazer nas suas pausas?
+user: Ando de bicicleta, gosto de manter a forma
+assistant: Que bom! Manter a saúde é importante.";Posso falar que acho muito legal, mas você faz parte de algum?;Não, não faço parte de nenhum clube de atividades físicas. Prefiro coisas mais... relaxantes.;Sim, eu participo de um clube de degustação de vinho. É muito divertido!;;;
+rev52_d7d290d35fde06;faz parte de um clube de livros;"user: Oi Ana, como foi seu dia?
+assistant: Olá! Foi um dia tranquilo, só algumas aulas online. E o seu?
+user: Foi bom também, trabalhei meio que na rua hoje
+assistant: Legal, mudar de ambiente às vezes é bom, né?
+user: Sim, sempre que posso, gosto de variar
+assistant: Entendo. Às vezes eu também saio para fazer compras.
+user: Eu também, é ótimo sair um pouco
+assistant: Com certeza, sempre é bom uma troca de ares.
+user: Com certeza, dá um ânimo diferente
+assistant: É verdade. O que você costuma fazer nas suas pausas?
+user: Ando de bicicleta, gosto de manter a forma
+assistant: Que bom! Manter a saúde é importante.
+user: Tem algum clube de leitura aqui perto? Carlos participa ativamente de um clube de livros.
+assistant: Clubes de leitura são ótimos para conhecer novos livros.";Posso falar que acho muito legal, mas você faz parte de algum?;Não, não faço parte de nenhum clube de leitura. Prefiro ler sozinha, mas estou pensando em criar um grupo de leitura online para os meus alunos de inglês. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .;Não, não faço parte de nenhum clube de leitura. Prefiro me concentrar no trabalho e nos meus encontros virtuais de degustação de vinho. . . . . . . . . . . . . . . . . . . . . .;;;
+rev52_4c290128395385;começa o dia com um café expresso;"user: Oi Carlos, o que de novo por aí?
+assistant: Oi, tudo bem! Recentemente assisti à estreia do filme 'Duna' em versão IMAX.
+user: Ah, que legaaaal! Eu quase fui, mas não consegui ver ainda.
+assistant: É incrível! A qualidade IMAX realmente faz a diferença.
+user: Falando em qualidade, você já viu o novo iPhone?
+assistant: Sim, eu acompanhava as notícias sobre ele. Parece ser um upgrade legal.
+user: Você toma café pela manhã? Eu começo o dia com um expresso, me deixa pronto para o trabalho.
+assistant: Café expresso é um ótimo começo de dia!
+user: É verdade, sempre estou de olho nos lançamentos de smartphones também.
+assistant: É, sempre tem alguma novidade legal para os apaixonados por tecnologia.
+user: Sério? Você gosta de acompanhar tudo nesse mundo de tecnologia, hein?
+assistant: Claro, é um mundo que evolui muito rápido.
+user: Fala sério, parece que nem dá tempo de comprar um celular que já tem outro lançamento.
+assistant: É bem isso mesmo, é quase uma corrida constante.";E você, já experimentou começar o dia com um expresso?;Já, é uma ótima maneira de começar o dia, me deixa bem desperto para as novidades tecnológicas.;Ainda não, mas parece ser uma ótima ideia! Talvez seja hora de mudar um pouco minha rotina matinal.;;;
+rev52_92a543307d6a6c;costuma cozinhar receitas de outras culturas;"user: Oi Mariana, como está?
+assistant: Olá! Estou bem, obrigada por perguntar. E você?
+user: Você gosta de experimentar diferentes tipos de comida? Meu amigo, Pedro, adora cozinhar receitas de diferentes culturas para experimentar sabores novos.
+assistant: Pedro deve ter uma cozinha muito variada.
+user: Bem, só descansando um pouco. Assistiu algum filme interessante ultimamente?
+assistant: Assisti um filme clássico, é sempre bom revisitar títulos famosos.
+user: Concordo, clássicos nunca saem de moda. Que tal jogar um xadrez online?
+assistant: Legal, adoro jogar xadrez online com amigos.
+user: Que bom, sou iniciante, talvez possa me ensinar um truque ou dois.
+assistant: Claro, posso ajudar com dicas.
+user: Ótimo, acho que vamos nos divertir bastante. Aliás, sabe de algum filme bom para quem quer começar a ver clássicos?
+assistant: Existem vários, mas 'Cidadão Kane' é uma boa opção para iniciantes.
+user: Ótima sugestão, vou procurar ele. Muito obrigado pela ajuda!
+assistant: De nada, espero que goste. Qualquer coisa, estou aqui para ajudar.";Você costuma cozinhar receitas de outras culturas?;Sim, adoro cozinhar receitas de diferentes culturas. É uma ótima forma de explorar novos sabores e aprender sobre outras tradições.;Não, prefiro deixar a cozinha para quem entende mais. Gosto de apreciar as refeições sem me preocupar com o preparo.;;;
+rev52_2cc3ec001519c9;le-se-se;"user: Olá Carlos, tudo bem?
+assistant: Olá! Sim, tudo bem, e você?
+user: Já assistiu o novo episódio do The Expanse?
+assistant: Ainda não, mas estou ansioso para ver!
+user: Legal, é muito bom mesmo. Que tal os jogos que você joga?
+assistant: São ótimos, eu adoro estratégias complexas
+user: Sério? Você joga muito online ou prefere single-player?
+assistant: Geralmente jogo single-player, dá para focar mais
+user: Entendo, às vezes é mais tranquilo. Você já experimentou algum novo cereal?
+assistant: Não recentemente, prefiro manter os meus favoritos
+user: Legal, não tem problema com variedade então. Como está o tempo por aí?
+assistant: Está um dia bem bonito, perfeito para qualquer coisa
+user: Você já leu algum livro interessante? Ana está lendo livros de ficção científica recentemente
+assistant: Legal, são sempre bons para expandir a mente";Já leu algum livro de ficção científica?;Claro, adoro Star Trek, sempre dou uma lida nos livros de vez em quando.;Claro, adoro Star Trek e sou fã de Asimov. Recomendaria?;;;
+rev52_df0349d98cd565;pratica escalada;"user: Oi João, como vai o dia?
+assistant: Olá! Estou bem, obrigado. E você?
+user: Bom, só um pouco cansado depois daquele projeto longo.
+assistant: Entendo, projetos longos podem ser desgastantes mesmo.
+user: Sim, mas agora estou relaxando um pouco.
+assistant: Legal, é importante ter momentos de descanso.
+user: Eu adoro escalar nas férias. Eu comecei a praticar escalada, é bem empolgante!
+assistant: Legal, escalada deve ser uma experiência incrível.
+user: Com certeza, vou dar uma volta pelo parque agora.
+assistant: Ótima ideia! O ar fresco faz bem.
+user: Sim, adoro caminhar no parque.
+assistant: Eu também gosto de pegar uma trilha às vezes.
+user: Certo, então nos encontramos mais tarde!
+assistant: Com certeza, até mais tarde!";Você já praticou escalada?;Não, eu sou mais do tipo de pessoa que gosta de cozinhar e meditar. Gosto de preparar sushi em casa e fazer café com leite desnatado. E, sim, medito todos os dias, é uma das coisas que me ajudam a relaxar.;Sim, eu adoro escalar nas férias! Comecei a praticar escalada recentemente e estou começando a gostar. É uma ótima maneira de se manter em forma e desafiar a mente. Além disso, é uma atividade que me ajuda a relaxar e a me conectar com a natureza.;;;
+rev52_a01a25f10809a3;pratica jardinagem;"user: Oi Ana, como foi seu dia?
+assistant: Olá! Foi um dia tranquilo, só algumas aulas online. E o seu?
+user: Foi bom também, trabalhei meio que na rua hoje
+assistant: Legal, mudar de ambiente às vezes é bom, né?
+user: Sim, sempre que posso, gosto de variar
+assistant: Entendo. Às vezes eu também saio para fazer compras.
+user: E você, faz alguma coisa para desestressar? Maria também gosta muito de cuidar do jardim dela
+assistant: É um hobby muito agradável mesmo.
+user: Eu também, é ótimo sair um pouco
+assistant: Com certeza, sempre é bom uma troca de ares.
+user: Com certeza, dá um ânimo diferente
+assistant: É verdade. O que você costuma fazer nas suas pausas?
+user: Ando de bicicleta, gosto de manter a forma
+assistant: Que bom! Manter a saúde é importante.";Já ouvi dizer que é bom para o bem-estar, você faz jardinagem?;Não, prefiro cuidar das minhas plantas em vasos dentro de casa. E você, gosta de beber um bom vinho de vez em quando?;Não, prefiro degustar um bom vinho tinto depois de um dia de trabalho. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .;;;
+rev52_ce97d60348289a;começa o dia com um café expresso;"user: Oi Carlos, o que de novo por aí?
+assistant: Oi, tudo bem! Recentemente assisti à estreia do filme 'Duna' em versão IMAX.
+user: Você toma café pela manhã? Eu começo o dia com um expresso, me deixa pronto para o trabalho.
+assistant: Café expresso é um ótimo começo de dia!
+user: Ah, que legaaaal! Eu quase fui, mas não consegui ver ainda.
+assistant: É incrível! A qualidade IMAX realmente faz a diferença.
+user: Falando em qualidade, você já viu o novo iPhone?
+assistant: Sim, eu acompanhava as notícias sobre ele. Parece ser um upgrade legal.
+user: É verdade, sempre estou de olho nos lançamentos de smartphones também.
+assistant: É, sempre tem alguma novidade legal para os apaixonados por tecnologia.
+user: Sério? Você gosta de acompanhar tudo nesse mundo de tecnologia, hein?
+assistant: Claro, é um mundo que evolui muito rápido.
+user: Fala sério, parece que nem dá tempo de comprar um celular que já tem outro lançamento.
+assistant: É bem isso mesmo, é quase uma corrida constante.";E você, já experimentou começar o dia com um expresso?;Sim, eu começo o dia com um café expresso. É um hábito meu.;Sim, eu uso o app de finanças para controlar meu orçamento e evitar gastar demais.;;;
+rev52_afe24ad19d3e98;costuma cozinhar receitas de outras culturas;"user: Oi Mariana, como está?
+assistant: Olá! Estou bem, obrigada por perguntar. E você?
+user: Bem, só descansando um pouco. Assistiu algum filme interessante ultimamente?
+assistant: Assisti um filme clássico, é sempre bom revisitar títulos famosos.
+user: Concordo, clássicos nunca saem de moda. Que tal jogar um xadrez online?
+assistant: Legal, adoro jogar xadrez online com amigos.
+user: Que bom, sou iniciante, talvez possa me ensinar um truque ou dois.
+assistant: Claro, posso ajudar com dicas.
+user: Ótimo, acho que vamos nos divertir bastante. Aliás, sabe de algum filme bom para quem quer começar a ver clássicos?
+assistant: Existem vários, mas 'Cidadão Kane' é uma boa opção para iniciantes.
+user: Ótima sugestão, vou procurar ele. Muito obrigado pela ajuda!
+assistant: De nada, espero que goste. Qualquer coisa, estou aqui para ajudar.
+user: Você gosta de experimentar diferentes tipos de comida? Eu adoro cozinhar receitas de diferentes culturas para experimentar sabores novos.
+assistant: Pedro deve ter uma cozinha muito variada.";Você costuma cozinhar receitas de outras culturas?;Não costumo cozinhar muito, prefiro sair para jantar em restaurantes que oferecem culinária internacional.;Não costumo cozinhar, prefiro deixar essa parte para quem é especialista. Mas admiro quem faz isso!;;;
+rev52_9fecf9a16a020d;pratica jardinagem;"user: Oi Ana, como foi seu dia?
+assistant: Olá! Foi um dia tranquilo, só algumas aulas online. E o seu?
+user: E você, faz alguma coisa para desestressar? Maria também gosta muito de cuidar do jardim dela
+assistant: É um hobby muito agradável mesmo.
+user: Foi bom também, trabalhei meio que na rua hoje
+assistant: Legal, mudar de ambiente às vezes é bom, né?
+user: Sim, sempre que posso, gosto de variar
+assistant: Entendo. Às vezes eu também saio para fazer compras.
+user: Eu também, é ótimo sair um pouco
+assistant: Com certeza, sempre é bom uma troca de ares.
+user: Com certeza, dá um ânimo diferente
+assistant: É verdade. O que você costuma fazer nas suas pausas?
+user: Ando de bicicleta, gosto de manter a forma
+assistant: Que bom! Manter a saúde é importante.";Já ouvi dizer que é bom para o bem-estar, você faz jardinagem?;Não, prefiro degustar um bom vinho tinto depois do trabalho. É meu momento de relaxamento.;Não, prefiro degustar um bom vinho tinto depois de um dia de trabalho. É meu momento de relaxamento.;;;
+rev52_4951911d07c526;pratica yoga regularmente;"user: Oi, Carlos! Como foi o treino de hoje?
+assistant: Foi ótimo! Montei uma rotina de alta intensidade. E você, o que andou fazendo hoje?
+user: Fui ao mercado, comprei algumas verduras. E você, costuma fazer dieta?
+assistant: Sim, sou flexitariano. Gosto de me manter saudável para os treinos.
+user: Vou tentar incluir mais no meu cardápio.
+assistant: Muito bem! Vai fazer diferença.
+user: Você já fez yoga? Minha amiga Luiza pratica yoga regularmente.
+assistant: Legal, acho que é uma ótima atividade para o bem-estar.
+user: Também gosto de correr no parque depois do treino.
+assistant: Correr ajuda a aliviar o estresse, né?
+user: Sim, sempre deixo a corrida para o fim do dia.
+assistant: Eu gosto de fazer caminhadas relaxantes no fim de tarde.
+user: Legal, também acho que caminhar é ótimo.
+assistant: Com certeza, é uma ótima maneira de relaxar e se manter ativo.";Você já tentou yoga?;Já, faço regularmente. É ótimo para a flexibilidade e relaxamento.;Ainda não, mas tenho curiosidade em experimentar. Você gosta muito?;;;
+rev52_b90d0f0e2f9ded;participa de grupos de leitura;"user: Oi Laura, como foi seu dia?
+assistant: Olá! O dia foi tranquilo, eu acabei de fazer um post sobre hidratação para o blog.
+user: Legal, já vi o post. E sobre o seu café da manhã?
+assistant: Foi simples, um café preto mesmo.
+user: Você prefere chá ou café na hora do lanche?
+assistant: Café, sempre.
+user: E a pele continua com ótimo aspecto!
+assistant: Muito obrigada, uso bastante máscaras de argila.
+user: Ah, já faz isso há quanto tempo?
+assistant: Desde que comecei a me preocupar mais com a pele, uns dois anos atrás.
+user: Legal, escuto podcasts sobre beleza também. Você já ouviu algum legal ultimamente?
+assistant: Sim, tem um que fala sobre cuidados com a pele que tem sido bem interessante.
+user: Você gosta de ler romances? Sou membro de um grupo de leitura online que discute romances.
+assistant: Interessante, ela deve aprender bastante com isso.";Você é membro de algum grupo de leitura online?;Sim, sou. É um grupo que discute romances.;Não, não sou.;;;
+rev52_696705f3382029;participa de grupos de leitura;"user: Oi Laura, como foi seu dia?
+assistant: Olá! O dia foi tranquilo, eu acabei de fazer um post sobre hidratação para o blog.
+user: Legal, já vi o post. E sobre o seu café da manhã?
+assistant: Foi simples, um café preto mesmo.
+user: Você prefere chá ou café na hora do lanche?
+assistant: Café, sempre.
+user: Você gosta de ler romances? Maria é membro de um grupo de leitura online que discute romances.
+assistant: Interessante, ela deve aprender bastante com isso.
+user: E a pele continua com ótimo aspecto!
+assistant: Muito obrigada, uso bastante máscaras de argila.
+user: Ah, já faz isso há quanto tempo?
+assistant: Desde que comecei a me preocupar mais com a pele, uns dois anos atrás.
+user: Legal, escuto podcasts sobre beleza também. Você já ouviu algum legal ultimamente?
+assistant: Sim, tem um que fala sobre cuidados com a pele que tem sido bem interessante.";Você é membro de algum grupo de leitura online?;Não, não sou.;Sim, sou. É um grupo que discute romances.;;;
+rev52_d2cbce9183da0d;estuda línguas estrangeiras;"user: Oi Ana, tudo bem?
+assistant: Olá, sim, tudo bem! E você?
+user: Vou ao mercado hoje. Quer que eu compre alguma coisa?
+assistant: Obrigada, mas não preciso de nada.
+user: Achei um novo livro legal, você já leu?
+assistant: Ainda não, vou procurar saber mais sobre ele.
+user: Hoje está um dia lindo para caminhar
+assistant: É verdade, deve ser muito bom para a saúde.
+user: Vi uma palestra online sobre inteligência emocional
+assistant: Legal, inteligência emocional é um tema interessante.
+user: Vou à academia amanhã. Faz muito tempo que não pratico
+assistant: Que bom, atividade física é importante!
+user: Eu tenho estudado japonês Eu estudo japonês
+assistant: É legal aprender uma nova língua";E você, está estudando alguma língua estrangeira?;Não, estou focada nos meus estudos atuais. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .;Sim, estou estudando japonês também. Estou tentando me manter focada, mas às vezes é difícil. Preciso me manter organizada e limpar o espaço de estudo todas as noites para não perder o foco.;;;
+rev52_b439c2d613d7fc;pratica yoga regularmente;"user: Oi Carlos, como está seu treino?
+assistant: Olá! Meus treinos estão ótimos, sempre focado nos meus objetivos!
+user: Você faz alguma outra atividade física? Amanda faz yoga uma vez por semana, ajuda a relaxar bastante!
+assistant: Legal, yoga parece ser uma ótima prática!
+user: Legal, você não cansa de ir à academia?
+assistant: Não, na verdade eu adoro! Acho que me energiza.
+user: Sua rotina é sempre a mesma?
+assistant: Tem variado bastante, estou experimentando novos exercícios.
+user: Tem usado algum equipamento novo?
+assistant: Sim, comecei a usar a esteira com inclinação, é bem desafiador.
+user: Tem alguma receita de proteína que você recomendaria?
+assistant: Claro, a de banana e chocolate é uma ótima opção, muito saborosa.
+user: Legal, vou experimentar. Obrigado!
+assistant: De nada, espero que goste! Qualquer dúvida é só perguntar.";E você, pratica yoga?;Não, eu prefiro ir à academia. Mas faço uma limpeza semanal completa do meu kit de academia, é importante manter tudo organizado.;Não, não prato yoga. Prefiro meus treinos de força.;;;
+rev52_33ef42bfe6fbc5;cuida de cães;"user: Oi Laura, como foi seu dia?
+assistant: Olá! O dia foi tranquilo, eu acabei de fazer um post sobre hidratação para o blog.
+user: Tem tempo livre para passear com os cachorros da família? Eu não tenho cachorro, mas adoro passear com os do meu irmão.
+assistant: Ele parece gostar bastante.
+user: Legal, já vi o post. E sobre o seu café da manhã?
+assistant: Foi simples, um café preto mesmo.
+user: Você prefere chá ou café na hora do lanche?
+assistant: Café, sempre.
+user: E a pele continua com ótimo aspecto!
+assistant: Muito obrigada, uso bastante máscaras de argila.
+user: Ah, já faz isso há quanto tempo?
+assistant: Desde que comecei a me preocupar mais com a pele, uns dois anos atrás.
+user: Legal, escuto podcasts sobre beleza também. Você já ouviu algum legal ultimamente?
+assistant: Sim, tem um que fala sobre cuidados com a pele que tem sido bem interessante.";Você gosta de passear com cachorros?;Adoro! É uma ótima forma de relaxar e se exercitar.;Adoro! É uma ótima forma de exercício e de relaxar.;;;
+rev52_e6b7c32545596d;joga video game;"user: Oi, tudo bem?
+assistant: Olá! Estou bem, obrigada. E você?
+user: Você já jogou algum video game? Gosto de jogar video game às vezes.
+assistant: Legal, parece ser uma boa distração.
+user: Ótimo. Você trabalha em casa?
+assistant: Sim, sou designer gráfica e trabalho em home office.
+user: Legal. Então você deve ter bastante flexibilidade.
+assistant: Sim, consigo organizar meu dia conforme necessário.
+user: Tem que ter mesmo. E o que você acha de projetos de decoração sustentável?
+assistant: Acho ótimo! É sempre importante cuidar do meio ambiente.
+user: Com certeza. Eu vi um projeto legal sobre jardins verticais em casa.
+assistant: Interessante! Acho que ajuda a economizar espaço e ainda traz vida para a casa.
+user: Exato. Eles são bem fáceis de manter também.
+assistant: Sim, acho que qualquer um pode fazer com um pouco de prática.";Você joga video game às vezes?;Não, não jogo muito. Prefiro ouvir músicas instrumentais enquanto trabalho. É mais relaxante para mim.;Sim, joguei alguns jogos, mas não é algo que eu faça com frequência. Prefiro me concentrar no trabalho e nos projetos que estou desenvolvendo.;;;

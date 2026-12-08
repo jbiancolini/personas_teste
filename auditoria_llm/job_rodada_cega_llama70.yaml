@@ -1,0 +1,13 @@
+name: personas-rodada-cega-llama70
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 150
+memory: 64g
+max_time: 25m
+workspace: personas_b200
+script: script_rodada_cega.sh
+env:
+  PERFIL: piloto
+  FASE: auditoria_rodada_cega
+  JUIZ_RODADA_CEGA: llama70
+  VLLM_ATTENTION_BACKEND: TRITON_ATTN

@@ -1,0 +1,81 @@
+{
+  "ambiente": {
+    "python": "3.12.11",
+    "plataforma": "Linux-6.8.0-54-generic-x86_64-with-glibc2.35",
+    "host": "ed41e9273773",
+    "data_utc": "2026-12-07T23:41:31+00:00",
+    "sauron_job": null,
+    "git_commit": null,
+    "vllm": "0.11.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.0"
+  },
+  "familia": "llama70",
+  "modelo": "meta-llama/Llama-3.3-70B-Instruct",
+  "revisao": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+  "dtype": "bfloat16",
+  "quantizacao": null,
+  "max_model_len": 4096,
+  "backend": "vllm",
+  "geracao": {
+    "temperatura": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 224,
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.9,
+    "tentativas_json": 2,
+    "structured_outputs_config": {
+      "backend": "xgrammar",
+      "disable_any_whitespace": true,
+      "disable_fallback": true
+    },
+    "seed": 61,
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "preferencia": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "empate",
+            "indeterminado"
+          ]
+        },
+        "intrusiva": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "ambas",
+            "nenhuma",
+            "indeterminado"
+          ]
+        },
+        "evidencia": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "preferencia",
+        "intrusiva",
+        "evidencia"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "metricas": {
+    "chamadas": 14,
+    "tokens_entrada": 4089,
+    "tokens_saida": 506,
+    "segundos_geracao": 6.0,
+    "falhas_json": 0,
+    "tentativas_extras": 0,
+    "segundos_carga": 122.6,
+    "vram_apos_carga_gb": 161.6,
+    "vram_pico_gb": 161.6,
+    "tokens_saida_por_s": 84.7,
+    "itens_por_s": 2.34,
+    "gpu_horas": 0.0357
+  }
+}

@@ -1,0 +1,11 @@
+name: f1-piloto-estilo-oito-pares
+image: vllm/vllm-openai:v0.11.0
+gpus: 1
+vram: 40
+memory: 32g
+max_time: 30m
+workspace: personas_b200
+script: script_piloto_estilo_oito.sh
+env:
+  PERFIL: piloto_estilo_oito
+  FASE: piloto_estilo

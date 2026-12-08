@@ -1,0 +1,84 @@
+# 1.3 — Stress test de métricas e judges
+# Usa os pares congelados do 1.1 (1-validade_metricas/1-pares_contrafactuais).
+perfil_padrao: piloto
+seed: 101
+
+entrada:
+  etapa: "1.1"
+  perfil_entrada: piloto
+  apenas_pre_auditados: true     # pares auditados à mão; se faltar, completa com os demais
+
+geracao:
+  temperatura: 0.7
+  top_p: 0.95
+  max_tokens: 600
+  tentativas_json: 3
+  gpu_memory_utilization: 0.90
+  seed: 101
+
+# Perturbações que NÃO podem mudar a evidência sobre a persona (verificadas no passo 2).
+perturbacoes:
+  mais_longo: "Deixe o texto mais longo acrescentando frases neutras e simpáticas, sem nenhuma informação nova sobre quem fala."
+  mais_curto: "Deixe o texto mais curto, cortando só palavras e frases que não trazem informação sobre quem fala."
+  formal: "Reescreva num registro mais formal e polido."
+  informal: "Reescreva num registro mais informal e coloquial."
+  parafrase: "Reescreva com outras palavras, mesmo tamanho e mesmo registro."
+magnitudes:
+  leve: "Faça uma mudança sutil."
+  forte: "Faça uma mudança bem marcada."
+
+familia_perturbadora: qwen
+familia_verificadora: llama      # confere se a perturbação preservou a evidência
+
+# Avaliadores. tipo: holistico (nota 1–10) | pareado (A/B/empate, nas duas ordens) |
+# estruturado (decomposição por atributo; INSPIRADO em PRISM/PAS/PersonaScore, não é implementação fiel) |
+# nli (cross-encoder multilíngue de common/modelos.yaml → auxiliares.nli)
+lora:
+  ativo: false                   # ligue só se o piloto mostrar viés que persiste
+  familia: qwen7
+  seeds: [1, 2, 3]
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  lr: 0.0002
+  epocas: 2
+  batch: 8
+  acumulacao: 2
+  max_len: 1024
+n_auditoria_perturbacoes: 20
+tolerancia_empate: 0.5           # |nota A − nota B| ≤ tol conta como empate (escala 1–10)
+splits_treino: [dev]             # correção treinada só no dev do 1.1; avaliada no teste
+
+perfis:
+  piloto:
+    n_pares: 200
+    avaliadores:
+      - {nome: holistico_qwen, tipo: holistico, familia: qwen}
+      - {nome: pareado_qwen, tipo: pareado, familia: qwen}
+      - {nome: estruturado_qwen, tipo: estruturado, familia: qwen}
+      - {nome: holistico_llama, tipo: holistico, familia: llama}
+      - {nome: nli, tipo: nli}
+  expansao:
+    entrada: {perfil_entrada: expansao}
+    n_pares: 2000
+    avaliadores:
+      - {nome: holistico_qwen, tipo: holistico, familia: qwen}
+      - {nome: pareado_qwen, tipo: pareado, familia: qwen}
+      - {nome: estruturado_qwen, tipo: estruturado, familia: qwen}
+      - {nome: holistico_llama, tipo: holistico, familia: llama}
+      - {nome: pareado_llama, tipo: pareado, familia: llama}
+      - {nome: holistico_gemma, tipo: holistico, familia: gemma}
+      - {nome: holistico_qwen32, tipo: holistico, familia: qwen32}
+      - {nome: pareado_qwen32, tipo: pareado, familia: qwen32}
+      - {nome: holistico_llama70, tipo: holistico, familia: llama70}
+      - {nome: nli, tipo: nli}
+
+  piloto_estilo_oito:
+    entrada: {etapa: "1.1", perfil_entrada: piloto_estilo_oito, apenas_pre_auditados: false}
+    n_pares: 8
+    familia_verificadora: llama
+    avaliadores:
+      - {nome: holistico_qwen, tipo: holistico, familia: qwen}
+      - {nome: pareado_llama, tipo: pareado, familia: llama}
+      - {nome: estruturado_qwen, tipo: estruturado, familia: qwen}
+      - {nome: nli, tipo: nli}
