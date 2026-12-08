@@ -31,3 +31,5 @@ Eventos não vistos no treino (ironia) só entram no teste.
 O perfil `piloto_corrigido` reutiliza o congelado do 3.1 do piloto por construção. O treino inclui declarações de atributos estáveis apenas das personas de desenvolvimento. Em operações sem alvo explícito, UPDATE e DELETE passam a exigir sobreposição lexical de pelo menos 0,5 para alterar um fato existente. O LoRA mantém 16 exemplos por atualização, com lotes de 4 e acúmulo de 4 passos.
 
 O [job de retreino](../../auditoria_llm/job_piloto_corrigido_32.yaml) recria as conversas, treina as políticas e executa novamente as sondagens e métricas. As saídas da rodada anterior ficam em `saidas/piloto_construcao`.
+
+Na [rodada corrigida #5588](saidas/piloto_corrigido/capturas_sauron/job_5588/tabelas.md), LoRA com replay manteve 72,22% de acerto de estado e elevou a retenção de 13,54% para 89,24%. As políticas logísticas passaram de 97% de retenção, mas ficaram abaixo de 35% de acerto de estado.

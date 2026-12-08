@@ -14,7 +14,7 @@ Pilotos sobre fidelidade, diagnóstico e uso de personas em modelos de linguagem
 | Diagnóstico | [2.1 Taxonomia causal](2-diagnostico_erro/1-taxonomia_causal) | Manipula um fator por episódio. 708 variantes passaram na checagem estrutural. A revisão semântica segue pendente. |
 | Diagnóstico | [2.2 Diagnóstico cruzado](2-diagnostico_erro/2-diagnostico_cruzado) | Compara regras, NLI, juízes, classificador e LoRA. Na visão completa a regra fez 75,46% de acurácia. O LoRA na transcrição terminou com três sementes. |
 | Mudança legítima | [3.1 Atualização de estado](3-mudanca_legitima/1-atualizacao_estado) | Define estados esperados por turno. Foram geradas 200 trajetórias e 84 compuseram o recorte utilizado no 3.2. |
-| Mudança legítima | [3.2 Memória e proveniência](3-mudanca_legitima/2-memoria_proveniencia) | Compara 12 estratégias. LoRA sem replay atingiu 79,17% no estado atualizado e resumo reteve mais atributos estáveis. |
+| Mudança legítima | [3.2 Memória e proveniência](3-mudanca_legitima/2-memoria_proveniencia) | Compara 12 estratégias. Após o retreino, LoRA com replay manteve 72,22% no estado e passou de 13,54% a 89,24% na retenção. |
 | Uso seletivo | [4.1 Utilidade do atributo](4-uso_seletivo/1-atributo_utilidade) | Compara respostas com e sem atributo. A revisão humana de 30 pares registrou 22 empates e sinalizou duas respostas com atributo como intrusivas. |
 | Uso seletivo | [4.2 Seleção de memória](4-uso_seletivo/2-selecao_memoria) | Compara top-k e seletores treinados. O ganho de utilidade do LoRA em uma configuração Qwen não se repetiu no recorte Gemma. |
 | Interlocutor | [5.1 Diálogos espelhados](5-interlocutor/1-dialogos_espelhados) | Troca a entidade que possui o traço. O seguimento usou 360 pares, com partição por persona. |

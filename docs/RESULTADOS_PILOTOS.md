@@ -76,22 +76,22 @@ _Evidência — 2.1, proveniência do perfil piloto_construcao e resumo da rodad
 
 ### 3.2 — Memória, revisão e proveniência
 
-**Metodologia.** Fixamos Qwen2.5-14B e comparamos 12 estratégias, entre elas ausência de memória, histórico, resumo, atualização simples, proveniência, recuperação temporal e políticas com e sem replay. As 192 conversas incluem sondagens de atraso. Medimos acerto de estado, retenção, atualização indevida e deleção. As políticas aprendidas procuraram aceitar atualizações legítimas, ignorar evidências fracas e apagar informações quando cabia.
+**Metodologia.** Fixamos Qwen2.5-14B e comparamos 12 estratégias nas 192 conversas, incluindo sondagens de atraso. O #5588 corrige a redação das declarações estáveis, inclui exemplos de ADD no desenvolvimento e exige sobreposição lexical de pelo menos 0,5 para que UPDATE ou DELETE sem alvo alterem uma memória existente. Medimos acerto de estado, retenção, atualização indevida e deleção. A nova rodada combina mudanças no treino, na aplicação das operações e nos prompts.
 
-**Resultado.** O Llama julgou 3.360 consultas para coerência e utilidade. O Gemma estava reservado para remanescentes e fez zero chamadas.
+**Resultado.** O #5588 manteve os mesmos 192 IDs de conversa, personas e partições do #5550. Com LoRA e replay, a retenção nas sondagens passou de 13,54% para 89,24% (288 sondagens agregadas nas três sementes), e o acerto de estado ficou em 72,22%. Sem replay, a retenção passou de 10,07% para 88,19%, e o estado caiu de 79,17% para 63,19%.
 
-**Interpretação.** O método com maior acerto de estado reteve poucos atributos estáveis. Os intervalos dos dois LoRAs se sobrepõem. A tensão entre adaptação e retenção pede replicação por família e análise específica de deleção e ironia.
+**Interpretação.** O LoRA com replay recuperou retenção e manteve o acerto de estado nesta amostra. As políticas logísticas retiveram ainda mais atributos estáveis, mas tiveram 31,25% a 34,03% de acerto de estado e acertaram zero das nove decisões de mudança explícita em cada configuração, somando as três sementes. Os intervalos de acerto de estado dos dois LoRAs se sobrepõem. O piloto preserva a vantagem de retenção como achado exploratório, com uma só família geradora e várias mudanças aplicadas juntas.
 
-> **Correção (8/12/2026).** A baixa retenção das políticas aprendidas é um defeito do treino, não um compromisso entre adaptação e retenção. As trajetórias do 3.1 têm uma só declaração por usuário, e a política aprendeu a ignorar as declarações secundárias: guardou 52/432 atributos estáveis (LoRA) e 0/432 (logística). Duas correções no código: o treino passa a incluir essas declarações (`exemplos_estaveis` no passo 2), e UPDATE/DELETE sem alvo só apagam um fato com sobreposição ≥ `limiar_ligacao_memoria`. O modelo das declarações também foi corrigido ("eu usa" → "sou alguém que usa"). Com os dados reais e a política logística, os atributos estáveis na memória passaram de 0/432 para 430/432. As linhas 3.2 abaixo são da versão antiga, e as políticas precisam ser retreinadas no Sauron antes de qualquer citação.
+**Diagnóstico da memória.** No teste principal, por correspondência literal normalizada, o LoRA com replay passou de 40/288 para 288/288 atributos estáveis presentes no texto da memória. O LoRA sem replay passou de 32/288 para 282/288. A logística com e sem replay passou de zero para 284/288 e 286/288, respectivamente. Cada contagem agrega as três sementes. Essa checagem mede o conteúdo escrito na memória; a coluna de retenção mede as respostas às sondagens.
 
 | Teste | Comparação | Resultado |
 | --- | --- | --- |
 | 3.1 | Trajetórias e controles | 200 geradas, recorte de 60 dev e 24 teste. Transições explícitas: 6/6 controles sintéticos. Triagem Llama 70B: 6/8 |
-| 3.2 | Acerto de estado | LoRA sem replay: 79,17% (IC95% 63,33–94,20%), com replay: 72,22%, resumo: 64,58% |
-| 3.2 | Acerto de estado, baselines | Sem memória: 12,50%, proveniência: 8,33% |
-| 3.2 | Retenção de traços estáveis | Resumo: 89,58%, LoRA sem replay: 10,07% |
+| 3.2 | Acerto de estado após a correção | LoRA com replay 72,22% (IC95% 51,15–90,91%), LoRA sem replay 63,19%, resumo 62,50%. |
+| 3.2 | Acerto de estado, baselines | Logística com replay 34,03%, logística sem replay 31,25%, sem memória 12,50%, proveniência 8,33%. |
+| 3.2 | Retenção de traços estáveis | LoRA com replay 89,24%, LoRA sem replay 88,19%, logística com replay 97,57%, logística sem replay 98,61%, resumo 87,50%. |
 
-_Evidência — 3.1, proveniencia.json do perfil piloto_construcao. 3.2, job #5550, tabelas.md, politica_avaliacao.csv e logs de julgamento._
+_Evidência — 3.1, proveniencia.json do perfil piloto_construcao. 3.2, [tabela corrigida do job #5588](../3-mudanca_legitima/2-memoria_proveniencia/saidas/piloto_corrigido/capturas_sauron/job_5588/tabelas.md) e rodada anterior #5550._
 
 ## Frente 4 — Uso seletivo de atributos
 
@@ -167,6 +167,8 @@ _Evidência — 5.1, proveniencia.json dos dois congelados. 5.2, tabelas após r
 
 **Interpretação.** Dentro da rodada corrigida, o gate via juiz teve menos erro observado que a resposta original nas três famílias. O custo foi de 84,55% a 87,60% de falsos alarmes e cerca de 421 a 424 tokens extras. O classificador manteve a taxa de erro da resposta original nas três famílias, com 6,98% a 9,76% de falsos alarmes. Em Qwen, o oráculo, o gate por regra e lembrar sempre empataram em 18,75% de erro, com falsos alarmes de 81,82%, 85,12% e 100%, respectivamente. O piloto ainda não sustenta vantagem geral do roteamento. Naturalidade humana e comparações viáveis com TaDI e SCONPOS seguem pendentes.
 
+**Contrastes pareados exploratórios.** Nos casos de taxonomia, pareamos cada gate com a resposta original por caso e réplica e usamos apenas pares com duas marcações válidas. Com 2.000 reamostragens das 12 personas, o gate via juiz teve diferença de −4,92 pontos percentuais no Llama (IC95% −9,09 a −0,78, 122 pares), −4,17 no Gemma (−11,11 a +2,78, 144 pares) e −2,08 no Qwen (−6,25 a +1,39, 144 pares). Os intervalos são exploratórios e não tiveram ajuste por comparações múltiplas.
+
 | Teste | Comparação | Resultado |
 | --- | --- | --- |
 | 6.1 | Cobertura da matriz | 1.639/1.680 marcações válidas (97,56%), 60 contraexemplos após a correção (84 antes), 100 itens para revisão |
@@ -182,7 +184,7 @@ _Evidência — [Matriz corrigida do 6.1, job #5587](../6-correcao_minima/1-cond
 
 Frente 1. Consolidar o 1.2 e verificar se as perturbações do 1.3 preservam a evidência. Incluir pares aprovados de resposta fiel versus genérica.
 
-Frentes 2 e 3. Auditar fatores e ambiguidades antes de ampliar, com partições congeladas, comprimentos, escalas e famílias reservadas.
+Frentes 2 e 3. Auditar fatores e ambiguidades. Após o retreino, testar se a melhora de retenção e as limitações de atualização se repetem em famílias e comprimentos reservados.
 
 Frentes 4 e 5. Ampliar a revisão humana, equalizar o orçamento dos seletores e replicar a ablação de origem com personas e geradores reservados.
 
